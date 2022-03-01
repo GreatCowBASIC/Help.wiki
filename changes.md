@@ -33,12 +33,12 @@ v0.99.02**</span>
 <tr class="odd">
 <td style="text-align: center;"><p>ASCIIDOCs rendered</p></td>
 <td style="text-align: center;"><p>2022-03-01<br />
-21:08:20 GMT Standard Time</p></td>
+21:44:50 GMT Standard Time</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><p>Master ToC information</p></td>
-<td style="text-align: center;"><p>2022-02-06<br />
-15:34:59 GMT Standard Time</p></td>
+<td style="text-align: center;"><p>2022-03-01<br />
+21:39:41 GMT Standard Time</p></td>
 </tr>
 </tbody>
 </table>
