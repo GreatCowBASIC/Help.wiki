@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="memory_devices"></span>Memory Devices
+#### <span id="progmem_pfm"></span>PROGMEM ( PFM )
 
 </div>
 
@@ -14,7 +14,7 @@
 
 </div>
 
-This is the Memory section of the Help file. Please refer the
+This is the PROGMEM ( PFM ) section of the Help file. Please refer the
 sub-sections for details using the contents/folder view.
 
 </div>

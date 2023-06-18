@@ -6,7 +6,7 @@
 
 <div>
 
-#### <span id="eeram"></span>EERAM
+#### <span id="hefm_pfm"></span>HEFM ( PFM )
 
 </div>
 
@@ -14,7 +14,7 @@
 
 </div>
 
-This is the EERAM section of the Help file. Please refer the
+This is the HEFM ( PFM ) section of the Help file. Please refer the
 sub-sections for details using the contents/folder view.
 
 </div>

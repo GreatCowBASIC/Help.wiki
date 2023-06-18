@@ -6,7 +6,7 @@
 
 <div>
 
-#### <span id="sram"></span>SRAM
+#### <span id="sram_device"></span>SRAM ( Device )
 
 </div>
 

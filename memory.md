@@ -6,7 +6,7 @@
 
 <div>
 
-#### <span id="eeprom"></span>Eeprom
+### <span id="memory"></span>Memory
 
 </div>
 
@@ -14,7 +14,7 @@
 
 </div>
 
-This is the Eeprom section of the Help file. Please refer the
+This is the Memory section of the Help file. Please refer the
 sub-sections for details using the contents/folder view.
 
 </div>

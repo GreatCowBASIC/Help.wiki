@@ -6,7 +6,7 @@
 
 <div>
 
-#### <span id="progmem"></span>PROGMEM
+#### <span id="eeram_device"></span>EERAM ( Device )
 
 </div>
 
@@ -14,7 +14,7 @@
 
 </div>
 
-This is the PROGMEM section of the Help file. Please refer the
+This is the EERAM section of the Help file. Please refer the
 sub-sections for details using the contents/folder view.
 
 </div>
