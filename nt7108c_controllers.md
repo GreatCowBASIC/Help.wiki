@@ -27,9 +27,9 @@ KS0107B controllers.    The controller uses a dot matrix LCD segment
 driver with 64 channel output, and therefore, the WDG0151 module
 contains two sets of it to drive 128 segments.  
   
-The Great Cow BASIC constants shown below control the configuration of
-the NT7108C controller.    The connectivity options are as follows, This
-is required between the microcontroller and the GLCD to control the data
+The GCBASIC constants shown below control the configuration of the
+NT7108C controller.    The connectivity options are as follows, This is
+required between the microcontroller and the GLCD to control the data
 bus.:
 
 <div class="itemizedlist">
@@ -89,8 +89,8 @@ or
     #define GLCD_RESET PORTC.3  'Reset control line
 ```
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -161,10 +161,9 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants defined for the controller type are shown
-in the table below. The NT7108C is very sensitive to clock
-timings.   You may to adjust the clock timing to ensure the display
-operates correctly.
+The GCBASIC constants defined for the controller type are shown in the
+table below. The NT7108C is very sensitive to clock timings.   You may
+to adjust the clock timing to ensure the display operates correctly.
 
 <div class="informaltable">
 
@@ -215,8 +214,8 @@ operates correctly.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -251,8 +250,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -275,7 +274,7 @@ For a NT7108C datasheet, please refer
 <a href="http://www.farnell.com/datasheets/1878006.pdf" class="link">here.</a>
 
 This example shows how to drive a NT7108C based Graphic LCD module with
-the built in commands of Great Cow BASIC. See
+the built in commands of GCBASIC. See
 <a href="https://github.com/Anobium/Great-Cow-BASIC-Demonstration-Sources/" class="link">Graphic LCD</a>
 for details, this is an external web site.
 
@@ -298,7 +297,7 @@ for details, this is an external web site.
    #define GLCD_RW PORTc.3
    #define GLCD_RESET PORTC.2
 
-   GLCDPrint ( 4,   1, "Great Cow BASIC 2021")                                ; Print some text
+   GLCDPrint ( 4,   1, "GCBASIC 2021")                                ; Print some text
 
    Box  0, 0, 127, 10
    Line 63, 10, 63, 63

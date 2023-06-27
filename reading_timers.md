@@ -14,8 +14,8 @@
 
 </div>
 
-Great Cow BASIC has the following functions to read the current timer
-value. They are:
+GCBASIC has the following functions to read the current timer value.
+They are:
 
 ``` screen
     Timer0()

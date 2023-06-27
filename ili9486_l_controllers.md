@@ -22,12 +22,12 @@ crystal display with resolution of 320RGBx480 dots, comprising a
 960-channel source driver, a 480-channel gate driver, 345,600bytes GRAM
 for graphic data of 320RGBx480 dots.
 
-The Great Cow BASIC constants shown below control the configuration of
-the ILI9486(L) controller.    Great Cow BASIC supports 1) SPI using the
-SPI hardware module, 2) software SPI, 3) UNO shields and 4) an 8bit port
-bus - this is detailed in the tables below.
+The GCBASIC constants shown below control the configuration of the
+ILI9486(L) controller.    GCBASIC supports 1) SPI using the SPI hardware
+module, 2) software SPI, 3) UNO shields and 4) an 8bit port bus - this
+is detailed in the tables below.
 
-Great Cow BASIC supports 65K-color mode operations.
+GCBASIC supports 65K-color mode operations.
 
 To use the ILI9486(L) driver simply include the following in your user
 code. This will initialise the driver.
@@ -37,8 +37,8 @@ code. This will initialise the driver.
     #DEFINE GLCD_TYPE GLCD_TYPE_ILI9486L
 ```
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -54,8 +54,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for the communicaton protocol for the
-controller are shown in the table below.
+The GCBASIC constants for the communicaton protocol for the controller
+are shown in the table below.
 
 <div class="informaltable">
 
@@ -100,22 +100,22 @@ MASTERULTRAFAST for specific AVRs only.</p></td>
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
-| Constants       | Controls                                                  | Default |
-|:----------------|:----------------------------------------------------------|:--------|
-| `GLCD_WIDTH`    | The width parameter of the GLCD                           | `320`   |
-| `GLCD_HEIGHT`   | The height parameter of the GLCD                          | `480`   |
-| `GLCDFontWidth` | Specifies the font width of the Great Cow BASIC font set. | `6`     |
+| Constants       | Controls                                          | Default |
+|:----------------|:--------------------------------------------------|:--------|
+| `GLCD_WIDTH`    | The width parameter of the GLCD                   | `320`   |
+| `GLCD_HEIGHT`   | The height parameter of the GLCD                  | `480`   |
+| `GLCDFontWidth` | Specifies the font width of the GCBASIC font set. | `6`     |
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
@@ -219,7 +219,7 @@ set of supported commands.
 For a ILI9486L datasheet, please refer to Google.
 
 This example shows how to drive a ILI9486L based Graphic LCD module with
-the built in commands of Great Cow BASIC.
+the built in commands of GCBASIC.
 
 <span class="strong">**Example:**</span>
 

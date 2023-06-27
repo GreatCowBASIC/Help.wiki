@@ -22,9 +22,8 @@ piece, somtimes less.   They only need 2 pins to control: CLK and DIO
 for control 4 digit 7 segment LED Display.   They often have a colon
 LED  
 
-The Great Cow BASIC 7 segment display methods make it easier for Great
-Cow BASIC programs to display numbers and letters on 7 segment LED
-displays.
+The GCBASIC 7 segment display methods make it easier for GCBASIC
+programs to display numbers and letters on 7 segment LED displays.
 
 There are two ways that the 7 segment display routines can be set up.
 

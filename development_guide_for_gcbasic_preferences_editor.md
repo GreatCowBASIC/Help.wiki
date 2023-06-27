@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="development_guide_for_great_cow_basic_preferences_editor"></span>Development Guide for Great Cow BASIC Preferences Editor
+### <span id="development_guide_for_gcbasic_preferences_editor"></span>Development Guide for GCBASIC Preferences Editor
 
 </div>
 
@@ -14,12 +14,12 @@
 
 </div>
 
-This section deals with the Great Cow BASIC Preferences Editor (Pref
-Editor).   The Prefs Editor is the software enables the user to select
-programmers, select the options when compiling, select the assembler and
-other settings.   The Prefs Editor uses an ini to read and store the
-compiler settings.   The INI structure is explained the first section,
-then, the Prefs Editor in detail.
+This section deals with the GCBASIC Preferences Editor (Pref Editor).  
+The Prefs Editor is the software enables the user to select programmers,
+select the options when compiling, select the assembler and other
+settings.   The Prefs Editor uses an ini to read and store the compiler
+settings.   The INI structure is explained the first section, then, the
+Prefs Editor in detail.
 
   
 

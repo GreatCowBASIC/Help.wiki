@@ -56,12 +56,12 @@ available:
 
 </div>
 
-At one stage, Great Cow BASIC variables could not hold more than 255.
-The `10us` and `10ms` units were added as a way to work around this
-limit. There is now no such limit (`Wait 1000 ms` will work for
-example), so these are not really needed. However, you may see them in
-some older examples or programs, and the `10us` units are sometimes the
-shortest delay that will work accurately.
+At one stage, GCBASIC variables could not hold more than 255. The `10us`
+and `10ms` units were added as a way to work around this limit. There is
+now no such limit (`Wait 1000 ms` will work for example), so these are
+not really needed. However, you may see them in some older examples or
+programs, and the `10us` units are sometimes the shortest delay that
+will work accurately.
 
 <div class="warning" style="margin-left: 0.5in; margin-right: 0.5in;">
 

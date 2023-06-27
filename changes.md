@@ -15,7 +15,7 @@
 
 </div>
 
-<span class="strong">**Formal Release of Great Cow Basic Compiler
+<span class="strong">**Formal Release of GCBASIC Compiler
 v1.xx.xx**</span>
 
   
@@ -32,13 +32,13 @@ v1.xx.xx**</span>
 <tbody>
 <tr class="odd">
 <td style="text-align: center;"><p>ASCIIDOCs rendered</p></td>
-<td style="text-align: center;"><p>2023-06-23<br />
-09:11:03 GMT Summer Time</p></td>
+<td style="text-align: center;"><p>2023-06-27<br />
+10:22:54 GMT Summer Time</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><p>Master ToC information</p></td>
-<td style="text-align: center;"><p>2023-06-18<br />
-15:49:35 GMT Summer Time</p></td>
+<td style="text-align: center;"><p>2023-06-27<br />
+08:35:42 GMT Summer Time</p></td>
 </tr>
 </tbody>
 </table>

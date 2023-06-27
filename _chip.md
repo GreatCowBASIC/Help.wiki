@@ -23,7 +23,7 @@
 <span class="strong">**Explanation:**</span>
 
 The `#chip` directive is used to specify the chip model and frequency
-that Great Cow BASIC will use.
+that GCBASIC will use.
 
 The `model` is the specific microcontroller - examples are "16F819".
 
@@ -39,9 +39,9 @@ default frequency that should work for the microcontroller.
 
 1.  If the chip has an internal oscillator, the compiler will use that
     and pick the highest frequency it supports.
-2.  If the chip does not have an internal oscillator, then Great Cow
-    BASIC will assume that the chip is being run at its maximum possible
-    clock frequency using an external crystal.
+2.  If the chip does not have an internal oscillator, then GCBASIC will
+    assume that the chip is being run at its maximum possible clock
+    frequency using an external crystal.
 3.  If you are using an external crystal then you must specify a chip
     frequency.
 
@@ -76,16 +76,15 @@ the numerical value in Hertz (<span class="emphasis">*i.e.*</span>
 24576000). This can be useful when using the clock frequencies other
 than standard frequencies.
 
-Great Cow BASIC requires clock frequencys to be specified in MHz, but
-will accept decimal points. For example, if you wanted to run a 16F1827
-at 24576000 Hz, you would write the following:
+GCBASIC requires clock frequencys to be specified in MHz, but will
+accept decimal points. For example, if you wanted to run a 16F1827 at
+24576000 Hz, you would write the following:
 
 ``` screen
     #chip 16F1827, 24.576
 ```
 
-<span class="strong">**Great Cow BASIC support for
-microcontrollers:**</span>
+<span class="strong">**GCBASIC support for microcontrollers:**</span>
 
 Each microcontroller has a microcontroller data file. This file is
 located in /GreatCowBasic/chipdata/ folder when installed.
@@ -206,10 +205,10 @@ This prevents potential errors. Example:
     #Config OSC = INTOSC   'This is normally not required as the internal oscillator is the default oscillator.
 ```
 
-In this example above, Great Cow BASIC will automatically set the
-necessary OSC bits for the microcontroller. Frequency bits will be set
-to 4 MHz and the PLL will be turned on and wait times will be calculated
-on an FOSC of 16.
+In this example above, GCBASIC will automatically set the necessary OSC
+bits for the microcontroller. Frequency bits will be set to 4 MHz and
+the PLL will be turned on and wait times will be calculated on an FOSC
+of 16.
 
 You can set the clock to other frequencies but you have to put the PIC
 into `EC` or `External Clock` mode and then supply that specific clock
@@ -243,18 +242,18 @@ oscillator setting.
 The PLLEN bit defaults to OFF. The PLL is enabled depending upon the
 ChipMhz in \#Chip xxxxxx, ChipMhz.
 
-The Great Cow BASIC defaults - This is how the bits are set if there is
-no \#config in the source code, Great Cow BASIC does set certain bits.
-To examine what bits are set on a particular chip you can omit \#config
-in the source code, thenm compile the code and then use "Open ASM" in
-the Great Cow BASIC IDE. The bits that are set will be in the config
-section. All other bits ( those not specifically set) with \#Config will
-be at the POR setting as described below, The `POR` settings are shown
-in the datasheet for each microcontroller.
+The GCBASIC defaults - This is how the bits are set if there is no
+\#config in the source code, GCBASIC does set certain bits. To examine
+what bits are set on a particular chip you can omit \#config in the
+source code, thenm compile the code and then use "Open ASM" in the
+GCBASIC IDE. The bits that are set will be in the config section. All
+other bits ( those not specifically set) with \#Config will be at the
+POR setting as described below, The `POR` settings are shown in the
+datasheet for each microcontroller.
 
-Currently Great Cow BASIC sets the `LVP` bit `OFF` by default on many
-chips. This does not affect normal HV programming like a with a PicKit3.
-The default of LVP = OFF will prevent the microcontroller from being
+Currently GCBASIC sets the `LVP` bit `OFF` by default on many chips.
+This does not affect normal HV programming like a with a PicKit3. The
+default of LVP = OFF will prevent the microcontroller from being
 programmed with Low Voltage Programmer. This means that if a PIC
 microcontroller has previously been programmed with with "LVP = OFF",
 then it must be erased or reprogrammed with LVP = ON using a HVP
@@ -268,7 +267,6 @@ functions.
 The native `POR` (Power On Reset) defaults. This is the state of the
 config bits after Power on if the ASM code has no configuration entries
 or on a blank factory chip. The only way to power up in this state with
-GCB code is to use " \#option NoConfig" in the Great Cow BASIC source
-code.
+GCB code is to use " \#option NoConfig" in the GCBASIC source code.
 
 </div>

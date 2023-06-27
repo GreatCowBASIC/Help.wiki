@@ -39,9 +39,9 @@ The ADS7843 device is a 12-bit sampling Analog-to-Digital Converter
 (ADC) with a synchronous serial interface and low on resistance switches
 for driving touch screens.
 
-The Great Cow Basic driver is integrated with the SDD1289 GLCD driver.
-To use the ADS7843 driver the following is required to added to the
-Great Cow BASIC source file.
+The GCBASIC driver is integrated with the SDD1289 GLCD driver. To use
+the ADS7843 driver the following is required to added to the GCBASIC
+source file.
 
 `ADS7843_Init` is required to initialise the touch screen. This is
 mandated.
@@ -66,7 +66,7 @@ the touch screen.
 
 </div>
 
-The Great Cow Basic commands supported for this chip are:
+The GCBASIC commands supported for this chip are:
 
 <div class="informaltable">
 
@@ -116,7 +116,8 @@ a parameter of ADS7843\_SetPrecision changes the precision controls.
 
 <span class="strong">**Example:**</span>
 
-For more information see <http://www.ti.com/product/ads7843>.
+For more information see
+<a href="http://www.ti.com/product/ads7843" class="link">www.ti.com/product/ads7843</a>.
 
 This example shows how to drive a SDD1289 based Graphic LCD module with
 ADS7843 touch controller.

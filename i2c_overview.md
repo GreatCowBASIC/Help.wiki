@@ -16,9 +16,9 @@
 
 <span class="strong">**Introduction:**</span>
 
-These software routines allow Great Cow BASIC programs to send and
-receive I2C messages. They can be configured to act as master or slave,
-and the speed can also be altered.
+These software routines allow GCBASIC programs to send and receive I2C
+messages. They can be configured to act as master or slave, and the
+speed can also be altered.
 
 No hardware I2C module is required for these routines - all
 communication is handled in software. However, these routines will not

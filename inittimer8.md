@@ -62,8 +62,7 @@ specific Microchip microcontroller ?**</span>
   
 The timer type for a Microchip microcontroller can be determined by
 checking for the existance of a T2CLKCON register, either in the
-Datasheet or in the Great Cow BASIC "dat file" for the specific
-device.  
+Datasheet or in the GCBASIC "dat file" for the specific device.  
   
 If the Microchip microcontroller <span class="strong">**DOES
 NOT**</span> have a T2CLKCON register then timers 2/4/6/8 for that

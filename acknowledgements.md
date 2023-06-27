@@ -17,7 +17,9 @@
 
 <span class="strong">**Developers and Contributors:**</span>
 
-Hugh Considine - Main developer of Great Cow BASIC
+Hugh Considine - Father and original creator of GCBASIC
+
+Evan Venn - Main developer of GCBASIC
 
 Stefano Bonomi - Two-wire LCD subroutines
 
@@ -26,9 +28,6 @@ Geordie Millar - Swap and Swap4 subroutines
 Jacques Nilo - HEFM and help file conversion to asciidoc
 
 Finn Stokes - 8-bit multiply routine, program memory access code
-
-Evan Venn - Utilities, revised I2C routines, this help file and
-generally everything else!
 
 <span class="strong">**Translation Contributors:**</span>
 
@@ -40,15 +39,15 @@ Murat Inceer - Turkish
 
 <span class="strong">**Other Contributors:**</span>
 
-Russ Hensel - Great Cow BASIC Notes.
+Russ Hensel - GCBASIC Notes.
 
 Chuck Hellebuyck - His documentation for the GLCD and other pieces, see
-<http://www.elproducts.com>.
+<a href="http://www.elproducts.com" class="link">www.elproducts.com</a>.
 
-Frank Steinberg - GCB@SYN IDE for Great Cow BASIC.
+Frank Steinberg - GCB@SYN IDE for GCBASIC.
 
 Alexy T. - SynWrite IDE used for GCB IDE, see
-<http://www.uvviewsoft.com/synwrite>
+<a href="http://www.uvviewsoft.com/synwrite" class="link">www.uvviewsoft.com/synwrite</a>
 
 Thomas Henry for the Select Case and the Sine Table examples.
 

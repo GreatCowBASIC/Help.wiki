@@ -45,9 +45,9 @@ statements is the amount of code that is downloaded to the chip.
 what is run once on the chip. `#ifdef` should be used whenever the value
 of a constant is to be checked.
 
-Great Cow BASIC also supports the `#ifndef` directive - this is the
-opposite of the `#ifdef` directive - it will remove code that `#ifdef`
-leaves, and vice versa.
+GCBASIC also supports the `#ifndef` directive - this is the opposite of
+the `#ifdef` directive - it will remove code that `#ifdef` leaves, and
+vice versa.
 
 <span class="strong">**Note:**</span> The code in the following sections
 will not compile, as it is missing `#chip` directives and `Dir`

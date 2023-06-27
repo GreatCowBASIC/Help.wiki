@@ -30,9 +30,9 @@ Interface, I2C interface or Serial Peripheral Interface. It is suitable
 for many compact portable applications, such as mobile phone
 sub-display, MP3 player and calculator, etc.
 
-The Great Cow BASIC constants shown below control the configuration of
-the SSD1306 controller.    Great Cow BASIC supports SPI and I2C hardware
-& software connectivity - this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+SSD1306 controller.    GCBASIC supports SPI and I2C hardware & software
+connectivity - this is shown in the tables below.
 
 To use the SSD1306 driver simply include the following in your user
 code. This will initialise the driver.
@@ -92,8 +92,8 @@ or,
     #define RES_SSD1306  PortB.5
 ```
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -104,8 +104,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for SPI/S4Wire control display
-characteristics are shown in the table below.
+The GCBASIC constants for SPI/S4Wire control display characteristics are
+shown in the table below.
 
 <div class="informaltable">
 
@@ -122,8 +122,8 @@ characteristics are shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -175,9 +175,9 @@ When selected ONLY text related commands are suppored. For grapical commands you
 
 </div>
 
-The Great Cow BASIC variables for control display characteristics are
-shown in the table below. These variables control the user definable
-parameters of a specific GLCD.
+The GCBASIC variables for control display characteristics are shown in
+the table below. These variables control the user definable parameters
+of a specific GLCD.
 
 <div class="informaltable">
 
@@ -224,8 +224,8 @@ For mono GLCDs the default is non-white or 0x0000.</p></td>
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -246,8 +246,8 @@ table below.
 
 </div>
 
-The Great Cow BASIC specific commands for this GLCD are shown in the
-table below.
+The GCBASIC specific commands for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -301,7 +301,7 @@ For a SSD1306 datasheet, please refer
 <a href="http://gcbasic.sourceforge.net/library/DISPLAY/SSD1306.pdf" class="link">here</a>.
 
 This example shows how to drive a SSD1306 based Graphic I2C LCD module
-with the built in commands of Great Cow BASIC using Full Mode GLCD
+with the built in commands of GCBASIC using Full Mode GLCD
 
 ``` screen
     #chip mega328p,16
@@ -320,7 +320,7 @@ with the built in commands of Great Cow BASIC using Full Mode GLCD
     dim outString as string * 21
 
     GLCDCLS
-    GLCDPrint 0, 0, "Great Cow BASIC"
+    GLCDPrint 0, 0, "GCBASIC"
     GLCDPrint (0, 16, "Anobium 2021")
 
     wait 3 s
@@ -369,8 +369,7 @@ with the built in commands of Great Cow BASIC using Full Mode GLCD
   
   
 This example shows how to drive a SSD1306 based Graphic I2C LCD module
-with the built in commands of Great Cow BASIC using Low Memory Mode
-GLCD.  
+with the built in commands of GCBASIC using Low Memory Mode GLCD.  
 Note the use of `GLCD_Open_PageTransaction` and
 `GLCD_Close_PageTransaction` to support the Low Memory Mode of operation
 and the contraining of all GLCD commands with the transaction commands.
@@ -404,7 +403,7 @@ program.
     'In this example Code would be GLCD_Open_PageTransaction 0,1 been enough
     'But it is allowed to use GLCD_Open_PageTransaction 0,7 to show the full screen update
     GLCD_Open_PageTransaction 0,7
-       GLCDPrint 0, 0, "Great Cow BASIC"
+       GLCDPrint 0, 0, "GCBASIC"
        GLCDPrint (0, 16, "Anobium 2021")
     GLCD_Close_PageTransaction
     wait 3 s
@@ -458,7 +457,7 @@ program.
 
   
 This example shows how to drive a SSD1306 based Graphic SPI LCD module
-with the built in commands of Great Cow BASIC.  
+with the built in commands of GCBASIC.  
 
 ``` screen
     'Chip model
@@ -528,7 +527,7 @@ with 128 \* 32 pixel support.
     #define GLCD_I2C_Address 0x78
 
     GLCDCLS
-    GLCDPrint 0, 0, "Great Cow BASIC"
+    GLCDPrint 0, 0, "GCBASIC"
     GLCDPrint (0, 16, "Anobium 2021")
 ```
 

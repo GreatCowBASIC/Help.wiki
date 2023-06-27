@@ -128,9 +128,9 @@ Channel 5 present on larger pinout devices</p></td>
 
 </div>
 
-The Great Cow BASIC HPWM channel constants for output pin control are
-shown in the table below. Each HPWM channel used needs to be defined.
-The Port pin associated with each OCnx must be set to output.
+The GCBASIC HPWM channel constants for output pin control are shown in
+the table below. Each HPWM channel used needs to be defined. The Port
+pin associated with each OCnx must be set to output.
 
 <div class="informaltable">
 

@@ -19,9 +19,9 @@
 Some LCDs are non-standard.   The non-standard LCDs may have a different
 memory architecture where the memory is non-consective or different
 delay timing is required for the LCD IC.   Use `LCD_VARIANT` to change
-the operating behaviour of Great Cow BASIC with respect to LCD
-operations.   If a `LCD_VARIANT` adaption has been created in the
-library then the non-standard LCD can be supported.
+the operating behaviour of GCBASIC with respect to LCD operations.   If
+a `LCD_VARIANT` adaption has been created in the library then the
+non-standard LCD can be supported.
 
 <span class="strong">**\#DEFINE LCD\_VARIANT 1601a**</span>
 
@@ -70,7 +70,7 @@ software I2C.  
 
     ; ----- Main body of program commences here.
     Locate 0,0
-    PRINT "Great Cow Basic"
+    PRINT "GCBASIC"
 
 
     Do

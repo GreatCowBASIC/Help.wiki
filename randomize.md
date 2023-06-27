@@ -30,9 +30,9 @@ Available on all microcontrollers
 Randomize is used to seed the pseudo random number generator, so that it
 will produce a different sequence of numbers each time it is used.
 
-The random number generator in Great Cow BASIC is a 16 bit linear
-feedback shift register, which is explained here:
-<http://en.wikipedia.org/wiki/Linear_feedback_shift_register>
+The random number generator in GCBASIC is a 16 bit linear feedback shift
+register, which is explained here:
+<a href="http://en.wikipedia.org/wiki/Linear_feedback_shift_register" class="link">en.wikipedia.org/wiki/Linear_feedback_shift_register</a>
 
 Generally, you will get the same sequence every time it is
 used.  However, you can seed it so that it will start at a different

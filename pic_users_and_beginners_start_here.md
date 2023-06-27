@@ -15,7 +15,7 @@
 
 </div>
 
-Welcome to Great Cow BASIC.  This document is especially important for
+Welcome to GCBASIC.  This document is especially important for
 experienced PIC users moving from MPASM or C so please spend a few
 seconds here before you start.   It could save you hours of frustration.
 
@@ -25,29 +25,28 @@ how to setup the Oscillator, interrupt vectors and Configuration bits.
 
 <span class="strong">**Do not DO IT**</span>.   read this document first
 as it will give you some great insights.    For the basic operation the
-only setup and configuration required for a Great Cow BASIC program is
-the name of the target Device i.e. `#Chip 16f1619`.    That is it,
-honestly, Great Cow BASIC will do the rest and will determine the
-optimal Oscillator settings, interrupt vectors, Configuration bits etc
+only setup and configuration required for a GCBASIC program is the name
+of the target Device i.e. `#Chip 16f1619`.    That is it, honestly,
+GCBASIC will do the rest and will determine the optimal Oscillator
+settings, interrupt vectors, Configuration bits etc
 
 Next we would start deciding on and including the Device files and
 libraries that we intend to use.  <span
-class="strong">**STOP**</span>.   Let Great Cow BASIC decide.    Great
-Cow BASIC is creating Portable Code, it doesn’t care if you use a PIC12,
-PIC18 or an ATmega328.   You write in BASIC and at compile time Great
-Cow BASIC will decide which core libraries to include based on the
-instructions you have used and the target device you specified in the
-\#chip statement.
+class="strong">**STOP**</span>.   Let GCBASIC decide.    GCBASIC is
+creating Portable Code, it doesn’t care if you use a PIC12, PIC18 or an
+ATmega328.   You write in BASIC and at compile time GCBASIC will decide
+which core libraries to include based on the instructions you have used
+and the target device you specified in the \#chip statement.
 
 Finally we would decide on the pins to use, their port names, which
 register bits are needed to make them inputs or outputs and override any
 Analog function if a digital function is desired.
 
-Again, I say let Great Cow BASIC DO IT…​…​…​ `Dir PortC.0 In` - Will set
-Pin RC0 to a Digital Input.    There is no need to manually set the TRIS
+Again, I say let GCBASIC DO IT…​…​…​ `Dir PortC.0 In` - Will set Pin RC0
+to a Digital Input.    There is no need to manually set the TRIS
 register or see if there is an associated ADCON bit to set or clear.
 
-Putting it all together: An example Great Cow BASIC program.
+Putting it all together: An example GCBASIC program.
 
 ``` screen
     #Chip 16f1619
@@ -69,12 +68,12 @@ microcontroller and hardware.
 
 To change target device or family just change the \#Chip Entry along
 with the Pin you have the LED on and recompile.   it Really IS as Simple
-as that to get started in Great Cow BASIC.
+as that to get started in GCBASIC.
 
-You can manually override Great Cow BASIC and set every register, every
-flag, every BIT, every Configuration ‘Fuse’ and every vector if you
-wish, but why bother doing it upfront?   Rather get your code working
-with the default settings and then adjust from there, if needed, as your
+You can manually override GCBASIC and set every register, every flag,
+every BIT, every Configuration ‘Fuse’ and every vector if you wish, but
+why bother doing it upfront?   Rather get your code working with the
+default settings and then adjust from there, if needed, as your
 confidence grows.
 
 One final bit of advice, the IDE tool bar has a “View Demos” button, use

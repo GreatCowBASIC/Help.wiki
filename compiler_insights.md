@@ -23,7 +23,7 @@ registers in the Chip Family 12 range?**</span>
 Within this chip range the Option register is a write only register.
 Reading the register is not permitted.
 
-Great Cow BASIC needs to update this when the user wants to change the
+GCBASIC needs to update this when the user wants to change the
 configuration - the Sleep process is an example of a user change.
 
 The compiler handles this by the creation of the Option\_reg byte
@@ -133,21 +133,21 @@ is not selected.
 <span class="strong">**Constants, variables, subs and function and
 labels**</span>
 
-Great Cow BASIC uses a single namespace. A namespace is the set of names
-used to identify and refer to objects of various kinds.   In Great Cow
-BASIC these can be constants, variables, methods, and labels.  Wwhere a
-label is a true label like the start of sub, function or macro.   A
-namespace ensures that all of a given set of objects have unique names
-so that they can be identified.   This organises constants, variables,
-methods, labels etc into a single list - the single namespace.
+GCBASIC uses a single namespace. A namespace is the set of names used to
+identify and refer to objects of various kinds.   In GCBASIC these can
+be constants, variables, methods, and labels.  Wwhere a label is a true
+label like the start of sub, function or macro.   A namespace ensures
+that all of a given set of objects have unique names so that they can be
+identified.   This organises constants, variables, methods, labels etc
+into a single list - the single namespace.
 
-The namespace includes all libraries and source Great Cow BASIC source
-files.    If using MPASM this expands to chip specific INF file.   If
-using PICAS then all of the PICAS toolchain including non-chip specific
-files.   There are changes already in place to resolve this issue for
-PICAS as HEX and LINE are reserved with PICAS toolchain and these
-conflict with Great Cow BASIC methods.   These are automatically
-resolved by the Great Cow BASIC compiler.
+The namespace includes all libraries and source GCBASIC source files.   
+If using MPASM this expands to chip specific INF file.   If using PICAS
+then all of the PICAS toolchain including non-chip specific files.
+  There are changes already in place to resolve this issue for PICAS as
+HEX and LINE are reserved with PICAS toolchain and these conflict with
+GCBASIC methods.   These are automatically resolved by the GCBASIC
+compiler.
 
 So, given that a constants, variables, methods, labels etc are number,
 the compiler does not know if that is a constant, a variable, a method,

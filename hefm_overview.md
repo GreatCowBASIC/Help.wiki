@@ -27,16 +27,16 @@ program memory.   
   
 As with all flash memory, data must be erased before it can be written
 and writing this memory will stall the device.    Methods to read, write
-and erase the HEF memory are included in Great Cow BASIC and they are
-described in this introduction.   Also see Microchip application note
-AN1673, Using the PIC16F1XXX High-Endurance Flash (HEF) Block.  
+and erase the HEF memory are included in GCBASIC and they are described
+in this introduction.   Also see Microchip application note AN1673,
+Using the PIC16F1XXX High-Endurance Flash (HEF) Block.  
   
-The `hefsaf.h` library supports HEF operations for Great Cow BASIC.  
+The `hefsaf.h` library supports HEF operations for GCBASIC.  
   
-Note: By default, Great Cow BASIC will use HEF memory for regular
-executable code unless it is told otherwise.    If you wish to store
-data here, you should reserve the HEF memory by using the compiler
-option, as shown below to reserve 128 words of HEF memory:
+Note: By default, GCBASIC will use HEF memory for regular executable
+code unless it is told otherwise.    If you wish to store data here, you
+should reserve the HEF memory by using the compiler option, as shown
+below to reserve 128 words of HEF memory:
 
 ``` screen
     #option ReserveHighProg 128
@@ -57,11 +57,11 @@ data must be erased before a write and the erase can only be performed
 in blocks of memory.    The blocks, also called rows, are a fixed size
 associated with the specific device.     
   
-Great Cow BASIC handles the erase operation automatically.    When a
-write operation is used by a user the Great Cow BASIC library reads to a
-cache, updates the cache, erase the block and finally write the
-caches.    The complexity of using HEF memory is reduced with the
-automatically handling of these operations.   
+GCBASIC handles the erase operation automatically.    When a write
+operation is used by a user the GCBASIC library reads to a cache,
+updates the cache, erase the block and finally write the caches.    The
+complexity of using HEF memory is reduced with the automatically
+handling of these operations.   
 
   
   

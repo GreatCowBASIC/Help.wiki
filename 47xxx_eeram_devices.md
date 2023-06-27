@@ -79,10 +79,9 @@ correct instruction to the command register via I2C.
 
 <span class="strong">**Explanation**</span>
 
-The Great Cow BASIC constants and commands shown below control the
-configuration of the 47xxx EE-RAM device.    Great Cow BASIC supports
-I2C hardware and software connectivity - this is shown in the tables
-below.
+The GCBASIC constants and commands shown below control the configuration
+of the 47xxx EE-RAM device.    GCBASIC supports I2C hardware and
+software connectivity - this is shown in the tables below.
 
 To use the 47xxx driver simply include the following in your user code.
 This will initialise the driver.
@@ -115,7 +114,7 @@ The device parameters for the device are shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control of the device are:
+The GCBASIC constants for control of the device are:
 
 <div class="informaltable">
 
@@ -128,7 +127,7 @@ The Great Cow BASIC constants for control of the device are:
 
 </div>
 
-The Great Cow BASIC commands for control of the device are:
+The GCBASIC commands for control of the device are:
 
 <div class="informaltable">
 

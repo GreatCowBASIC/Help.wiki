@@ -16,7 +16,7 @@
 
 <span class="strong">**Introduction**</span>
 
-Great Cow BASIC supports a default interrupt handler in two modes:
+GCBASIC supports a default interrupt handler in two modes:
 
 <div class="orderedlist">
 
@@ -25,13 +25,12 @@ Great Cow BASIC supports a default interrupt handler in two modes:
 2.  You can define an On Interrupt event Call handler where the handler
     is executed that matches the event and where all other define/valid
     events are handled by the default handler (a sub routine), The
-    easiest way to write an interrupt handler is to write it in Great
-    Cow BASIC in conjunction with the On Interrupt statement. On
-    Interrupt tells microcontroller to activate its internal interrupt
-    handling and to jump to a predetermined interrupt handler (a sub
-    routine that has been defined) when the interrupt handler (the sub
-    routine) has completed processing returns to correct address in the
-    program. See
+    easiest way to write an interrupt handler is to write it in GCBASIC
+    in conjunction with the On Interrupt statement. On Interrupt tells
+    microcontroller to activate its internal interrupt handling and to
+    jump to a predetermined interrupt handler (a sub routine that has
+    been defined) when the interrupt handler (the sub routine) has
+    completed processing returns to correct address in the program. See
     <a href="on_interrupt" class="link" title="On Interrupt">On Interrupt</a>.
 
 </div>

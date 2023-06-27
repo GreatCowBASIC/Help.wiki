@@ -21,8 +21,8 @@ code for the keypad.
 
 This program can be adapted. This program uses the hardware I2C module
 within the microcontroller. If your microcontroller does not have a
-hardware I2C module then please use the software I2C Great Cow BASIC
-library for most microcontrollers.
+hardware I2C module then please use the software I2C GCBASIC library for
+most microcontrollers.
 
 This program also has an interrupt driven I2C handler to manage the I2C
 from the Start event.

@@ -14,32 +14,31 @@
 
 </div>
 
-There are lots of ways to contribute to the Great Cow BASIC project:
-coding, testing, improving the build process and tools, or contributing
-to the documentation. This guide provides information that will not only
-help you get started as a Great Cow BASIC contributor, but that you wiil
-find useful to refer to EVEN if you are already an experienced
-contributor.
+There are lots of ways to contribute to the GCBASIC project: coding,
+testing, improving the build process and tools, or contributing to the
+documentation. This guide provides information that will not only help
+you get started as a GCBASIC contributor, but that you wiil find useful
+to refer to EVEN if you are already an experienced contributor.
 
 <span class="strong">**Need Help?**</span>
 
-The Great Cow BASIC community prides itself on being an open,
-accessible, and friendly community for new participants. If you have any
-difficulties getting involved or finding answers to your questions,
-please bring those questions to the forum via the discussion boards,
-where we can help you get started.
+The GCBASIC community prides itself on being an open, accessible, and
+friendly community for new participants. If you have any difficulties
+getting involved or finding answers to your questions, please bring
+those questions to the forum via the discussion boards, where we can
+help you get started.
 
 We know EVEN before you start contributing that getting set up to work
-on Great Cow BASIC and finding a bug that is a good fit for your skills
-can be a challenge. We are always looking for ways to improve this
-process: making Great Cow BASIC more open, accessible, and easier to
-participate with. If you are having any trouble following this
-documentation, or hit a barrier you cannot get around, please contact
-use via the discussion forum. We will solve hurdles for new contributors
-and make Great Cow BASIC better.
+on GCBASIC and finding a bug that is a good fit for your skills can be a
+challenge. We are always looking for ways to improve this process:
+making GCBASIC more open, accessible, and easier to participate with. If
+you are having any trouble following this documentation, or hit a
+barrier you cannot get around, please contact use via the discussion
+forum. We will solve hurdles for new contributors and make GCBASIC
+better.
 
 This section addresses developing libraries but this guide is
-appropriate to any Great Cow BASIC development.
+appropriate to any GCBASIC development.
 
 The section covers the recommended programming style, Constants,
 Variables, Script syntax (gotchas) and tab usage.
@@ -85,11 +84,11 @@ results you expect.
 <span class="strong">**CONSTANTS**</span>
 
 A constant is a value that cannot be altered by the program during
-normal execution.   Within Great Cow BASIC there are two ways to create
+normal execution.   Within GCBASIC there are two ways to create
 constants.    1. with the `#DEFINE` instruction, or, 2. via \`\#SCRIPT
 .. \#ENDSCRIPT'. ;   Within a script constants can be created and
-changed. A script is process that is executed prior to the Great Cow
-BASIC source program is processing the main user program.
+changed. A script is process that is executed prior to the GCBASIC
+source program is processing the main user program.
 
 An example of using `#DEFINE` is
 

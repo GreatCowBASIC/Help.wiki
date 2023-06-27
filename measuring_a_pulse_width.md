@@ -31,9 +31,9 @@ microcontrollers.
 This guide provides the steps that need to be taken to perform the task
 of measuring a pulse width. The guide provides guidance on measuring a
 pulse width using Timer 1 and the CCP module. This guidance was used as
-the basis for the Great Cow BASIC port the shown below. The guidance was
-generic and in this example polling the CCP flag bit was more convenient
-than using an interrupt.
+the basis for the GCBASIC port the shown below. The guidance was generic
+and in this example polling the CCP flag bit was more convenient than
+using an interrupt.
 
 In this demonstration shown below, a 16F1829 microcontroller operating
 at 32 Mhz uses the internal oscillator. The demonstration code is based
@@ -53,9 +53,8 @@ In this demonstration the following was implemented
 
 <div class="itemizedlist">
 
--   Using Great Cow BASIC a macro to ensure the generated assembler is
-    inline to ensure the timing is consistent and no sub routines are
-    called.
+-   Using GCBASIC a macro to ensure the generated assembler is inline to
+    ensure the timing is consistent and no sub routines are called.
 -   Another microcontroller was used to generate the pulses to be
     measured
 -   A TEK THS730A oscilliscope was used to measure/verify pulse widths

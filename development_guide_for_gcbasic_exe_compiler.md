@@ -14,32 +14,31 @@
 
 </div>
 
-There are lots of ways to contribute to the Great Cow BASIC project:
-coding, testing, improving the build process and tools, or contributing
-to the documentation. This guide provides information that will not only
-help you get started as a Great Cow BASIC contributor, but that you will
-inform you as an experienced contributor wanting to help.
+There are lots of ways to contribute to the GCBASIC project: coding,
+testing, improving the build process and tools, or contributing to the
+documentation. This guide provides information that will not only help
+you get started as a GCBASIC contributor, but that you will inform you
+as an experienced contributor wanting to help.
 
   
 
 <span class="strong">**Need Help?**</span>
 
-The Great Cow BASIC community prides itself on being an open,
-accessible, and friendly community for new participants.   If you have
-difficulties getting involved or finding answers to your questions,
-please bring those questions to the forum via the discussion boards,
-where we can help you get started.
+The GCBASIC community prides itself on being an open, accessible, and
+friendly community for new participants.   If you have difficulties
+getting involved or finding answers to your questions, please bring
+those questions to the forum via the discussion boards, where we can
+help you get started.
 
 We know EVEN before you start contributing that getting can be a
 challenge.   This guide is intended to help.   We are always looking for
-ways to improve the software: making Great Cow BASIC more open,
-accessible, and easier to participate with.   If you are having any
-trouble following this guide, or hit a barrier you cannot get around,
-please contact us via the discussion forum.   We will solve hurdles for
-new contributors and make Great Cow BASIC better.  
+ways to improve the software: making GCBASIC more open, accessible, and
+easier to participate with.   If you are having any trouble following
+this guide, or hit a barrier you cannot get around, please contact us
+via the discussion forum.   We will solve hurdles for new contributors
+and make GCBASIC better.  
 
-This addresses the changes and updates to the Great Cow BASIC
-compiler.  
+This addresses the changes and updates to the GCBASIC compiler.  
 
   
   
@@ -51,7 +50,7 @@ old.  That was in 2005.  Hugh came up with the idea for a new compiler -
 of the then available compilers - they were hard to use and not free.
   And, he had some spare time.
 
-Hugh believes that Great Cow BASIC should be free to all - forever.  
+Hugh believes that GCBASIC should be free to all - forever.  
 
 The original software was called GCBASIC, but, he had some resistance in
 getting high schools in Australia to use and agree to the use of text
@@ -66,20 +65,20 @@ forwards a few times if they want, and finally end up using just the
 text programming.   It is a journey from a graphical user interface to
 text based programming.    
   
-Those who already have programming experience can go straight to Great
-Cow BASIC, while those who would prefer a lighter learning curve can
-take the Great Cow Graphical BASIC option.    The two approaches targets
-two different sets of users who ultimately want to do the same thing.  
+Those who already have programming experience can go straight to
+GCBASIC, while those who would prefer a lighter learning curve can take
+the Great Cow Graphical BASIC option.    The two approaches targets two
+different sets of users who ultimately want to do the same thing.  
   
 As for the <span class="strong">**name**</span>, it was about the fourth
 name Hugh tried.   First name was BASPIC, but it did not seem memorable
 enough.   Then, he considered some animal names - first thought was
 Chipmunk BASIC, but someone already used that!   Then, Bear BASIC, but
 decided against it on finding out the slang meaning of bear.   Final
-name was Great Cow BASIC, which is named after something his sister and
-he came up with (when aged 12 and 15!!).   No-one else had that name, it
-had no meanings that could offend, and it was something odd enough to be
-memorable, so Great Cow BASIC it was.
+name was GCBASIC, which is named after something his sister and he came
+up with (when aged 12 and 15!!).   No-one else had that name, it had no
+meanings that could offend, and it was something odd enough to be
+memorable, so GCBASIC it was.
 
 In 2013 Evan Venn joined the team as a compiler developer, with others
 joining in Bernd Dau, Trevor Roydhouse, Pete Everett, Theo Loermans,
@@ -87,7 +86,7 @@ Giuseppe D’Elia, Derek Gore, Ian Smith, Bernd Dau, Theo Loermans, Urs
 Hopp, Kent Schafer, and Frank Steinberg.   Some those that joined in
 drove changes to the compiler, some changed the source code, some built
 tools and some built libraries.   They all had one thing in common -
-improvements to the Great Cow BASIC compiler.
+improvements to the GCBASIC compiler.
 
 In 2021 we are still having new developers join the project like ToniG
 adding a new capability for handling Tables.
@@ -146,7 +145,7 @@ methods or declarations.   The GCBASIC header files are the following:
     1. preprocessor.bi -  methods, statements, defines, declarations, prototypes, constants, enumerations, or similar types of statements
     2. utils.bi - methods that are shared across the architecture
     3. variables.bi - methods that control the creation and management of variables
-    4. assembly.bi - methods specific to the generation of Great Cow Assembler (GCASM)
+    4. assembly.bi - methods specific to the generation of GCAssembler (GCASM)
     5. file.bi - the FreeBASIC files library
     6. string.bi - the FreeBASIC string library
 ```
@@ -315,7 +314,7 @@ ready for use.   For an IDE please see the information above.  
 <span class="strong">**BUILDING THE GCBASIC EXECUTABLE USING THE FBEDIT
 IDE**</span>
 
-To build Great Cow Basic from the source files.   The list shows the
+To build GCBASIC from the source files.   The list shows the
 installation of the FBEdit IDE.
 
 Complete the following:
@@ -443,7 +442,7 @@ section of the listing to see the output from the debugging.
         // ***  Below is debugger output for this file ***
         // ===============================================
 
-        // Great Cow BASIC (0.99.02 2022-07-21 (Windows 32 bit) : Build 1143)
+        // GCBASIC (0.99.02 2022-07-21 (Windows 32 bit) : Build 1143)
 
         // Compiling c:\Users\admin\Downloads\IFDEF_TEST.gcb
 

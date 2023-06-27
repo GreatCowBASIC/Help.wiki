@@ -20,8 +20,8 @@ controller.
 The KS0108 is an LCD is driven by on-board 5V parallel interface chipset
 KS0108 and KS0107. They are extremely common and well documented
 
-The Great Cow BASIC constants shown below control the configuration of
-the KS0108 controller.    The only connectivity option is the 8-bit mode
+The GCBASIC constants shown below control the configuration of the
+KS0108 controller.    The only connectivity option is the 8-bit mode
 where 8 connections (for the data) are required between the
 microcontroller and the GLCD to control the data bus.
 
@@ -51,8 +51,8 @@ This will initialise the driver.
     #define GLCD_DB7      PORTC.0            'chip specific configuration
 ```
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -151,8 +151,8 @@ see</em></span> <code class="literal">GLCD_NO_RW</code></p></td>
 
 </div>
 
-The Great Cow BASIC constants defined for the controller type are shown
-in the table below.
+The GCBASIC constants defined for the controller type are shown in the
+table below.
 
 <div class="informaltable">
 
@@ -203,8 +203,8 @@ in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -239,8 +239,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -263,7 +263,7 @@ For a KS0108 datasheet, please refer
 <a href="http://www.vishay.com/docs/37329/37329.pdf" class="link">here.</a>
 
 This example shows how to drive a KS0108 based Graphic LCD module with
-the built in commands of Great Cow BASIC. See
+the built in commands of GCBASIC. See
 <a href="http://www.greatcowbasic.com/sample-projects" class="link">Graphic LCD</a>
 for details, this is an external web site.
 

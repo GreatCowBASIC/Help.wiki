@@ -16,13 +16,13 @@
 
 <span class="strong">**About Bitwise Operations**</span>
 
-Great Cow BASIC (as with most other microcontroller programming
-languages) supports bitwise operations.
+GCBASIC (as with most other microcontroller programming languages)
+supports bitwise operations.
 
 Bitwise operations are performed on one or more bit patterns at the
 level of their individual bits.
 
-Great Cow BASIC supports the following methods.
+GCBASIC supports the following methods.
 
 <div class="informaltable">
 

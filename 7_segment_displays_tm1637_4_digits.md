@@ -81,15 +81,14 @@ figure above.   All you need to do is connect DIO and CLK to any of GPIO
 data exchange through programming.  
   
 
-<span class="strong">**Great Cow BASIC Support**</span>
+<span class="strong">**GCBASIC Support**</span>
 
-The Great Cow BASIC 7 segment display methods make it easier for Great
-Cow BASIC programs to display numbers and letters on 7 segment LED
-displays.
+The GCBASIC 7 segment display methods make it easier for GCBASIC
+programs to display numbers and letters on 7 segment LED displays.
 
-The Great Cow BASIC methods support up to four digit 7 segment display
-devices, common anode/cathode and inversion of the port logic to support
-driving the device(s) via a transistor.
+The GCBASIC methods support up to four digit 7 segment display devices,
+common anode/cathode and inversion of the port logic to support driving
+the device(s) via a transistor.
 
 Brightness can be set: 8 is display on minimum bright , 15 is display on
 max bright. Less than 8 is display off.

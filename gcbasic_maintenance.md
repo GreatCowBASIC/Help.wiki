@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="great_cow_basic_maintenance"></span>Great Cow BASIC Maintenance
+### <span id="gcbasic_maintenance"></span>GCBASIC Maintenance
 
 </div>
 
@@ -14,9 +14,9 @@
 
 </div>
 
-<span class="strong">**Introduction:**</span> Great Cow BASIC
-maintenance covers the key processes that the developers use to maintain
-and build the solution.
+<span class="strong">**Introduction:**</span> GCBASIC maintenance covers
+the key processes that the developers use to maintain and build the
+solution.
 
 These insights are not distribution specific.
 
@@ -25,18 +25,18 @@ are key for a complete solution:
 
 <div class="orderedlist">
 
-1.  Great Cow BASIC installer
-2.  Great Cow BASIC chip specific .DAT files
-3.  Great Cow BASIC Help
-4.  Great Cow BASIC IDE
+1.  GCBASIC installer
+2.  GCBASIC chip specific .DAT files
+3.  GCBASIC Help
+4.  GCBASIC IDE
 
 </div>
 
   
   
-<span class="strong">**Great Cow BASIC installers:**</span>  
+<span class="strong">**GCBASIC installers:**</span>  
   
-The Windows Great Cow BASIC installer uses the <span
+The Windows GCBASIC installer uses the <span
 class="emphasis">*InnoSoft*</span> installer with packaging completed
 using R2Build.  
 
@@ -44,25 +44,24 @@ The process uses a Gold build structure. The R2Build software creates
 four packages for Windows and one package for the Linux distribution.
 The process is automated with automatic versioning and configuration.
 
-The macOS Great Cow BASIC installer uses the <span
+The macOS GCBASIC installer uses the <span
 class="emphasis">*Packages*</span> installer
-(<http://s.sudre.free.fr/Software/Packages/about>) with packaging
-completed using the Bourne shell script `pkg2dmg.sh` to create a
-compressed disk image file containing the installer.
+(<a href="http://s.sudre.free.fr/Software/Packages/about" class="link">s.sudre.free.fr/Software/Packages/about</a>)
+with packaging completed using the Bourne shell script `pkg2dmg.sh` to
+create a compressed disk image file containing the installer.
 
   
   
-<span class="strong">**Great Cow BASIC chip specific .DAT
-files:**</span>  
+<span class="strong">**GCBASIC chip specific .DAT files:**</span>  
   
 What are the .DAT files?
 
-The DAT files are the Great Cow BASIC representation of the capabilities
-of a specific microcontroller.  The DAT is based upon a number of vendor
-sources and corrections/omissions added by the Great Cow BASIC
-development team.  The DAT file is exposed to the user program as a set
-of registers and register bits that can used to configure the program in
-terms of the microcontroller specifics.  
+The DAT files are the GCBASIC representation of the capabilities of a
+specific microcontroller.  The DAT is based upon a number of vendor
+sources and corrections/omissions added by the GCBASIC development
+team.  The DAT file is exposed to the user program as a set of registers
+and register bits that can used to configure the program in terms of the
+microcontroller specifics.  
   
 
 The process to create the .DAT file for microcontrollers is as follows:
@@ -89,9 +88,9 @@ The process to create the .DAT file for microcontrollers is as follows:
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p>3</p></td>
-<td style="text-align: left;"><p>Update the database of support microcontrollers.  This database contains the microcontroller configuration that Great Cow BASIC requires as the core information for the DAT files.</p>
+<td style="text-align: left;"><p>Update the database of support microcontrollers.  This database contains the microcontroller configuration that GCBASIC requires as the core information for the DAT files.</p>
 <p>The database is called <code class="literal">chipdata.csv</code> or <code class="literal">avr_chipdata.csv</code> for Microchip and AVR respectively. - These files are comma delimited.  The first row of data specifies the field name - these field names control the chip conversion program, see later notes.  </p>
-<p>The database fields are controlled by the Great Cow BASIC development team and the specification of the database may change between releases to support new capabilities.</p>
+<p>The database fields are controlled by the GCBASIC development team and the specification of the database may change between releases to support new capabilities.</p>
 <p>Database fields will have the suffix of <code class="literal">Variant</code> such as PWMTimerVariant and SMTClockSourceVariant and are microcontroller specific configuration settings to support the various microcontroller settings.  The values of these <code class="literal">variants</code> are determined by the examination of the microcontroller datasheets as this information is NOT specified in the source files.  Variants are exposed in the user program with the prefix of Chip.  If the variant is called <code class="literal">PWMTimerVariant</code> a constant called <code class="literal">ChipPWMTimerVariant</code> will be exposed in the user program.</p></td>
 </tr>
 <tr class="even">
@@ -165,8 +164,7 @@ bits, or 14336 bytes.  It is an odd measurement because dividing 14336
 by 14/8 to see how many instructions you can use is extra maths work
 within the compiler.  
 
-Great COW BASIC PROGram memory measurements in the compiler are in
-words.  
+GCBASIC PROGram memory measurements in the compiler are in words.  
 
   
 

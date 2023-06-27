@@ -16,8 +16,8 @@
 
 <span class="strong">**Explanation:**</span>
 
-Great Cow BASIC support interfacing with IR remote controls. The header
-file contains explanations, for both hardware and software.
+GCBASIC support interfacing with IR remote controls. The header file
+contains explanations, for both hardware and software.
 
 This has been tested on many different IR sensors, and different remote
 controls.
@@ -30,8 +30,6 @@ kHz carrier frequency.
 ``` screen
     ;This demo prints the device number and key number sent by
     ;a Sony compatible IR remote control unit to an LCD
-
-    ;Thomas Henry --- 4/23/2014
 
     #chip 16F88, 8                    ;PIC16F88 running at 8 MHz
     #config mclr=off                  ;reset handled internally

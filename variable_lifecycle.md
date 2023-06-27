@@ -16,8 +16,8 @@
 
 <span class="strong">**Explanation**</span>
 
-Within Great Cow BASIC you can use variables. This section details the
-Variable Lifecycle when using variables.
+Within GCBASIC you can use variables. This section details the Variable
+Lifecycle when using variables.
 
 <span class="strong">**Variable rules - with \#Option Explicit**</span>
 

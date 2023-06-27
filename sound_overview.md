@@ -16,8 +16,7 @@
 
 <span class="strong">**Introduction:**</span>
 
-These Great Cow BASIC methods generate tones of a given frequency and
-duration.
+These GCBASIC methods generate tones of a given frequency and duration.
 
 <div class="informaltable">
 

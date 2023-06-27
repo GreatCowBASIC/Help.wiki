@@ -14,26 +14,26 @@
 
 </div>
 
-<span class="strong">**Introduction:**</span> Great Cow BASIC can be
-used when using the Linux Operating System.
+<span class="strong">**Introduction:**</span> GCBASIC can be used when
+using the Linux Operating System.
 
 This instructions are not distribution specific, but are for Linux only
 (not Windows).
 
 <span class="strong">**Instructions:**</span> Complete the following
-steps to compile and install Great Cow BASIC for Linux:
+steps to compile and install GCBASIC for Linux:
 
 <div class="orderedlist">
 
 1.  Install FreeBasic from your distributions repository or
-    <http://www.freebasic.net/wiki/CompilerInstalling>
-2.  Download the "Great Cow BASIC - Linux Distribution" from SourceForge
-    at <https://sourceforge.net/projects/gcbasic/files/>
+    <a href="http://www.freebasic.net/wiki/CompilerInstalling" class="link">www.freebasic.net/wiki/CompilerInstalling</a>
+2.  Download the "GCBASIC - Linux Distribution" from SourceForge at
+    <a href="https://sourceforge.net/projects/gcbasic/files/" class="link">sourceforge.net/projects/gcbasic/files/</a>
 3.  Unrar/unpack <GCB@Syn.rar> to a location of your choice within your
     home directory (eg. within Downloads) with either a file manager or
     from a console.
-4.  From a console, change to the Great Cow BASIC Sources in the
-    unpacked directory:
+4.  From a console, change to the GCBASIC Sources in the unpacked
+    directory:
 
 </div>
 
@@ -59,24 +59,25 @@ steps to compile and install Great Cow BASIC for Linux:
 1.  If you su’d to root, use `exit` to drop back to your normal user.
     Then, be sure to follow the instructions given by the script for
     updating your path.
-2.  Confirm proper execution, and the version, of Great Cow BASIC by
-    executing: gcbasic /version
+2.  Confirm proper execution, and the version, of GCBASIC by executing:
+    gcbasic /version
 
 </div>
 
-Now you can create and compile Great Cow BASIC source files.
+Now you can create and compile GCBASIC source files.
 
 <span class="strong">**Programming microcontrollers:**</span>
 
-To program your microcontroller with your Great Cow BASIC created hex
-file, you will need additional programming and programmer software.
+To program your microcontroller with your GCBASIC created hex file, you
+will need additional programming and programmer software.
 
 For Microchip PIC microcontroller programming, you might find what you
 need at:
-<http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>
+<a href="http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>
 
 For Atmel AVR microcontroller programming, you will need `avrdude`. It
 should be available in your distributions repository. If not, check
-here: <http://www.nongnu.org/avrdude/>
+here:
+<a href="http://www.nongnu.org/avrdude/" class="link">www.nongnu.org/avrdude/</a>
 
 </div>

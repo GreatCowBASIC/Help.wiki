@@ -18,11 +18,11 @@ This section covers GLCD devices that use the ST7789 graphics
 controller. The ST7789 is a TFT LCD Single Chip Driver with 240x240 or
 320x240 Resolution and 65K colors.
 
-Great Cow BASIC supports 65K-color mode operations.
+GCBASIC supports 65K-color mode operations.
 
-The Great Cow BASIC constants shown below control the configuration of
-the ST7789 controller.    Great Cow BASIC supports SPI hardware and
-software connectivity - this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+ST7789 controller.    GCBASIC supports SPI hardware and software
+connectivity - this is shown in the tables below.
 
 To use the ST7789 driver simply include the following in your user code.
 This will initialise the driver.
@@ -43,8 +43,8 @@ This will initialise the driver.
     #define GLCD_DI     porta.3           'example port setting
 ```
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -111,8 +111,8 @@ MASTERULTRAFAST for specific AVRs only.</p></td>
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -137,7 +137,7 @@ shown in the table below.
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p><code class="literal">GLCDFontWidth</code></p></td>
-<td style="text-align: left;"><p>Specifies the font width of the Great Cow BASIC font set.</p></td>
+<td style="text-align: left;"><p>Specifies the font width of the GCBASIC font set.</p></td>
 <td style="text-align: left;"><p><code class="literal">6</code> for GCB fonts, and <code class="literal">5</code> for OLED fonts.</p></td>
 </tr>
 <tr class="even">
@@ -152,9 +152,9 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
@@ -262,7 +262,7 @@ set of supported commands.
 ```
 
 This example shows how to drive a ST7789 based Graphic LCD module with
-the built in commands of Great Cow BASIC.
+the built in commands of GCBASIC.
 
 The library support PIC, AVR and LGT - change to suit your
 configuration.

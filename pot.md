@@ -83,9 +83,9 @@ The will test the state of the GPIO.3 port by using these internal
 components, and, after the charge state has been complete the LED PWM
 will represent the detected value of signal on the GPIO.3 port.
 
-It should be note that Great Cow BASIC will set the DIRection of GPIO.2
-and GPIO.3 automatically. And, this solution is specific to the 12F509
-and therefore the 12F509 register called `NOT_GPPU` may be different on
+It should be note that GCBASIC will set the DIRection of GPIO.2 and
+GPIO.3 automatically. And, this solution is specific to the 12F509 and
+therefore the 12F509 register called `NOT_GPPU` may be different on
 another chip.
 
 ``` screen
@@ -126,6 +126,6 @@ another chip.
 or
 <a href="http://web.archive.org/web/20100818230450/http://www.cvs1.uklinux.net/cgi-bin/calculators/time_const.cgi" class="link">cvs1.uklinux.net/cgi-bin/calculators/time_const.cgi</a>
 for calculating capacitor value. These sites are not associated with
-Great Cow BASIC.
+GCBASIC.
 
 </div>

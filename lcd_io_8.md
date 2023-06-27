@@ -26,9 +26,9 @@ with `DB7` going to `PORTB.7`.
 <span class="strong">**Relevant Constants:**</span>
 
 These constants are used to control settings for the Liquid Crystal
-Display routines included with Great Cow BASIC. To set them, place a
-line in the main program file that uses `#define` to assign a value to
-the particular constant.
+Display routines included with GCBASIC. To set them, place a line in the
+main program file that uses `#define` to assign a value to the
+particular constant.
 
 Constants are required for 8-bit mode as follows.
 

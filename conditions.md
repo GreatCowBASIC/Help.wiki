@@ -16,14 +16,14 @@
 
 <span class="strong">**About Conditions**</span>
 
-In Great Cow BASIC (and most other programming languages) a condition is
-a statement that can be either true or false. Conditions are used when
-the program must make a decision. A condition is generally given as a
-value or variable, a relative operator (such as = or &gt;), and another
-value or variable. Several conditions can be combined to form one
-condition through the use of logical operators such as AND and OR.
+In GCBASIC (and most other programming languages) a condition is a
+statement that can be either true or false. Conditions are used when the
+program must make a decision. A condition is generally given as a value
+or variable, a relative operator (such as = or &gt;), and another value
+or variable. Several conditions can be combined to form one condition
+through the use of logical operators such as AND and OR.
 
-Great Cow BASIC supports these relative operators:
+GCBASIC supports these relative operators:
 
 <div class="informaltable">
 
@@ -57,9 +57,9 @@ only needs one other condition. Other arithmetic operators may be
 combined in conditions, to change values before they are compared, for
 example.
 
-Great Cow BASIC has two built in conditions - TRUE, which is always
-true, and FALSE, which is always false. These can be used to create
-Conditional tests and infinite loops.
+GCBASIC has two built in conditions - TRUE, which is always true, and
+FALSE, which is always false. These can be used to create Conditional
+tests and infinite loops.
 
 The condition bit\_variable = TRUE is treated as TRUE if the bit is
 on.  Any non-zero value will be treated as equal to a high bit. The
@@ -92,8 +92,8 @@ NOT, AND, OR and XOR will not work.
 
 <span class="strong">**Constraints when using Conditional Test**</span>
 
-As Great Cow BASIC is very flexible with the use of variables type this
-can cause issues when testing constants and/or functions.
+As GCBASIC is very flexible with the use of variables type this can
+cause issues when testing constants and/or functions.
 
 A few simple rules. <span class="strong">**Always put the function or
 constant first, or, always call the function with the addition of the

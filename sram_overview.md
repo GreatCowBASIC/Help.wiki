@@ -26,9 +26,9 @@ video, internet, graphics and other math and data-intensive functions.  
 These devices are available from 64 Kbit up to 1 Mbit in density and
 support SPI, SDI and SQI™ bus modes.  
 
-The Great Cow BASIC library only supports SPI bus mode.   The Great Cow
-BASIC library supports hardware and software SPI - this is controlled
-via a constant, see below.
+The GCBASIC library only supports SPI bus mode.   The GCBASIC library
+supports hardware and software SPI - this is controlled via a constant,
+see below.
 
 To use the SRAM libray simply include the following in your user code.  
 

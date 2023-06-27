@@ -34,7 +34,7 @@ usage.
 The PIC microcontroller chip specific DAT file must contain
 `CHIPPWM16TYPE = 1`.   If the chip specific DAT does not contain
 `CHIPPWM16TYPE = 1` and the microcontroller does support PWM 16 Bit
-please report the omission to Great Cow BASIC the support forum.  
+please report the omission to GCBASIC the support forum.  
 
 For the Capture/Compare/PWM (CCP) module or the 10-bit PWM module, see
 the other sections of the Help.
@@ -79,7 +79,7 @@ be a WORD value.
     '
     ' xx can be 1 through 12, for this specific microcontroller there are three PWM16 channels.
     '
-    ' To set the parameters of Great Cow BASIC PWM fixed mode for the channels use the commands shown below::
+    ' To set the parameters of GCBASIC PWM fixed mode for the channels use the commands shown below::
 
         #chip 12F1572, 32
         #config mclr=on
@@ -127,7 +127,7 @@ following two examples show the constants and the commands to control
     '
     ' xx can be 1 through 12
     '
-    ' To set the parameters of Great Cow BASIC PWM fixed mode on channel 1 use the following:
+    ' To set the parameters of GCBASIC PWM fixed mode on channel 1 use the following:
     '
     '    #define HPWM16_1_Freq 0.1 to > 1000         'Set the frequency, but, the clock speed must be low for low PWM frequency
     '    #define HPWM16_1_Duty 0.1 to 100            'Set duty cycle as percentage 0-100%, just change the number
@@ -161,7 +161,7 @@ following two examples show the constants and the commands to control
     '
     ' xx can be 1 through 12, for this specific microcontroller there are three PWM16 channels.
     '
-    ' To set the parameters of Great Cow BASIC PWM fixed mode for the three channels use the following:
+    ' To set the parameters of GCBASIC PWM fixed mode for the three channels use the following:
 
         #chip 12F1572, 32
         #config mclr=on

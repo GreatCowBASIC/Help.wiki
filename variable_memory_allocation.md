@@ -17,8 +17,8 @@
 This section discusses the allocation of variables to RAM ( GPR, SRAM or
 other TLA).
 
-Variables in Great Cow BASIC can be bits, bytes, words, integers, longs,
-arrays or reals.   This section will NOT address reals as these are
+Variables in GCBASIC can be bits, bytes, words, integers, longs, arrays
+or reals.   This section will NOT address reals as these are
 developmental variables only.
 
 Variables can also be defined as Aliases - this is discussed later in
@@ -101,8 +101,8 @@ loaded with the address of the array WaveArray.
 
 <span class="strong">**AT allocation**</span>
 
-The Dim variable command can be used to instruct Great Cow BASIC to
-allocate variables at a specific memory location using the parameter AT.
+The Dim variable command can be used to instruct GCBASIC to allocate
+variables at a specific memory location using the parameter AT.
 
 The compiler will inspect the provided AT memory location and if the
 memory location is already used ( by an existing variable), lower than

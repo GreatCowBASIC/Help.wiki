@@ -41,8 +41,8 @@ Typical displays are
 
 </div>
 
-Great Cow BASIC makes this type of device easier to control with the
-commands for the GLCD.
+GCBASIC makes this type of device easier to control with the commands
+for the GLCD.
 
 <span class="strong">**Microcontroller Requirements:**</span> Specific
 GLCDs require different configurations of a microcontroller. Parameters
@@ -230,7 +230,7 @@ commencing your project.
 <td style="text-align: left;"><p>TFT LCD</p></td>
 <td style="text-align: left;"><p>Serial - hardware or software serial is supported.</p></td>
 <td style="text-align: left;"><p>Nextion specfic and GLCD command set</p></td>
-<td style="text-align: left;"><p>Typically operates at VCC 5 with external power supply. Always check voltage specifications Great command set, you need to learn the GUI and then interface to Great Cow BASIC.</p></td>
+<td style="text-align: left;"><p>Typically operates at VCC 5 with external power supply. Always check voltage specifications Great command set, you need to learn the GUI and then interface to GCBASIC.</p></td>
 <td style="text-align: left;"><p>2 ports for the read/write serial operations.</p></td>
 <td style="text-align: left;"><p>A very nice option but if you need flexibility then the best!</p></td>
 </tr>
@@ -614,8 +614,8 @@ For mono GLCDs the default is non-white or 0x0000. For color GLCDs the default i
 
 For color TFT displays any color can be defined using a valid
 hexidecimal word value between 0x0000 to 0xFFFF., see
-<http://www.barth-dev.de/online/rgb565-color-picker/> for a wider range
-of color parameters.
+<a href="http://www.barth-dev.de/online/rgb565-color-picker/" class="link">www.barth-dev.de/online/rgb565-color-picker/</a>
+for a wider range of color parameters.
 
 The following color constants are prevent-defined.
 
@@ -642,7 +642,7 @@ The following color constants are prevent-defined.
 ```
 
 This example shows how to drive a KS0108 based Graphic LCD module with
-the built in commands of Great Cow BASIC. See
+the built in commands of GCBASIC. See
 <a href="http://www.greatcowbasic.com/sample-projects" class="link">Graphic LCD</a>
 for details, this is an external web site.
 

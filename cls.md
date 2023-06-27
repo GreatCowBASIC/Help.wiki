@@ -32,7 +32,7 @@ to the top left corner of the screen
 <span class="strong">**Example :**</span>
 
 ``` screen
-        'A Flashing text "Hello World" program for Great Cow BASIC
+        'A Flashing text "Hello World" program for GCBASIC
 
         'General hardware configuration
         #chip 16F877A, 20

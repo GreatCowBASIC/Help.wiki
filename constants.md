@@ -27,9 +27,9 @@ It is also possible to use defines to specify ports - thus defines can
 be used to aid in the creation of code that can easily be adapted to run
 on a different microcontroller with different ports.
 
-Great Cow BASIC makes considerable use of defines internally. For
-instance, the LCD code uses defines to set the ports that it must use to
-communicate with the LCD.
+GCBASIC makes considerable use of defines internally. For instance, the
+LCD code uses defines to set the ports that it must use to communicate
+with the LCD.
 
 <span class="strong">**About Defines**</span>
 
@@ -42,8 +42,8 @@ some examples of defines:
     #define LightOn Set PORTB.0 on
 ```
 
-`Line` is a simple constant - Great Cow BASIC will find `Line` in the
-program, and replace it with the number 34. This could be used in a line
+`Line` is a simple constant - GCBASIC will find `Line` in the program,
+and replace it with the number 34. This could be used in a line
 following program, to make it easier to calibrate the program for
 different lighting conditions.
 
@@ -56,7 +56,7 @@ port the light was attached to would need to change in the future.
 than typing `Set PORTB.0 on` over and over, it would then be made
 possible to type `LightOn`, and have the compiler do the hard work.
 
-<span class="strong">**Great Cow BASIC Defined constants**</span>
+<span class="strong">**GCBASIC Defined constants**</span>
 
 ``` screen
     #define ON 1
@@ -72,7 +72,7 @@ possible to type `LightOn`, and have the compiler do the hard work.
     #define MOD %
 ```
 
-<span class="strong">**Great Cow BASIC special constant**</span>
+<span class="strong">**GCBASIC special constant**</span>
 
 `Forever` is a special constant. For Great Cow Graphical BASIC users
 think of this as 'false'. For those not using Great Cow Graphical BASIC
@@ -81,8 +81,8 @@ think of this as a non numeric value that has no value. You can use
 the later case the REPEAT will have no value and you will create an
 error condition.
 
-<span class="strong">**Precedence of Constants within Great Cow
-BASIC.**</span>  
+<span class="strong">**Precedence of Constants within
+GCBASIC.**</span>  
   
 The `#define` command creates constants, and, a script can creates
 constants.  

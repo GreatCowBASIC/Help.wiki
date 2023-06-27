@@ -16,7 +16,7 @@
 
 <span class="strong">**Explanation:**</span>
 
-Great Cow BASIC support logarithmic functions through the include file
+GCBASIC support logarithmic functions through the include file
 &lt;maths.h&gt;.
 
 These functions compute base 2, base e and base 10 logarithms accurate

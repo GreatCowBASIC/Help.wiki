@@ -23,8 +23,8 @@
 
 <span class="strong">**Explanation:**</span>
 
-The `#asmraw` directive is used to specify the assembly that Great Cow
-BASIC will use.   
+The `#asmraw` directive is used to specify the assembly that GCBASIC
+will use.   
 
 Anything following this directive will be inserted into ASM source file
 with no changes other than trimming spaces - no replacement of

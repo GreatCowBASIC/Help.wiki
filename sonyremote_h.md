@@ -15,7 +15,7 @@
 </div>
 
 <span class="strong">**Explanation:**</span> Sony IR Remote Control
-Library for Great Cow BASIC
+Library for GCBASIC
 
 This include file will let you easily read and use the infrared signals
 from a Sony compatible television remote control. In particular, the

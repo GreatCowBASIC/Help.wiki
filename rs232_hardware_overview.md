@@ -16,17 +16,16 @@
 
 <span class="strong">**Introduction**</span>
 
-Great Cow BASIC support programs to communicate easily using RS232.
+GCBASIC support programs to communicate easily using RS232.
 
-Great Cow BASIC included microcontroller hardware-based serial routines
-are intended for use on microcontrollers with built in serial
-communications modules - normally referred to in datasheets as USART or
-UART modules. Check the microcontroller data sheet for the defined
-transmit and receive (TX/Rx) pins. Make sure your program sets the Tx
-pin direction to Out and the Rx pin direction to In respectively. If the
-RS232 lines are connected elsewhere, or the microcontroller has no USART
-module, then the Great Cow BASIC software based RS232 routines must be
-used.
+GCBASIC included microcontroller hardware-based serial routines are
+intended for use on microcontrollers with built in serial communications
+modules - normally referred to in datasheets as USART or UART modules.
+Check the microcontroller data sheet for the defined transmit and
+receive (TX/Rx) pins. Make sure your program sets the Tx pin direction
+to Out and the Rx pin direction to In respectively. If the RS232 lines
+are connected elsewhere, or the microcontroller has no USART module,
+then the GCBASIC software based RS232 routines must be used.
 
 Initialization of the USART module is handled automatically from your
 program by defining the chip, speed, and the baudrate. The baudrate
@@ -49,7 +48,7 @@ Microchip PIC supports USART1 and 2.
 Atmel AVR supports USART 1,2,3 and 4.
 
 The following table explains the methods that can be implemented when
-using the Great Cow BASIC serial routines.
+using the GCBASIC serial routines.
 
 <span class="strong">**Commands:**</span>
 
@@ -102,7 +101,7 @@ using the Great Cow BASIC serial routines.
 <td style="text-align: left;"><p><code class="literal">HSerGetString</code></p></td>
 <td style="text-align: left;"><p>User_string_variable [,optional usart address]</p>
 <p>The optional usart address is microcontroller specific buy can be 1, 2, 3 or 4.</p></td>
-<td style="text-align: left;"><p>This subroutine ensures that the characters treated as a string. When a carriage return (CR or ASCII code 13) is received this signifies the end of the character stream. Great Cow BASIC will determine the default buffering size for strings. See here for more help on string sizes. Defaults to usart1.</p>
+<td style="text-align: left;"><p>This subroutine ensures that the characters treated as a string. When a carriage return (CR or ASCII code 13) is received this signifies the end of the character stream. GCBASIC will determine the default buffering size for strings. See here for more help on string sizes. Defaults to usart1.</p>
 <p>To receive a string use.<br />
 <code class="literal">HserGetString</code> ( mystring )</p>
 <p>To a string via usart2 use.<br />

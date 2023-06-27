@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="overview_apple_macos_great_cow_basic"></span>Overview - Apple macOS Great Cow BASIC
+### <span id="overview_apple_macos_gcbasic"></span>Overview - Apple macOS GCBASIC
 
 </div>
 
@@ -16,57 +16,53 @@
 
 <span class="strong">**Introduction**</span>
 
-The Great Cow BASIC compiler can be used with the Apple macOS operating
-system. It should run on any version from Snow Leopard 10.6 and above.
-It is guaranteed to run on both High Sierra 10.13 and Mojave 10.14 which
-have been extensively tested.
+The GCBASIC compiler can be used with the Apple macOS operating system.
+It should run on any version from Snow Leopard 10.6 and above. It is
+guaranteed to run on both High Sierra 10.13 and Mojave 10.14 which have
+been extensively tested.
 
 You have a choice to make. You can either:
 
 <div class="orderedlist">
 
 1.  download a macOS installer which will install a precompiled 64 bit
-    binary for the Great Cow BASIC compiler along with support files and
-    some optional components; or
-2.  download, compile and install the Great Cow BASIC compiler from the
-    source files.
+    binary for the GCBASIC compiler along with support files and some
+    optional components; or
+2.  download, compile and install the GCBASIC compiler from the source
+    files.
 
 </div>
 
 There are instructions below for both choices. If I was you, I would use
-the macOS Great Cow BASIC Installer and save valuable programming time
-:-)
+the macOS GCBASIC Installer and save valuable programming time :-)
 
-<span class="strong">**Instructions for using the Great Cow BASIC
+<span class="strong">**Instructions for using the GCBASIC
 Installer**</span>
 
 <div class="orderedlist">
 
-1.  Download the Great Cow BASIC - macOS Installer disk image (.dmg)
-    file from
-    <https://sourceforge.net/projects/gcbasic/files/GCBasic-macOS-Installer.dmg/download>
+1.  Download the GCBASIC - macOS Installer disk image (.dmg) file from
+    <a href="https://sourceforge.net/projects/gcbasic/files/GCBasic-macOS-Installer.dmg/download" class="link">sourceforge.net/projects/gcbasic/files/GCBasic-macOS-Installer.dmg/download</a>
 2.  Double click the .dmg file to mount it on your Desktop and a window
     will open which contains the Installer.
 3.  Double click the REAME\_FIRST.txt file and read it for any important
     information you may need before proceeding.
-4.  Double click the Great Cow BASIC icon and follow the installer
-    prompts.
+4.  Double click the GCBASIC icon and follow the installer prompts.
 
 </div>
 
-<span class="strong">**Instructions for building your own Great Cow
-BASIC binary**</span>
+<span class="strong">**Instructions for building your own GCBASIC
+binary**</span>
 
-Complete the following steps to compile and install the Great Cow BASIC
+Complete the following steps to compile and install the GCBASIC
 compiler:
 
 <div class="orderedlist">
 
 1.  Download the FreeBASIC 1.06 macOS binary compilation from:
-    <http://tmc.castleparadox.com/temp/fbc-1.06-darwin-wip20160505.tar.bz2>
-2.  Download the Great Cow BASIC UNIX Source Distribution from
-    SourceForge at
-    <http://gcbasic.sourceforge.net/Typesetter/index.php/Download>
+    <a href="http://tmc.castleparadox.com/temp/fbc-1.06-darwin-wip20160505.tar.bz2" class="link">tmc.castleparadox.com/temp/fbc-1.06-darwin-wip20160505.tar.bz2</a>
+2.  Download the GCBASIC UNIX Source Distribution from SourceForge at
+    <a href="http://gcbasic.sourceforge.net/Typesetter/index.php/Download" class="link">gcbasic.sourceforge.net/Typesetter/index.php/Download</a>
 3.  Note: the following instructions assume the distribution file is
     named GreatCowBASIC-UNIX-v0\_98\_05.rar however the version number
     (v0\_98\_05) may change before these instructions are updated, so
@@ -76,10 +72,10 @@ compiler:
     compiler and FreeBASIC needs the real gcc due to a certain use of
     goto…​ so, you can compile your own version of gcc following the
     instructions at
-    <https://solarianprogrammer.com/2017/05/21/compiling-gcc-macos/> or
-    you can take the low road and just download the pre-compiled binary
-    version from
-    <https://github.com/sol-prog/macos-gcc-binary/releases/download/v8.3/gcc-8.3.macos.tar.bz2>
+    <a href="https://solarianprogrammer.com/2017/05/21/compiling-gcc-macos/" class="link">solarianprogrammer.com/2017/05/21/compiling-gcc-macos/</a>
+    or you can take the low road and just download the pre-compiled
+    binary version from
+    <a href="https://github.com/sol-prog/macos-gcc-binary/releases/download/v8.3/gcc-8.3.macos.tar.bz2" class="link">github.com/sol-prog/macos-gcc-binary/releases/download/v8.3/gcc-8.3.macos.tar.bz2</a>
 5.  Open a Terminal window (Terminal can be found in Applications &gt;
     Utilities).
 6.  Move gcc-8.3.tar.bz2 from your Downloads directory to your Home
@@ -175,9 +171,9 @@ This will produce a new directory called fbc-1.06.
 
 <div class="orderedlist">
 
-1.  Move the Great Cow BASIC compressed tar file from your Downloads
-    directory to your home directory by typing the following command in
-    your Terminal window:
+1.  Move the GCBASIC compressed tar file from your Downloads directory
+    to your home directory by typing the following command in your
+    Terminal window:
 
 </div>
 
@@ -187,8 +183,8 @@ This will produce a new directory called fbc-1.06.
 
 <div class="orderedlist">
 
-1.  Unpack the Great Cow BASIC compressed tar file by typing these
-    commands in your Terminal window:
+1.  Unpack the GCBASIC compressed tar file by typing these commands in
+    your Terminal window:
 
 </div>
 
@@ -214,8 +210,8 @@ it for free from the App Store.
 
 <div class="orderedlist">
 
-1.  Compile the Great Cow BASIC binary (gcbasic) by typing the following
-    command into your Terminal window:
+1.  Compile the GCBASIC binary (gcbasic) by typing the following command
+    into your Terminal window:
 
 </div>
 
@@ -235,8 +231,8 @@ macOS).
 
 <div class="orderedlist">
 
-1.  Confirm the proper execution, and the version, of Great Cow BASIC by
-    typing the following command in the Terminal window:
+1.  Confirm the proper execution, and the version, of GCBASIC by typing
+    the following command in the Terminal window:
 
 </div>
 
@@ -249,19 +245,20 @@ editor and compile those files with the gcbasic compiler.
 
 <span class="strong">**Programming microcontrollers**</span>
 
-To program your microcontroller with your Great Cow BASIC-created hex
-file, you will need additional hardware and software.
+To program your microcontroller with your GCBASIC-created hex file, you
+will need additional hardware and software.
 
 <div class="orderedlist">
 
 1.  For Microchip PIC microcontroller programming, you might find what
     you need at:
-    <https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>
+    <a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>
     and the macOS version of the `pk2cmd` v1.2 command line programming
     software.
 2.  For Atmel AVR microcontroller programming, you will need the
     `avrdude` programming software. Check here:
-    <http://www.nongnu.org/avrdude/> for it.
+    <a href="http://www.nongnu.org/avrdude/" class="link">www.nongnu.org/avrdude/</a>
+    for it.
 
 </div>
 
@@ -274,11 +271,11 @@ programming software.
 
 -   For Microchip, the PICKit 2 and PICkit 3 standalone GUI software or
     even better the PICkitPlus software
-    (<https://sourceforge.net/projects/pickit3plus/>) for both the
-    PICkit 2
-    (<https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>)
+    (<a href="https://sourceforge.net/projects/pickit3plus/" class="link">sourceforge.net/projects/pickit3plus/</a>)
+    for both the PICkit 2
+    (<a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>)
     and PICkit 3
-    (<https://www.microchip.com/Developmenttools/ProductDetails/PG164130>)
+    (<a href="https://www.microchip.com/Developmenttools/ProductDetails/PG164130" class="link">www.microchip.com/Developmenttools/ProductDetails/PG164130</a>)
     which has fixed various bugs in those programs and been updated to
     program the latest Microchip 8 bit microcontrollers.
 
@@ -286,11 +283,11 @@ programming software.
 
 <span class="strong">**Help**</span>
 
-Great Cow BASIC Help documentation is installed in the Documentation
+GCBASIC Help documentation is installed in the Documentation
 subdirectory in your GreatCowBasic directory.
 
 If at any time you encounter an issue and need help, you will find it
-over at the friendly Great Cow BASIC discussion forums at
-<https://sourceforge.net/p/gcbasic/discussion/>
+over at the friendly GCBASIC discussion forums at
+<a href="https://sourceforge.net/p/gcbasic/discussion/" class="link">sourceforge.net/p/gcbasic/discussion/</a>
 
 </div>

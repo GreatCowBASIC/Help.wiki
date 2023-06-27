@@ -21,7 +21,7 @@ device using the serial protocal called I2C.
 
 This program uses the hardware I2C module within the microcontroller. If
 your microcontroller does not have a hardware I2C module then please use
-the software I2C Great Cow BASIC ibrary.
+the software I2C GCBASIC ibrary.
 
 This program has three sections.
 

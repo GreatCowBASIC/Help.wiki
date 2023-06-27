@@ -38,7 +38,7 @@ later.
 <span class="strong">**Example:**</span>
 
 ``` screen
-    'Blink LED sample program for Great Cow BASIC
+    'Blink LED sample program for GCBASIC
     'Controls an LED on PORTB bit 0.
 
     'Set chip model and config options

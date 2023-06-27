@@ -29,9 +29,9 @@ Elektor Magazine.
 <span class="strong">**Relevant Constants:**</span>
 
 Specific constants are used to control settings for the Liquid Crystal
-Display routines included with Great Cow BASIC. To set these constants
-the main program should specific constants to support the connection
-mode using \#define.
+Display routines included with GCBASIC. To set these constants the main
+program should specific constants to support the connection mode using
+\#define.
 
 When using connection mode 1, only two constants must be set - all
 others are optional or can be ignored.

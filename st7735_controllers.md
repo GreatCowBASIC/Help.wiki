@@ -18,12 +18,12 @@ This section covers GLCD devices that use the ST7735 graphics
 controller. The ST7735 or ST7735R is a single-chip controller/driver for
 262K-color, graphic type TFT-LCD.
 
-Great Cow BASIC supports 65K-color mode operations.
+GCBASIC supports 65K-color mode operations.
 
-The Great Cow BASIC constants shown below control the configuration of
-the ST7735 or ST7735R controller.    Great Cow BASIC supports an 8 bit
-bus connectivity. The 8 bit must be a single port of consective bits -
-this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+ST7735 or ST7735R controller.    GCBASIC supports an 8 bit bus
+connectivity. The 8 bit must be a single port of consective bits - this
+is shown in the tables below.
 
 To use the ST7735 driver simply include the following in your user code.
 This will initialise the driver.
@@ -42,8 +42,8 @@ This will initialise the driver.
     #define GLCD_SCK    porta.5           'example port setting
 ```
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -136,8 +136,8 @@ MASTERULTRAFAST for specific AVRs only.</p></td>
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.  
+The GCBASIC constants for control display characteristics are shown in
+the table below.  
 
 <div class="informaltable">
 
@@ -164,7 +164,7 @@ This cannot be changed</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p><code class="literal">GLCDFontWidth</code></p></td>
-<td style="text-align: left;"><p>Specifies the font width of the Great Cow BASIC font set.</p></td>
+<td style="text-align: left;"><p>Specifies the font width of the GCBASIC font set.</p></td>
 <td style="text-align: center;"><p><code class="literal">6</code></p></td>
 </tr>
 </tbody>
@@ -172,25 +172,25 @@ This cannot be changed</p></td>
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
-| <span class="strong">**Command**</span> | <span class="strong">**Purpose**</span>                                                  | <span class="strong">**Example**</span>                                                                                                                                                   |
-|:----------------------------------------|:-----------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `GLCDCLS`                               | Clear screen of GLCD                                                                     | `GLCDCLS`                                                                                                                                                                                 |
-| `GLCDPrint`                             | Print string of characters on GLCD using GCB font set                                    | `GLCDPrint( Xposition, Yposition, Stringvariable )`                                                                                                                                       |
-| `GLCDDrawChar`                          | Print character on GLCD using GCB font set                                               | `GLCDDrawChar( Xposition, Yposition, CharCode )`                                                                                                                                          |
-| `GLCDDrawString`                        | Print characters on GLCD using GCB font set                                              | `GLCDDrawString( Xposition, Yposition, Stringvariable )`                                                                                                                                  |
-| `Box`                                   | Draw a box on the GLCD to a specific size                                                | `Box ( Xposition1, Yposition1, Xposition2, Yposition2, [Optional In LineColour as 0 or 1] )`                                                                                              |
-| `FilledBox`                             | Draw a box on the GLCD to a specific size that is filled with the foreground colour.     | `FilledBox (Xposition1, Yposition1, Xposition2, Yposition2, [Optional In LineColour 0 or 1] )`                                                                                            |
-| `Line`                                  | Draw a line on the GLCD to a specific length that is filled with the specific attribute. | `Line ( Xposition1, Yposition1, Xposition2, Yposition2, [Optional In LineColour 0 or 1] )`                                                                                                |
-| `PSet`                                  | Set a pixel on the GLCD at a specific position that is set with the specific attribute.  | `PSet(Xposition, Yposition, Pixel Colour 0 or 1)`                                                                                                                                         |
-| `GLCDWriteByte`                         | Set a byte value to the controller, see the datasheet for usage.                         | `GLCDWriteByte (LCDByte)`                                                                                                                                                                 |
-| `GLCDReadByte`                          | Read a byte value from the controller, see the datasheet for usage.                      | `bytevariable = GLCDReadByte`                                                                                                                                                             |
-| `ST7735_[color]`                        | Specify color as a parameter for many GLCD commands                                      | Any color can be defined using a valid hexidecimal word value between 0x0000 to 0xFFFF., see <http://www.barth-dev.de/online/rgb565-color-picker/> for a wider range of color parameters. |
+| <span class="strong">**Command**</span> | <span class="strong">**Purpose**</span>                                                  | <span class="strong">**Example**</span>                                                                                                                                                                                                                         |
+|:----------------------------------------|:-----------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `GLCDCLS`                               | Clear screen of GLCD                                                                     | `GLCDCLS`                                                                                                                                                                                                                                                       |
+| `GLCDPrint`                             | Print string of characters on GLCD using GCB font set                                    | `GLCDPrint( Xposition, Yposition, Stringvariable )`                                                                                                                                                                                                             |
+| `GLCDDrawChar`                          | Print character on GLCD using GCB font set                                               | `GLCDDrawChar( Xposition, Yposition, CharCode )`                                                                                                                                                                                                                |
+| `GLCDDrawString`                        | Print characters on GLCD using GCB font set                                              | `GLCDDrawString( Xposition, Yposition, Stringvariable )`                                                                                                                                                                                                        |
+| `Box`                                   | Draw a box on the GLCD to a specific size                                                | `Box ( Xposition1, Yposition1, Xposition2, Yposition2, [Optional In LineColour as 0 or 1] )`                                                                                                                                                                    |
+| `FilledBox`                             | Draw a box on the GLCD to a specific size that is filled with the foreground colour.     | `FilledBox (Xposition1, Yposition1, Xposition2, Yposition2, [Optional In LineColour 0 or 1] )`                                                                                                                                                                  |
+| `Line`                                  | Draw a line on the GLCD to a specific length that is filled with the specific attribute. | `Line ( Xposition1, Yposition1, Xposition2, Yposition2, [Optional In LineColour 0 or 1] )`                                                                                                                                                                      |
+| `PSet`                                  | Set a pixel on the GLCD at a specific position that is set with the specific attribute.  | `PSet(Xposition, Yposition, Pixel Colour 0 or 1)`                                                                                                                                                                                                               |
+| `GLCDWriteByte`                         | Set a byte value to the controller, see the datasheet for usage.                         | `GLCDWriteByte (LCDByte)`                                                                                                                                                                                                                                       |
+| `GLCDReadByte`                          | Read a byte value from the controller, see the datasheet for usage.                      | `bytevariable = GLCDReadByte`                                                                                                                                                                                                                                   |
+| `ST7735_[color]`                        | Specify color as a parameter for many GLCD commands                                      | Any color can be defined using a valid hexidecimal word value between 0x0000 to 0xFFFF., see <a href="http://www.barth-dev.de/online/rgb565-color-picker/" class="link">www.barth-dev.de/online/rgb565-color-picker/</a> for a wider range of color parameters. |
 
 </div>
 

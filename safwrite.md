@@ -32,8 +32,8 @@ can be accessed later for use in a user program.
 `location` represents the location or relative address to write. The
 location will range from location 0 to SAF\_BYTES - 1, or for all
 practical purposes 0-255 since all PIC Microcontrollers with SAFM
-support 256 bytes of SAF Memory.    HEF\_BYTES is a Great Cow BASIC
-constant that represents the number of bytes of SAF Memory.  
+support 256 bytes of SAF Memory.    HEF\_BYTES is a GCBASIC constant
+that represents the number of bytes of SAF Memory.  
   
 `data` is the data that is to be written to the SAFM location.    This
 can be a byte value or a byte variable.  

@@ -93,8 +93,7 @@ command the following criteria must be true.
 2.  `#DEFINE LCD_NO_RW` is not defined
 3.  An I\\O pin is connected between the microcontroller and the RW
     connection on the LCD Display
-4.  `'DEFINE LCD_RW  port.pin` is defined in the Great Cow BASIC source
-    code
+4.  `'DEFINE LCD_RW  port.pin` is defined in the GCBASIC source code
 
 </div>
 

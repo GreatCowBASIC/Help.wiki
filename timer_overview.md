@@ -14,10 +14,10 @@
 
 </div>
 
-Great Cow BASIC supports methods to set, clear, read, start and stop the
+GCBASIC supports methods to set, clear, read, start and stop the
 microcontroller timers.
 
-Great Cow BASIC supports the following timers.
+GCBASIC supports the following timers.
 
 ``` screen
     Timer 0
@@ -59,9 +59,9 @@ resolution, where a high resolution requires a high clock frequency and
 range where a high clock frequency willl cause the timer to overflow
 more quickly. For example, achieving 1 us resolution and a 1 sec maximum
 period using a 16-bit timer may require some clever thinking when using
-8-bit timers. Please ask for advice via the Great Cow BASIC forum, or,
-search for some of the many great resources on the internet to calculate
-a Prescaler value.
+8-bit timers. Please ask for advice via the GCBASIC forum, or, search
+for some of the many great resources on the internet to calculate a
+Prescaler value.
 
 <span class="strong">**Common Langauge:**</span>
 
@@ -99,14 +99,13 @@ between Atmel AVR and Microchip PIC microcontrollers.
 
 <span class="strong">**Timer Best Practices:**</span>
 
-Initialising microcontrollers with very limited RAM using Great Cow
-BASIC needs carefull consideration. RAM may be need to be optimised by
-using ASM to control the timers. You can use Great Cow BASIC to create
-the timer related Great Cow BASIC ASM code then manually edit the Great
-Cow BASIC ASM to optmise RAM usage. Add your revised and optimised ASM
-back into your program and then remove the no longer required calls the
-the Great Cow BASIC methods. If you need advice on this subject please
-ask for advice via the Great Cow BASIC forum.
+Initialising microcontrollers with very limited RAM using GCBASIC needs
+carefull consideration. RAM may be need to be optimised by using ASM to
+control the timers. You can use GCBASIC to create the timer related
+GCBASIC ASM code then manually edit the GCBASIC ASM to optmise RAM
+usage. Add your revised and optimised ASM back into your program and
+then remove the no longer required calls the the GCBASIC methods. If you
+need advice on this subject please ask for advice via the GCBASIC forum.
 
 <span class="strong">**Using Timers 2/4/6/8 on Microchip PIC
 microcontrollers.**</span>
@@ -122,8 +121,7 @@ sources and supports more prescale values.
 
 The timer type for a Microchip PIC microcontroller can be determined by
 checking for the existence of a T2CLKCON register, either in the
-Datasheet or in the Great Cow BASIC "dat file" for the specific
-microcontroller.
+Datasheet or in the GCBASIC "dat file" for the specific microcontroller.
 
 If the microcontroller DOES NOT have a T2CLKCON register then ALL Timer
 2/4/6/8 timers on that chip are the first type, and are configured
@@ -144,7 +142,7 @@ using:
 The possible <span class="emphasis">*Source*</span>, <span
 class="emphasis">*PreScale*</span> and <span
 class="emphasis">*PostScale*</span> constants for each type are shown in
-the Great Cow BASIC Help file. See each timer for the constants.
+the GCBASIC Help file. See each timer for the constants.
 
 The "Period" of these timers is determined by the system clock speed,
 the prescale value and 8-bit value in the respective timer period

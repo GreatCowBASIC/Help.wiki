@@ -16,8 +16,8 @@
 
 <span class="strong">**Explanation:**</span>
 
-Great Cow BASIC can draw circles using the midpoint circle algorithm.
-The midpoint circle algorithm determines the points needed for drawing a
+GCBASIC can draw circles using the midpoint circle algorithm. The
+midpoint circle algorithm determines the points needed for drawing a
 circle. The algorithm is a variant of
 <a href="https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm" class="link">Bresenham’s line algorithm</a>,
 and is thus sometimes known as Bresenham’s circle algorithm, although
@@ -25,7 +25,7 @@ not actually invented by
 <a href="https://en.wikipedia.org/wiki/Jack_Elton_Bresenham" class="link">Jack E. Bresenham</a>.
 
 The example program below show the midpoint circle algorithm within
-Great Cow BASIC.
+GCBASIC.
 
 <span class="strong">**Example Output on GLCD Device:**</span>
 

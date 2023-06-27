@@ -36,7 +36,7 @@ power, so that it is possible to make a display system with the fewest
 components and minimal power consumption.
 
 There are different types of ST75xx GLCDs.   The table below shows the
-different types and the Great Cow BASIC support.
+different types and the GCBASIC support.
 
 <div class="informaltable">
 
@@ -54,9 +54,9 @@ The ST7567 embeds with contrast control, display RAM and it is suitable
 for many compact portable applications, such as mobile phone
 sub-display, MP3 player and calculator, etc.
 
-The Great Cow BASIC constants shown below control the configuration of
-the ST7567 controller.    Great Cow BASIC supports SPI and I2C software
-connectivity - this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+ST7567 controller.    GCBASIC supports SPI and I2C software connectivity
+- this is shown in the tables below.
 
 The ST7567 library supports 128 \* 64 pixels.
 
@@ -115,8 +115,8 @@ or,
     #define RES_ST7567  PortB.5
 ```
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -127,8 +127,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for SPI/S4Wire control display
-characteristics are shown in the table below.
+The GCBASIC constants for SPI/S4Wire control display characteristics are
+shown in the table below.
 
 <div class="informaltable">
 
@@ -145,8 +145,8 @@ characteristics are shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -198,9 +198,9 @@ When selected ONLY text related commands are suppored. For grapical commands you
 
 </div>
 
-The Great Cow BASIC variables for control display characteristics are
-shown in the table below. These variables control the user definable
-parameters of a specific GLCD.
+The GCBASIC variables for control display characteristics are shown in
+the table below. These variables control the user definable parameters
+of a specific GLCD.
 
 <div class="informaltable">
 
@@ -247,8 +247,8 @@ For mono GLCDs the default is non-white or 0x0000.</p></td>
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -269,8 +269,8 @@ table below.
 
 </div>
 
-The Great Cow BASIC specific commands for this GLCD are shown in the
-table below.
+The GCBASIC specific commands for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -293,7 +293,7 @@ Parameter is dim value</p></td>
 </div>
 
 This example shows how to drive a ST7567 based Graphic I2C LCD module
-with the built in commands of Great Cow BASIC using Full Mode GLCD
+with the built in commands of GCBASIC using Full Mode GLCD
 
 ``` screen
     #CHIP 18F26Q71
@@ -357,7 +357,7 @@ with the built in commands of Great Cow BASIC using Full Mode GLCD
 
     ; ----- Main program
 
-        GLCDPrint 0, 0,   "Great Cow BASIC"
+        GLCDPrint 0, 0,   "GCBASIC"
         GLCDPrint (0, 16, "Anobium 2023")
         GLCDPrint (0, 32, "Portability Demo")
         GLCDPrint (0, 48, ChipNameStr )
@@ -411,8 +411,7 @@ with the built in commands of Great Cow BASIC using Full Mode GLCD
   
   
 This example shows how to drive a ST7567 based Graphic I2C LCD module
-with the built in commands of Great Cow BASIC using Low Memory Mode
-GLCD.  
+with the built in commands of GCBASIC using Low Memory Mode GLCD.  
 Note the use of `GLCD_Open_PageTransaction` and
 `GLCD_Close_PageTransaction` to support the Low Memory Mode of operation
 and the contraining of all GLCD commands with the transaction commands.
@@ -447,7 +446,7 @@ program.
     'In this example Code would be GLCD_Open_PageTransaction 0,1 been enough
     'But it is allowed to use GLCD_Open_PageTransaction 0,7 to show the full screen update
     GLCD_Open_PageTransaction 0,7
-       GLCDPrint 0, 0, "Great Cow BASIC"
+       GLCDPrint 0, 0, "GCBASIC"
        GLCDPrint (0, 16, "Anobium 2023")
     GLCD_Close_PageTransaction
     wait 3 s
@@ -501,7 +500,7 @@ program.
 
   
 This example shows how to drive a ST7567 based Graphic SPI LCD module
-with the built in commands of Great Cow BASIC.  
+with the built in commands of GCBASIC.  
 
 ``` screen
     #chip  {any valid chip}

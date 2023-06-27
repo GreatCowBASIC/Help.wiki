@@ -16,12 +16,12 @@
 
 <span class="strong">**Introduction:**</span>
 
-The LCD routines in this section allow Great Cow BASIC programs to
-control an alphanumeric Liquid Crystal Displays based on the <span
+The LCD routines in this section allow GCBASIC programs to control an
+alphanumeric Liquid Crystal Displays based on the <span
 class="strong">**HD44780**</span> IC. This covers most 16 x 1, 16 x 2,
 20 x 4 and 40 x 4 LCD displays.
 
-The Great Cow BASIC methods allow the displays to be connected to the
+The GCBASIC methods allow the displays to be connected to the
 microcontroller
 
 <span class="strong">**Connection Modes:**</span>
@@ -140,8 +140,8 @@ also known as 4004 type LCD displays.</p></td>
 ### Communication Performance
 
 There may be a need to change the communication performance for a
-specific LCD as some LCD’s are slower to operate. Great Cow BASIC
-supports change the communications speed.
+specific LCD as some LCD’s are slower to operate. GCBASIC supports
+change the communications speed.
 
 To change the performance (communications speed) of the LCD use
 `#DEFINE LCD_SPEED`. This method allows the timing to be optimised.
@@ -213,8 +213,7 @@ command the following criteria must be true.
 2.  `#DEFINE LCD_NO_RW` is not defined
 3.  An I\\O pin is connected between the microcontroller and the RW
     connection on the LCD Display
-4.  `'DEFINE LCD_RW  port.pin` is defined in the Great Cow BASIC source
-    code
+4.  `'DEFINE LCD_RW  port.pin` is defined in the GCBASIC source code
 
 </div>
 

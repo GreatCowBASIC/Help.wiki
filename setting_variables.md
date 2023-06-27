@@ -27,8 +27,8 @@
 `data` can be either a fixed value (such as 157), another variable, or a
 sum.  
 All unknown byte variables are assigned Zero. A variable with the name
-of <span class="strong">**Forever**</span> is not defined by Great Cow
-BASIC and therefore defaults to the value of zero.  
+of <span class="strong">**Forever**</span> is not defined by GCBASIC and
+therefore defaults to the value of zero.  
 If `data` is a fixed value, it must be an integer between 0 and 255
 inclusive.  
 If `data` is a calculation, then it may have any of the following
@@ -60,8 +60,8 @@ FALSE (0) if the condition is false, or TRUE (255) if the condition is
 true.  
 The `And`, `Or`, `Xor` and `Not` operators function both as bitwise and
 logical operators.  
-Great Cow BASIC understands order of operations. If multiple operands
-are present, they will be processed in this order:  
+GCBASIC understands order of operations. If multiple operands are
+present, they will be processed in this order:  
 
 ``` screen
     Brackets
@@ -73,9 +73,9 @@ are present, they will be processed in this order:
 ```
 
   
-There are several modes in which variables can be set. Great Cow BASIC
-will automatically use a different mode for each calculation, depending
-on the type of variable being set. If a byte variable is being set, byte
+There are several modes in which variables can be set. GCBASIC will
+automatically use a different mode for each calculation, depending on
+the type of variable being set. If a byte variable is being set, byte
 mode will be used; if a word variable is being set, word mode will be
 used. If a byte is being set but the calculation involves numbers larger
 than 255, word mode can be used by adding \[WORD\] to the start of one
@@ -86,9 +86,9 @@ the Variables article for more information.
 <span class="strong">**And with other operations**</span>
 
 The order of operations, comparison operations have a higher precedence
-than boolean operations.  Great Cow BASIC behaves the same way as most
-other languages.  Source code like this (randomly taken from
-glcd\_ili9326.h) works.
+than boolean operations.  GCBASIC behaves the same way as most other
+languages.  Source code like this (randomly taken from glcd\_ili9326.h)
+works.
 
 ``` screen
 if GLCDfntDefaultSize = 2 and CurrCharRow = 7 then
@@ -119,7 +119,7 @@ This will fail as the order of precendence as shown below.
 
 <span class="strong">**Divide or division**</span>
 
-Great Cow BASIC support division.
+GCBASIC support division.
 
 When using division you will get accurate results, within the
 limitations of integer numbers, by completing any multiplication first
@@ -180,8 +180,8 @@ used to including it in other BASIC dialects.
 <span class="strong">**Setting Explicit Bits of a
 Variable/Register:**</span>  
   
-Great Cow BASIC supports the method setting a specific bit of a variable
-or register. Use the following method:  
+GCBASIC supports the method setting a specific bit of a variable or
+register. Use the following method:  
 
 ``` screen
     'variable.bit method
@@ -192,11 +192,11 @@ or register. Use the following method:
 
   
 
-To set more than one bit in one command Great Cow BASIC supports the
-bits method.  
+To set more than one bit in one command GCBASIC supports the bits
+method.  
 
-Great Cow BASIC also supports setting specific bits of a variable or
-register. Use the following method:  
+GCBASIC also supports setting specific bits of a variable or register.
+Use the following method:  
 
 ``` screen
     'variable.bitS method
@@ -216,12 +216,12 @@ another variable as the setting value (at v0.98.00).
 <span class="strong">**Setting Explicit Bits of a Variable/Register with
 Error Handling**</span>  
   
-To set more than one bit in one command Great Cow BASIC supports the
-bits method.  
+To set more than one bit in one command GCBASIC supports the bits
+method.  
 
-Great Cow BASIC also supports setting specific bits of a variable or
-register with error handling. Use this method to prevent errors when a
-specified bit does not exist.  
+GCBASIC also supports setting specific bits of a variable or register
+with error handling. Use this method to prevent errors when a specified
+bit does not exist.  
 
 The `[canskip]` prefix will handle the error condition when a specific
 bit or specific bits do not exist. The following example shows the

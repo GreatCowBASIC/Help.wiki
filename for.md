@@ -39,8 +39,8 @@ how many times the code has run. When the For command is first executed,
 loops, `increment` is added to `counter`, until `counter` is equal to
 `end`. Then, the program continues beyond the Next.
 
-`Step` and `increment` are optionals. If Step is not specified, Great
-Cow BASIC will increment `counter` by 1 each time the code is run.
+`Step` and `increment` are optionals. If Step is not specified, GCBASIC
+will increment `counter` by 1 each time the code is run.
 
 `increment` can be a positive or negative constant or an integer.
 
@@ -52,8 +52,8 @@ specific condition.
 ### Warning
 
 `#define USELEGACYFORNEXT` to enable legacy FOR-NEXT support.   The
-Great Cow BASIC compiler was revised in 2021 to improve the handling of
-the FOR-NEXT support.   You can revert to the legacy FOR-NEXT support by
+GCBASIC compiler was revised in 2021 to improve the handling of the
+FOR-NEXT support.   You can revert to the legacy FOR-NEXT support by
 using `#DEFINE USELEGACYFORNEXT` but using this legacy support will
 cause your program to operate incorrectly.    The use of
 `#DEFINE USELEGACYFORNEXT` is NOT recommended.

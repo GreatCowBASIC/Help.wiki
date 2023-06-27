@@ -16,10 +16,10 @@
 
 <span class="strong">**About Comments**</span>
 
-Adding comments to your Great Cow BASIC program can be done using a
-number of methods.    Explanatory notes embedded within the code.  
-Comments are used to remind yourself and to inform others about the
-function of your program.   Comments are ignored by the compiler
+Adding comments to your GCBASIC program can be done using a number of
+methods.    Explanatory notes embedded within the code.   Comments are
+used to remind yourself and to inform others about the function of your
+program.   Comments are ignored by the compiler
 
 You can comment out sections of code if you want just by placing an
 apostrophe at the beginning of each line. The SynGCB IDE has a feature
@@ -41,9 +41,9 @@ comment out chunks of code while debugging applications.
 
 Warning: Great Cow Graphical BASIC uses semi-colons to mark comments
 that it has inserted automatically. It does not read these comments when
-opening a file, so any comments in a Great Cow BASIC program starting
-with a semi-colon will be deleted if the program is opened using Great
-Cow Graphical BASIC.
+opening a file, so any comments in a GCBASIC program starting with a
+semi-colon will be deleted if the program is opened using Great Cow
+Graphical BASIC.
 
 <span class="strong">**Example:**</span>
 

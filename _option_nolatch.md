@@ -24,8 +24,8 @@ This option disables PORTx to LATx redirection.
 
 <span class="strong">**Introduction:**</span>
 
-The Great Cow BASIC compiler will redirect all I/O pin writes from PORTx
-to LATx registers on 16F1/18F Microchip PIC microcontrollers.
+The GCBASIC compiler will redirect all I/O pin writes from PORTx to LATx
+registers on 16F1/18F Microchip PIC microcontrollers.
 
 The Microchip PIC mid-range microcontrollers use a sequence known as
 <span class="strong">**Read-Modify-Write**</span> (RMW) when changing an
@@ -55,9 +55,9 @@ hand, if the capacitor is discharged, it acts like a short circuit,
 forcing the pin to '0' state, and, therefore, a read of the PORT
 register will return 0, even though we wrote a 1 to it.
 
-Great Cow BASIC resolves this issue using the LATx register when writing
-to ports, rather than using PORTx registers. Writing to a LATx register
-is equivalent to writing to a PORTx register, but readings from LATx
+GCBASIC resolves this issue using the LATx register when writing to
+ports, rather than using PORTx registers. Writing to a LATx register is
+equivalent to writing to a PORTx register, but readings from LATx
 registers return the data value held in the port latch, regardless of
 the state of the actual pin. So, for reading use PORTx.
 

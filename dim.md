@@ -38,10 +38,9 @@ and 2) arrays.
 
 Available on all microcontrollers.
 
-The `Dim` variable command is used to instruct Great Cow BASIC to
-allocate variables or to create alternate names for existing variables
-(using Alias) or to create variables at a specific memory location
-(using At).
+The `Dim` variable command is used to instruct GCBASIC to allocate
+variables or to create alternate names for existing variables (using
+Alias) or to create variables at a specific memory location (using At).
 
 The `Dim array` command also sets up array variables. The maximum array
 size is determined by the parameter `size` is dynamically allocated by
@@ -57,14 +56,13 @@ variable types can hold values over different ranges, and use different
 amounts of RAM. See the <a href="" class="link">Variables</a> article
 for more information.
 
-When multiple variables are included on the one line, Great Cow BASIC
-will set them all to the type that is specified at the end of the line.
-If there is no type specified, then Great Cow BASIC will make the
-variable a byte.
+When multiple variables are included on the one line, GCBASIC will set
+them all to the type that is specified at the end of the line. If there
+is no type specified, then GCBASIC will make the variable a byte.
 
 `Alias` creates a variable using the same memory location as one or more
-other variables.   It is mainly used internally in Great Cow BASIC to
-treat system variables as a word.   For example, this command is used to
+other variables.   It is mainly used internally in GCBASIC to treat
+system variables as a word.   For example, this command is used to
 create a word variable, made up from the two memory locations used to
 store the result of an A/D conversion.  \`Alias\` is mutually exclusive
 to `At` and therefore `Alias` and `At` on the same declaration line will
@@ -73,10 +71,10 @@ cause an compiler error.
 `AT` a variable can be placed at a specific location in the data memory
 of the chip using the At option.   \`<span
 class="emphasis">*location*</span>\` will be used whether it is a valid
-location or not, but a warning will be generated if Great Cow BASIC has
-already allocated the memory, or if the memory does not appear to be
-valid.   This can be used for peripherals that have multi byte buffers
-in RAM.  \`At\` is mutually exclusive to `Alias` and therefore `At` and
+location or not, but a warning will be generated if GCBASIC has already
+allocated the memory, or if the memory does not appear to be valid.
+  This can be used for peripherals that have multi byte buffers in
+RAM.  \`At\` is mutually exclusive to `Alias` and therefore `At` and
 `Alias` on the same declaration line will cause an compiler error.
 
 ``` screen

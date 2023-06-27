@@ -43,9 +43,9 @@ selected by setting the correct constant.
 To use the UC1601 driver simply include the following in your user code.
 This will initialise the driver.
 
-The Great Cow BASIC constants shown below control the configuration of
-the UC1601 controller.    Great Cow BASIC supports hardware I2C &
-software I2C connectivity - this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+UC1601 controller.    GCBASIC supports hardware I2C & software I2C
+connectivity - this is shown in the tables below.
 
 To use the UC1601 drivers simply include one of the following
 configuration.
@@ -68,8 +68,8 @@ configuration.
     #define I2C_DISABLE_INTERRUPTS ON
 ```
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -80,8 +80,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -133,9 +133,9 @@ When selected ONLY text related commands are suppored. For grapical commands you
 
 </div>
 
-The Great Cow BASIC variables for control display characteristics are
-shown in the table below. These variables control the user definable
-parameters of a specific GLCD.
+The GCBASIC variables for control display characteristics are shown in
+the table below. These variables control the user definable parameters
+of a specific GLCD.
 
 <div class="informaltable">
 
@@ -182,8 +182,8 @@ For mono GLCDs the default is non-white or 0x0000.</p></td>
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -206,8 +206,8 @@ table below.
 
 </div>
 
-The Great Cow BASIC specific commands for this GLCD are shown in the
-table below.
+The GCBASIC specific commands for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -241,7 +241,7 @@ For a UC1601 datasheet, please refer
 <a href="http://gcbasic.sourceforge.net/library/DISPLAY/UC1601.pdf" class="link">here</a>.
 
 This example shows how to drive a UC1601 based Graphic I2C LCD module
-with the built in commands of Great Cow BASIC using Full Mode GLCD
+with the built in commands of GCBASIC using Full Mode GLCD
 
 ``` screen
         ; ----- Configuration
@@ -282,8 +282,7 @@ with the built in commands of Great Cow BASIC using Full Mode GLCD
   
   
 This example shows how to drive a UC1601 based Graphic I2C LCD module
-with the built in commands of Great Cow BASIC using Low Memory Mode
-GLCD.  
+with the built in commands of GCBASIC using Low Memory Mode GLCD.  
 Note the use of `GLCD_Open_PageTransaction` and
 `GLCD_Close_PageTransaction` to support the Low Memory Mode of operation
 and the contraining of all GLCD commands with the transaction commands.
@@ -316,7 +315,7 @@ program.
     'In this example Code would be GLCD_Open_PageTransaction 0,1 been enough
     'But it is allowed to use GLCD_Open_PageTransaction 0,3 to show the full screen update
     GLCD_Open_PageTransaction 0,3
-       GLCDPrint 0, 0, "Great Cow BASIC"
+       GLCDPrint 0, 0, "GCBASIC"
        GLCDPrint (0, 16, "Anobium 2021")
     GLCD_Close_PageTransaction
 

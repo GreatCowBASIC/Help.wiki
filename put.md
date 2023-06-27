@@ -39,7 +39,7 @@ location on the LCD.
 <span class="strong">**Example :**</span>
 
 ``` screen
-    'A scrolling star for Great Cow BASIC
+    'A scrolling star for GCBASIC
 
     'Misc Settings
     #define SCROLL_DELAY 250 ms

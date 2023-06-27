@@ -17,18 +17,18 @@
 This section covers GLCD devices that use the ST7920 graphics
 controller.
 
-The Great Cow BASIC constants for control of the connectivity are shown
-in the table below. The only connectivity option the 8-bit mode where 8
-pins are connected between the microcontroller and the GLCD to control
-the data bus.  
+The GCBASIC constants for control of the connectivity are shown in the
+table below. The only connectivity option the 8-bit mode where 8 pins
+are connected between the microcontroller and the GLCD to control the
+data bus.  
 
 The ST7920 GLCD is graphics and character mixed mode display.  
 
 ST7920 LCD controller/driver IC can display alphabets, numbers, Chinese
 fonts and self-defined characters.   It supports 3 kinds of bus
-interface, namely 8-bit, 4-bit and serial.   Great Cow BASIC is
-currently supports 8-bit only. For LCD only operations (text characters
-only) you can use the Great Cow BASIC LCD routines.  
+interface, namely 8-bit, 4-bit and serial.   GCBASIC is currently
+supports 8-bit only. For LCD only operations (text characters only) you
+can use the GCBASIC LCD routines.  
 
 All functions, including display RAM, Character Generation ROM, LCD
 display drivers and control circuits are all in a one-chip solution.
@@ -55,8 +55,8 @@ This will initialise the driver.
     #define GLCD_DATA_PORT  PORTD             'example port setting
 ```
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -141,8 +141,8 @@ slower clock speeds \#DEFINE ST7920READDELAY 25 ' write delay of 2 is
 required at 32mhz. this can be reduced to 1 for slower clock speeds
 \#DEFINE ST7920WRITEDELAY 2
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.  
+The GCBASIC constants for control display characteristics are shown in
+the table below.  
 
 <div class="informaltable">
 
@@ -153,9 +153,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below. For device specific see the commands with the prefix of
-ST7920\*.
+The GCBASIC commands supported for this GLCD are shown in the table
+below. For device specific see the commands with the prefix of ST7920\*.
 
 <div class="informaltable">
 
@@ -236,7 +235,7 @@ For a TS7920 datasheet, please refer
 <a href="http://www.crystalfontz.com/controllers/ST7920.pdf" class="link">here.</a>
 
 This example shows how to drive a ST7920 based Graphic LCD module with
-the built in commands of Great Cow BASIC. See
+the built in commands of GCBASIC. See
 <a href="http://www.greatcowbasic.com/sample-projects" class="link">Graphic LCD</a>
 for details, this is an external web site.
 
@@ -265,7 +264,7 @@ for details, this is an external web site.
 
     ST7920GLCDEnableGraphics
     GLCDClearGraphics_ST7920
-    GLCDPrint 0, 1, "Great Cow BASIC "
+    GLCDPrint 0, 1, "GCBASIC "
     wait 1 s
 
     GLCDCLS
@@ -327,7 +326,7 @@ for details, this is an external web site.
     GLCDEnableGraphics_ST7920
     GLCDClearGraphics_ST7920
     Tile_ST7920 "A"
-    GLCDPrint 0, 1, "Great Cow BASIC "
+    GLCDPrint 0, 1, "GCBASIC "
 
     GLCDCLS
 
@@ -387,7 +386,7 @@ for details, this is an external web site.
           GLCDDrawChar xxpos , 0 , gtext(xchar)
     next
 
-    GLCDDrawString  1, 9, "Great Cow BASIC"
+    GLCDDrawString  1, 9, "GCBASIC"
     GLCDDrawString  1, 18,"GLCD 128*64"
     GLCDDrawString  1, 27,"Using GLCD.H from GCB"
     GLCDDrawString  1, 37,"Using GLCD.H GCB"
@@ -402,7 +401,7 @@ for details, this is an external web site.
     msg1 = "Run = " +str(rrun)
     rrun++
     GLCDPrint 0, 0, "ST7920 @QC12864B"
-    GLCDPrint 0, 1, "Great Cow BASIC "
+    GLCDPrint 0, 1, "GCBASIC "
     GLCDPrint 0, 2, "GLCD 128*64"
     GLCDPrint 0, 3, msg1
     wait 5 s

@@ -49,7 +49,7 @@ SAF\_ROWSIZE\_BYTES limit.   
 `num_bytes` is an optional parameter, and can be used to specify the
 number of bytes to write to HEFM, starting at the first location in the
 selected HEFM block.    This parameter is not normally required as the
-default is set to the Great Cow BASIC constant `HEF_ROWSIZE_BYTES`.  
+default is set to the GCBASIC constant `HEF_ROWSIZE_BYTES`.  
   
 <span class="strong">**Example 1:**</span>
 

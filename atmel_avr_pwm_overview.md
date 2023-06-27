@@ -24,7 +24,7 @@ or lamp.
 The methods can also be used to generate the appropriate frequency
 signal to drive an infrared LED for remote control applications.  
 
-Great Cow BASIC support the methods described in this section.
+GCBASIC support the methods described in this section.
 
 <span class="strong">**Hardware PWM using a Timer/Counter with a OCRnx
 module**</span>

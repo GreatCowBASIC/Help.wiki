@@ -29,16 +29,16 @@ A number of GLCD modules have this controller built-in these include the
 SP12N002 & SP14N001. Although this controller is small, it has the
 capability of displaying and merging text and graphics and it manages
 all the interfacing signals to the displays Row and Column
-drivers.   The Great Cow BASIC library supports the complex capabilities
-of the T6963.  
+drivers.   The GCBASIC library supports the complex capabilities of the
+T6963.  
   
 The T6963 is an LCD is driven by on-board 5V parallel interface chipset
 T6963.   For the specific operating voltage always verify the operating
 voltages in the device specific datasheet.  
   
-The Great Cow BASIC connectivity option is the 8-bit mode - where 8
-connections (for the data) are required between the microcontroller and
-the GLCD to control the data bus.  
+The GCBASIC connectivity option is the 8-bit mode - where 8 connections
+(for the data) are required between the microcontroller and the GLCD to
+control the data bus.  
   
 To use the T6963 driver simply include the following in your user code.
    This will initialise the driver.  
@@ -95,8 +95,8 @@ To use the T6963 driver simply include the following in your user code.
   
   
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -132,8 +132,8 @@ memory available.   This can range from 4 kbyte to 64 kbyte.
 For more information on memory management refer the device specific
 datasheet.  
   
-The Great Cow BASIC constants control the memory configuration of the
-T6963 controller.
+The GCBASIC constants control the memory configuration of the T6963
+controller.
 
 <div class="informaltable">
 
@@ -150,9 +150,8 @@ T6963 controller.
 
   
   
-The Great Cow BASIC library supports the following
-capabilities.   Please refer to the relevant Help section and the device
-specific demonstrations.  
+The GCBASIC library supports the following capabilities.   Please refer
+to the relevant Help section and the device specific demonstrations.  
   
 <span class="strong">**Commands Supported for the LCD and
 GLCD**</span>  

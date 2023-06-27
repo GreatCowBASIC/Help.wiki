@@ -6,8 +6,8 @@
 
 <div>
 
-<span id="using_great_cow_basic"></span>Using Great Cow BASIC
---------------------------------------------------------------
+<span id="using_gcbasic"></span>Using GCBASIC
+----------------------------------------------
 
 </div>
 
@@ -15,29 +15,29 @@
 
 </div>
 
-Need to compile a program with Great Cow BASIC, but don’t know where to
-begin? Try these simple instructions:  
+Need to compile a program with GCBASIC, but don’t know where to begin?
+Try these simple instructions:  
   
 - Complete the installation using the default values - select all the
 programmers but not the portable mode.  
   
 - The installer will automatically start the IDE.  
   
-- When a Great Cow BASIC source file is opened, check out the “GCB
-tools” menu ( IDE Tools / GCB tools ) - through this menu you can access
-the oneclick commands. Or try the right mouse button - this will access
-the same options.  
+- When a GCBASIC source file is opened, check out the “GCB tools” menu (
+IDE Tools / GCB tools ) - through this menu you can access the oneclick
+commands. Or try the right mouse button - this will access the same
+options.  
   
-- The IDE Tools…​ commands (function keys F5 - F8) starts a Great Cow
-BASIC utility which calls the batchfiles for compiling sourcecode and
+- The IDE Tools…​ commands (function keys F5 - F8) starts a GCBASIC
+utility which calls the batchfiles for compiling sourcecode and
 programming ("flashing")<span class="small"><sup>(1)</sup></span> the
 target microcontroller. You have to select the appropriate programmer in
 “Edit Programmer Preferences” ( IDE Tools / GCB tools / Edit Programmer
 Preferences or by pressing Ctrl+Alt+E ). Find your programmer in the
 list and drag it to the top beneath the heading “Programmers to use (in
-order)”. Great Cow BASIC will now attempt to flash the microcontroller
-with that programmer first when you click on "Make HEX and FLASH" ( F5 )
-or "FLASH previous made hexfile" ( F8 ).  
+order)”. GCBASIC will now attempt to flash the microcontroller with that
+programmer first when you click on "Make HEX and FLASH" ( F5 ) or "FLASH
+previous made hexfile" ( F8 ).  
   
 - In the unlikely event that your programmer is not listed you can add
 it by pressing “Add…” in “Edit Programmer Preferences”. You would have
@@ -51,10 +51,10 @@ help tips. The chip model is autodetected by the IDE for use in “Use
 IF:” or in command line options etc.  
   
 - Some programmers use a .hex file to "flash" the microcontroller. By
-selecting "Make HEX" ( F5 ), Great Cow BASIC will compile the program
-and make a .hex file in the same directory as the Great Cow BASIC file.
-This method can also be used to check for errors in the Great Cow BASIC
-program before flashing.  
+selecting "Make HEX" ( F5 ), GCBASIC will compile the program and make a
+.hex file in the same directory as the GCBASIC file. This method can
+also be used to check for errors in the GCBASIC program before
+flashing.  
   
 - Included programmer software is:  
  — Avrdude for AVR,  

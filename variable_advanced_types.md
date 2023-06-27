@@ -38,7 +38,7 @@ least 2 characters (letters and/or numbers) long.
 
 There are a number different types of advanced variable types, and each
 type can store a different range of numeric information.   With respect
-to advanced variables Great Cow BASIC supports:
+to advanced variables GCBASIC supports:
 
 <div class="itemizedlist">
 
@@ -54,7 +54,7 @@ maths to increase operation of your solution.   The example program
 (shown below) shows how use a float maths and how to achieve the same
 calculation using integer maths.    
   
-The advanced variable types that Great Cow BASIC supports are:
+The advanced variable types that GCBASIC supports are:
 
 <div class="informaltable">
 
@@ -71,8 +71,8 @@ The advanced variable types that Great Cow BASIC supports are:
 <td style="text-align: left;"><p>LongINT</p></td>
 <td style="text-align: left;"><p>A list of whole numbers between - (2 ^ 63) and 2 ^ 63 - 1</p></td>
 <td style="text-align: left;"><p>Storing very, very big integer numbers that could be a negative number.</p>
-<p>The Great Cow BASIC range is -9999999999999990 to 9999999999999990.</p>
-<p>This range is an implementation constraint with the Great Cow BASIC compiler.</p></td>
+<p>The GCBASIC range is -9999999999999990 to 9999999999999990.</p>
+<p>This range is an implementation constraint with the GCBASIC compiler.</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><p>uLongINT</p></td>
@@ -98,12 +98,12 @@ The advanced variable types that Great Cow BASIC supports are:
 The format for single and double floats is defined by the IEEE 754
 standard.   Sign, exponent and mantissa are all in the positions
 described here:
-<https://www.geeksforgeeks.org/ieee-standard-754-floating-point-numbers/>
+<a href="https://www.geeksforgeeks.org/ieee-standard-754-floating-point-numbers/" class="link">www.geeksforgeeks.org/ieee-standard-754-floating-point-numbers/</a>
 
 <span class="strong">**Organisation of advanced variables**</span>
 
-Great Cow BASIC stores advanced variables in bytes.   The format of
-these bytes is:
+GCBASIC stores advanced variables in bytes.   The format of these bytes
+is:
 
 ``` literallayout
 _ D, _C, _B, _A, _E, _U, _H, variable_name  ( from high to Low)
@@ -134,7 +134,7 @@ Example of accessing the lowest byte, the \_H, \_U and the \_A bytes.
 <span class="strong">**Using Advanced Variables**</span>
 
 Advanced variables must be "DIMensioned" first.  This involves using the
-DIM command, to tell Great Cow BASIC that it is dealing with an advanced
+DIM command, to tell GCBASIC that it is dealing with an advanced
 variable.
 
 ``` screen
@@ -157,7 +157,7 @@ variable.
 <span class="strong">**Using Advanced Variables**</span>
 
 Advanced variables are only supported by a subset of the functions of
-Great Cow BASIC.  
+GCBASIC.  
 
 If the function is NOT shown below assume the function is NOT
 supported.  If you use a function that is not shown below then you may

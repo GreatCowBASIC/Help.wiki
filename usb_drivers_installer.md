@@ -18,8 +18,8 @@
 
 ### Warning
 
-Installing the USB driver is only required when using the Great Cow
-BASIC USB library.
+Installing the USB driver is only required when using the GCBASIC USB
+library.
 
 </div>
 

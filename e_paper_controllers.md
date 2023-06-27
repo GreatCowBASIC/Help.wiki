@@ -28,27 +28,26 @@ providing information that can be refeshed at a slow rate of change.  
 
 <span class="strong">**GLCD Support for e-Papers**</span>
 
-Great Cow BASIC supports covers the full range of GLCD capabilities like
-line, circle, print.
+GCBASIC supports covers the full range of GLCD capabilities like line,
+circle, print.
 
-Great Cow BASIC supports SPI communications for the e-Papers - both
-hardware and software. And, Great Cow BASIC suppors low memory
-configurations and SRAM for the display buffer.
+GCBASIC supports SPI communications for the e-Papers - both hardware and
+software. And, GCBASIC suppors low memory configurations and SRAM for
+the display buffer.
 
 See the demonstration programs to show you how to use these GCLD
 capabilities.
 
 <span class="strong">**Memory Usage**</span>
 
-The Great Cow BASIC library uses RAM to buffer the e-paper display.  
-The amount of RAM used is specific the the total pixel of the specific
-e-paper display.   You can control to amount of RAM used as the buffer
-using the device specific constants, see below.   Each device specific
-library has four memory options.   Each of the memory options uses
-different amount RAM.   The greater the amount of RAM used the faster
-the process of updating the e-paper display.   Conversely, the smaller
-the amount of RAM used the slower the process of updating the e-paper
-display.  
+The GCBASIC library uses RAM to buffer the e-paper display.   The amount
+of RAM used is specific the the total pixel of the specific e-paper
+display.   You can control to amount of RAM used as the buffer using the
+device specific constants, see below.   Each device specific library has
+four memory options.   Each of the memory options uses different amount
+RAM.   The greater the amount of RAM used the faster the process of
+updating the e-paper display.   Conversely, the smaller the amount of
+RAM used the slower the process of updating the e-paper display.  
 
 <span class="strong">**GLCD Page Transactions**</span>
 
@@ -141,7 +140,7 @@ You can try to change the value of Vcom the library by setting the
 VCOM\_AND\_DATA\_INTERVAL constant.   See the Vcom and data interval in
 the dataheet.  VCOM\_AND\_DATA\_INTERVAL can be 0x00 to 0x0F
 
-<span class="strong">**Great Cow BASIC library supports Black/White NOT
+<span class="strong">**GCBASIC library supports Black/White NOT
 Black/White/Red**</span>
 
 The default is Black/White. To support Black/White/Red add \`\#define
@@ -212,8 +211,8 @@ This will initialise the driver.  
     #define EPD_HardwareSPI
 ```
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -288,8 +287,8 @@ MASTERULTRAFAST for specific AVRs only.</p></td>
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.  
+The GCBASIC constants for control display characteristics are shown in
+the table below.  
 
 <div class="informaltable">
 
@@ -316,7 +315,7 @@ This cannot be changed</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p><code class="literal">GLCDFontWidth</code></p></td>
-<td style="text-align: left;"><p>Specifies the font width of the Great Cow BASIC font set.</p></td>
+<td style="text-align: left;"><p>Specifies the font width of the GCBASIC font set.</p></td>
 <td style="text-align: center;"><p><code class="literal">6</code> or <code class="literal">5</code> for the OLED font set.</p></td>
 </tr>
 </tbody>
@@ -324,9 +323,9 @@ This cannot be changed</p></td>
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
@@ -388,7 +387,7 @@ GLCDBackground=TFT_WHITE
 
 
  GLCD_Open_PageTransaction
-    GLCDPrintStringLN ("Great Cow BASIC")
+    GLCDPrintStringLN ("GCBASIC")
     GLCDPrintStringLN ("")
     GLCDPrintStringLN ("Test of the e-Paper")
     GLCDPrintStringLN ("")

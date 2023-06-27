@@ -36,8 +36,7 @@ can be accessed for use in a user program.
 `location` represents the location or relative address to read. The
 location will range from location 0 to SAF\_BYTES - 1. This cab be from
 0-127 or 0-255m depending upon the specific device. HEF\_BYTES is a
-Great Cow BASIC constant that represents the number of bytes of SAF
-Memory.     
+GCBASIC constant that represents the number of bytes of SAF Memory.     
   
 `data` is the data that is to be read from the SAFM data storage
 area.    This can be a byte value or a byte variable.  

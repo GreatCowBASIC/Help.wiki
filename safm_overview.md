@@ -33,17 +33,16 @@ frequenily, it is best to use the EEPROM on these devices.
   
 As with all flash memory, data must be erased before it can be written
 and writing this memory will stall the device for a few ms.     Methods
-to read, write and erase the SAF memory are included in Great Cow BASIC
-and they are described in this introduction.  
+to read, write and erase the SAF memory are included in GCBASIC and they
+are described in this introduction.  
   
-The `hefsaf.h` library supports SAF operations for Great Cow BASIC.  
+The `hefsaf.h` library supports SAF operations for GCBASIC.  
   
-Note: By default, Great Cow BASIC will use SAF memory for regular
-executable code unless it is told otherwise.    If you wish to store
-data here, you should reserve the SAF memory by using the compiler
-option, as shown below to reserve 128 Words of SAF memory:   This
-equates to 256 bytes on PIC 18F microcontrollers and 128 Bytes on PIC
-16F microcontrollers
+Note: By default, GCBASIC will use SAF memory for regular executable
+code unless it is told otherwise.    If you wish to store data here, you
+should reserve the SAF memory by using the compiler option, as shown
+below to reserve 128 Words of SAF memory:   This equates to 256 bytes on
+PIC 18F microcontrollers and 128 Bytes on PIC 16F microcontrollers
 
 ``` screen
     #option ReserveHighProg 128
@@ -58,10 +57,10 @@ data must be erased before a write and the erase can only be performed
 in blocks of memory.    The blocks, also called rows, are a fixed size
 associated with the specific device.     
   
-Great Cow BASIC handles the erase operation automatically.    When a
-write operation is used by a user the Great Cow BASIC library reads to a
-buffer, update the buffer, erase the block and finally write the buffer
-back to SAFM.    The complexity of using SAF memory is reduced with the
+GCBASIC handles the erase operation automatically.    When a write
+operation is used by a user the GCBASIC library reads to a buffer,
+update the buffer, erase the block and finally write the buffer back to
+SAFM.    The complexity of using SAF memory is reduced with the
 automatically handling of these operations.     
   
 The library provides a set of methods to support use of SAF memory.  

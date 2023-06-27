@@ -17,7 +17,7 @@
 <span class="strong">**Introduction**</span>
 
 A constant such as a Pin name cannot be passed to a sub routine or a
-function. This is a constraint of Great Cow BASIC.
+function. This is a constraint of GCBASIC.
 
 A macro can be used to implement a method of passing a constant to
 reusable code section.

@@ -40,8 +40,8 @@ lorem ipsum.  
 
 <span class="strong">**GLCD Controlling Constants**</span>
 
-The Great Cow BASIC constants for control of fonts and characters are
-shown in the table below.
+The GCBASIC constants for control of fonts and characters are shown in
+the table below.
 
 <div class="informaltable">
 

@@ -16,24 +16,24 @@
 
 <span class="strong">**Introduction:**</span>
 
-Great Cow BASIC can be used when using the Raspberry Pi.
+GCBASIC can be used when using the Raspberry Pi.
 
-You can install the command-line version of Great Cow BASIC on a
-Raspberry Pi (and similar single-board computers) and use it to compile
-your Great Cow BASIC programs.
+You can install the command-line version of GCBASIC on a Raspberry Pi
+(and similar single-board computers) and use it to compile your GCBASIC
+programs.
 
 You can also program most PICs and AVRs using only the Pi’s GPIO pins
 (see <a href="" class="xref">???</a>), as well as communicate with your
 device over the Pi’s serial port. This makes it easy to program, modify,
 and communicate with a PIC or AVR using just a Pi and an SSH connection.
 
-Great Cow Basic is not published for ARM-based computers, there is
-currently no pre-compiled version for ARM-based computers, so you will
-have to compile it from source. The Great Cow Basic compiler is written
-in <a href="https://www.freebasic.net/" class="link">FreeBASIC</a> (an
+GCBASIC is not published for ARM-based computers, there is currently no
+pre-compiled version for ARM-based computers, so you will have to
+compile it from source. The GCBASIC compiler is written in
+<a href="https://www.freebasic.net/" class="link">FreeBASIC</a> (an
 open-source version of BASIC), so you will need to first install the
-FreeBASIC compiler on your Pi, then use it to compile the Great Cow
-Basic compiler from its source code. This is relatively simple.
+FreeBASIC compiler on your Pi, then use it to compile the GCBASIC
+compiler from its source code. This is relatively simple.
 
 FreeBASIC is not included in any of the major Linux repositories, but
 there is a customized version for ARMv7 boards like the Raspberry Pi on
@@ -69,7 +69,7 @@ Pi.
 <div class="orderedlist">
 
 1.  Download the latest version FreeBASIC for ARMv7 from
-    <https://users.freebasic-portal.de/stw/builds/linux-armv7a-hf-debian/>
+    <a href="https://users.freebasic-portal.de/stw/builds/linux-armv7a-hf-debian/" class="link">users.freebasic-portal.de/stw/builds/linux-armv7a-hf-debian/</a>
     :
 
 </div>
@@ -92,11 +92,11 @@ Pi.
   $ sudo ./install.sh -i
 ```
 
-<span class="emphasis">*Installing Great Cow BASIC*</span>
+<span class="emphasis">*Installing GCBASIC*</span>
 
 <div class="orderedlist">
 
-1.  Download and extract the Great Cow Basic sources:
+1.  Download and extract the GCBASIC sources:
 
 </div>
 
@@ -131,8 +131,8 @@ Pi.
     $ gcbasic
 ```
 
-Now you can create and compile Great Cow BASIC source files. For
-example, to compile a program you created named `myprogram.bas` into
+Now you can create and compile GCBASIC source files. For example, to
+compile a program you created named `myprogram.bas` into
 `myprogram.hex`, you could run:
 
 ``` screen
@@ -143,7 +143,7 @@ This will:
 
 <div class="itemizedlist">
 
--   use Great Cow BASIC’s internal assembler,
+-   use GCBASIC’s internal assembler,
 -   turn off report creation,
 -   preserve all code in the assembly file output (useful for debugging)
 -   treat warnings as errors, and
@@ -163,8 +163,8 @@ A description of how to use it is
 
 For AVR microcontrollers, you will need `avrdude`. It should be
 available in your distribution’s repository. If not, check here:
-<http://www.nongnu.org/avrdude/> . Instructions on how to use it can be
-found
+<a href="http://www.nongnu.org/avrdude/" class="link">www.nongnu.org/avrdude/</a>
+. Instructions on how to use it can be found
 <a href="https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/overview" class="link">here</a>.
 
 </div>

@@ -18,11 +18,11 @@ This section covers GLCD devices that use the SSD1351 graphics
 controller. The SSD1351 is a single-chip controller/driver for
 262K-color, graphic type OLED-LCD.
 
-The Great Cow BASIC constants shown below control the configuration of
-the SSD1351 controller.    Great Cow BASIC supports SPI, hardware and
-software SPI, connectivity. This is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+SSD1351 controller.    GCBASIC supports SPI, hardware and software SPI,
+connectivity. This is shown in the tables below.
 
-Great Cow BASIC supports 65K-color mode operations.
+GCBASIC supports 65K-color mode operations.
 
 To use the SSD1351 driver simply include the following in your user
 code. This will initialise the driver.
@@ -41,8 +41,8 @@ code. This will initialise the driver.
         #define SSD1351_HardwareSPI    ' remove/comment out if you want to use software SPI.  If you are using PPS to setup the SPI - ensure that PPS SPI is disabled to use software SPI.
 ```
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -105,8 +105,8 @@ MASTERULTRAFAST for specific AVRs only.</p></td>
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.  
+The GCBASIC constants for control display characteristics are shown in
+the table below.  
 
 <div class="informaltable">
 
@@ -133,7 +133,7 @@ This cannot be changed</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p><code class="literal">GLCDFontWidth</code></p></td>
-<td style="text-align: left;"><p>Specifies the font width of the Great Cow BASIC font set.</p></td>
+<td style="text-align: left;"><p>Specifies the font width of the GCBASIC font set.</p></td>
 <td style="text-align: center;"><p><code class="literal">6</code> or <code class="literal">5</code> for the OLED font set.</p></td>
 </tr>
 </tbody>
@@ -141,9 +141,9 @@ This cannot be changed</p></td>
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
@@ -236,7 +236,7 @@ set of supported commands.
     GLCDfntDefaultsize = 1
 
     GLCDCLS
-    GLCDPrintStringLN ("Great Cow BASIC")
+    GLCDPrintStringLN ("GCBASIC")
     GLCDPrintStringLN ("")
     GLCDPrintStringLN ("Test of the SSD1351")
     GLCDPrintStringLN ("")

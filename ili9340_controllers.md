@@ -18,11 +18,11 @@ This section covers GLCD devices that use the ILI9340 graphics
 controller. The ILI9340 is a TFT LCD Single Chip Driver with 240RGBx320
 Resolution and 262K colors.
 
-Great Cow BASIC supports 65K-color mode operations.
+GCBASIC supports 65K-color mode operations.
 
-The Great Cow BASIC constants shown below control the configuration of
-the ILI9340 controller.    Great Cow BASIC supports SPI hardware and
-software connectivity - this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+ILI9340 controller.    GCBASIC supports SPI hardware and software
+connectivity - this is shown in the tables below.
 
 To use the ILI9340 driver simply include the following in your user
 code. This will initialise the driver.
@@ -39,8 +39,8 @@ code. This will initialise the driver.
     #define GLCD_DO     porta.4           'example port setting
 ```
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -58,22 +58,22 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
-| Constants       | Controls                                                  | Default                   |
-|:----------------|:----------------------------------------------------------|:--------------------------|
-| `GLCD_WIDTH`    | The width parameter of the GLCD                           | `320`+ Cannot be changed. |
-| `GLCD_HEIGHT`   | The height parameter of the GLCD                          | `240`+ Cannot be changed. |
-| `GLCDFontWidth` | Specifies the font width of the Great Cow BASIC font set. | `6`                       |
+| Constants       | Controls                                          | Default                   |
+|:----------------|:--------------------------------------------------|:--------------------------|
+| `GLCD_WIDTH`    | The width parameter of the GLCD                   | `320`+ Cannot be changed. |
+| `GLCD_HEIGHT`   | The height parameter of the GLCD                  | `240`+ Cannot be changed. |
+| `GLCDFontWidth` | Specifies the font width of the GCBASIC font set. | `6`                       |
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
@@ -178,7 +178,7 @@ For a ILI9340 datasheet, please refer
 <a href="http://gcbasic.sourceforge.net/library/DISPLAY/ILI9340.pdf" class="link">here</a>.
 
 This example shows how to drive a ILI9340 based Graphic LCD module with
-the built in commands of Great Cow BASIC.
+the built in commands of GCBASIC.
 
 <span class="strong">**Example:**</span>
 

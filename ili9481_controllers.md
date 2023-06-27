@@ -22,12 +22,12 @@ display with resolution of 320 RGB x 480  dots, comprising a 960-channel
 source driver, a 480-channel gate driver, 345,600 bytes GRAM for graphic
 data.
 
-Great Cow BASIC supports 65K-color mode operations.
+GCBASIC supports 65K-color mode operations.
 
-The Great Cow BASIC constants shown below control the configuration of
-the ILI9481controller.    The Great Cow BASIC constants for control and
-data line connections are shown in the table below. Two options are
-available for connectivity:
+The GCBASIC constants shown below control the configuration of the
+ILI9481controller.    The GCBASIC constants for control and data line
+connections are shown in the table below. Two options are available for
+connectivity:
 
 1\) The 8-bit mode where 8 pins are connected between the
 microcontroller and the GLCD to control the data bus.
@@ -90,8 +90,8 @@ code. This will initialise the driver.
 
   
   
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.  
+The GCBASIC constants for the interface to the controller are shown in
+the table below.  
   
 
 <div class="informaltable">
@@ -113,26 +113,26 @@ shown in the table below.
 
   
   
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.  
+The GCBASIC constants for control display characteristics are shown in
+the table below.  
   
 
 <div class="informaltable">
 
-| Constants       | Controls                                                  | Default |
-|:----------------|:----------------------------------------------------------|:--------|
-| `GLCD_WIDTH`    | The width parameter of the GLCD                           | `320`   |
-| `GLCD_HEIGHT`   | The height parameter of the GLCD                          | `480`   |
-| `GLCDFontWidth` | Specifies the font width of the Great Cow BASIC font set. | `6`     |
+| Constants       | Controls                                          | Default |
+|:----------------|:--------------------------------------------------|:--------|
+| `GLCD_WIDTH`    | The width parameter of the GLCD                   | `320`   |
+| `GLCD_HEIGHT`   | The height parameter of the GLCD                  | `480`   |
+| `GLCDFontWidth` | Specifies the font width of the GCBASIC font set. | `6`     |
 
 </div>
 
   
   
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.  
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.  
   
 
 <div class="informaltable">
@@ -241,9 +241,9 @@ set of supported commands.
   
 
 These examples show how to drive a ILI9481 based Graphic LCD module with
-the built in commands of Great Cow BASIC. The 8 bit DBI example uses a
-UNO shield, this can easily adapted to Microchip architecture. The 16
-bit DBI example uses a Mega2560 board.
+the built in commands of GCBASIC. The 8 bit DBI example uses a UNO
+shield, this can easily adapted to Microchip architecture. The 16 bit
+DBI example uses a Mega2560 board.
 
   
   

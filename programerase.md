@@ -33,9 +33,9 @@ on the amount of program memory on the Microchip PIC microcontroller,
 which is given on the datasheet.
 
 This command must be called before writing to a block of memory. It is
-slow in comparison to other Great Cow BASIC commands. Note that it
-erases memory in 32-byte blocks - see the relevant Microchip PIC
-microcontroller datasheet for more information.
+slow in comparison to other GCBASIC commands. Note that it erases memory
+in 32-byte blocks - see the relevant Microchip PIC microcontroller
+datasheet for more information.
 
 This is an advanced command which should only be used by advanced
 developers. Care must be taken with this command, as it can easily erase

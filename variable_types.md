@@ -29,8 +29,8 @@ name is at least 2 characters (letters and/or numbers) long.
 <span class="strong">**Variable Types**</span>
 
 There are several different types of variable, and each type can store a
-different sort of information. These are the variable types that Great
-Cow BASIC can currently use:
+different sort of information. These are the variable types that GCBASIC
+can currently use:
 
 <div class="informaltable">
 
@@ -54,8 +54,8 @@ needed.
 
 Other types of variable can be used in a very similar way, except that
 they must be "dimensioned" first. This involves using the DIM command,
-to tell Great Cow BASIC that it is dealing with something other than a
-byte variable.
+to tell GCBASIC that it is dealing with something other than a byte
+variable.
 
 A key feature of variables is that it is possible the have the
 microcontroller check a variable, and only run a section of code if it
@@ -72,7 +72,7 @@ variable assignment.
     myByteVarible = 127       'assign the value of 127
 ```
 
-Great Cow BASIC support bitwise assignments s follows:
+GCBASIC support bitwise assignments s follows:
 
 ``` screen
     portc.0 = !porta.1  'set a single bit to the value of another bit
@@ -158,8 +158,8 @@ of a specific chip.
 You cannot store a string 20 characters long in a chip with 16 bytes of
 RAM.
 
-You can change the default string size handled internally by the Great
-Cow BASIC compiler by changing the `STRINGSIZE` constant:
+You can change the default string size handled internally by the GCBASIC
+compiler by changing the `STRINGSIZE` constant:
 
 ``` screen
     'set the default string to 24 bytes
@@ -262,7 +262,7 @@ added together to be treated as a word variable.
 
 Why do this? Suppose that `ByteVar` is 150, and `AnotherByteVar` is 231.
 When added, this will come to 381 - which will overflow, leaving 125 in
-the result. However, when the cast is added, Great Cow BASIC will treat
+the result. However, when the cast is added, GCBASIC will treat
 `ByteVar` as if it were a word, and so will use the word addition code.
 This will cause the correct result to be calculated.
 

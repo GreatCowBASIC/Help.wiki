@@ -24,7 +24,7 @@ The HX8347-G is designed to provide a single-chip solution that combines
 a gate driver, a source driver, power supply circuit for 262k colors to
 drive a TFT panel with 240RGBx320 dots at maximum.
 
-Great Cow BASIC supports 65K-color mode operations.
+GCBASIC supports 65K-color mode operations.
 
 The HX8347-G can be operated in low-voltage (1.4V) condition for the
 interface and integrated internal boosters that produce the liquid
@@ -33,9 +33,9 @@ liquid crystal driver. In addition, The HX8347-G also supports various
 functions to reduce the power consumption of a LCD system via software
 control.
 
-The Great Cow BASIC constants shown below control the configuration of
-the HX8347G controller.    The Great Cow BASIC constants for control and
-data line connections are shown in the table below.
+The GCBASIC constants shown below control the configuration of the
+HX8347G controller.    The GCBASIC constants for control and data line
+connections are shown in the table below.
 
 Connectivity is via an 8-bit bus. Where 8 pins are connected between the
 microcontroller and the GLCD to control the data bus plus 5 control
@@ -75,8 +75,8 @@ code. This will initialise the driver.
   
   
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.  
+The GCBASIC constants for the interface to the controller are shown in
+the table below.  
   
 
 <div class="informaltable">
@@ -95,8 +95,8 @@ shown in the table below.
 
   
   
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.  
+The GCBASIC constants for control display characteristics are shown in
+the table below.  
   
 
 <div class="informaltable">
@@ -122,7 +122,7 @@ shown in the table below.
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p><code class="literal">GLCDFontWidth</code></p></td>
-<td style="text-align: left;"><p>Specifies the font width of the Great Cow BASIC font set.</p></td>
+<td style="text-align: left;"><p>Specifies the font width of the GCBASIC font set.</p></td>
 <td style="text-align: left;"><p><code class="literal">6</code> for GCB fonts, and <code class="literal">5</code> for OLED fonts.</p></td>
 </tr>
 <tr class="even">
@@ -140,9 +140,9 @@ shown in the table below.
   
   
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.  
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.  
   
 
 <div class="informaltable">
@@ -251,9 +251,9 @@ set of supported commands.
   
 
 These examples show how to drive a HX8347G based Graphic LCD module with
-the built in commands of Great Cow BASIC. The 8 bit DBI example uses a
-UNO shield, this can easily adapted to Microchip architecture. The 16
-bit DBI example uses a Mega2560 board.
+the built in commands of GCBASIC. The 8 bit DBI example uses a UNO
+shield, this can easily adapted to Microchip architecture. The 16 bit
+DBI example uses a Mega2560 board.
 
   
   

@@ -16,13 +16,12 @@
 
 <span class="strong">**Introduction**</span>
 
-The Great Cow BASIC 7 segment display methods make it easier for Great
-Cow BASIC programs to display numbers and letters on 7 segment LED
-displays.
+The GCBASIC 7 segment display methods make it easier for GCBASIC
+programs to display numbers and letters on 7 segment LED displays.
 
-The Great Cow BASIC methods support up to four digit 7 segment display
-devices, common anode/cathode and inversion of the port logic to support
-driving the device(s) via a transistor.
+The GCBASIC methods support up to four digit 7 segment display devices,
+common anode/cathode and inversion of the port logic to support driving
+the device(s) via a transistor.
 
 There are three ways that the 7 segment display routines can be set up.
 
@@ -59,13 +58,12 @@ There are three ways that the 7 segment display routines can be set up.
 
 </div>
 
-The Great Cow BASIC methods assume the 7 segment display(s) is to be
-connected to a common parallel bus with a Common Cathode. See the
-sections
+The GCBASIC methods assume the 7 segment display(s) is to be connected
+to a common parallel bus with a Common Cathode. See the sections
 <a href="common_cathode" class="link" title="Common Cathode">Common Cathode</a>
 and
 <a href="common_anode" class="link" title="Common Anode">Common Anode</a>
-for examples of using Great Cow BASIC code to control these different
+for examples of using GCBASIC code to control these different
 configurations
 
 Shown below are the differing constants that must be set for the three

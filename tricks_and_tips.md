@@ -69,13 +69,12 @@ Why do this? To reduce the PROGMEM size.   But, you must assure yourself
 that the loop variable cannot overflow as the legacy FOR-NEXT does not
 prevent an overflow of the loop variable.
 
-Some background.   In 2021 the Great Cow BASIC compiler was updated to
-improve the operation of the FOR-NEXT loop.   The improvement did
-increase the size of the ASM generated.   The legacy FOR-NEXT loop had
-some major issues that included never ending loops, incorrect end loop
-and unexpected operations.   This was all caused by the compiler, not
-the user, and in 2021 the compiler was updated to resolve these
-issues.  
+Some background.   In 2021 the GCBASIC compiler was updated to improve
+the operation of the FOR-NEXT loop.   The improvement did increase the
+size of the ASM generated.   The legacy FOR-NEXT loop had some major
+issues that included never ending loops, incorrect end loop and
+unexpected operations.   This was all caused by the compiler, not the
+user, and in 2021 the compiler was updated to resolve these issues.  
 
 However, there is a risk that the new FOR-NEXT method causes 1) larger
 ASM that will not fit in small microcontrollers or 2) the new code does

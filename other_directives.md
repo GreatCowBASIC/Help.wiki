@@ -153,7 +153,7 @@ string in HSerPrint, SerPrint and other string related commands.
   
 The table below shows two special directives that support the mapping
 for one variable or bit to anoher variable or bit. This is useful when
-creating portable code or libraries to ensure Great Cow BASIC  
+creating portable code or libraries to ensure GCBASIC  
   
   
   

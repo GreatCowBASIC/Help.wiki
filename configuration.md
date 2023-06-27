@@ -19,7 +19,7 @@
 <span class="emphasis">*(Note: This section does not apply to Atmel AVR
 microcontrollers. Atmel AVR microcontrollers do have a similar
 configuration settings, but they are controlled through "Configuration
-Fuses". Great Cow BASIC cannot set these - you MUST use the programmer
+Fuses". GCBASIC cannot set these - you MUST use the programmer
 software.)*</span>
 
 Every Microchip PIC has a CONFIG word. This is an area of memory on the
@@ -44,8 +44,8 @@ The exact configuration settings vary amongst chips. To find out a list
 of valid settings, please consult the datasheet for the microcontrollers
 that you wish to use.
 
-This can all be rather confusing - hence, Great Cow BASIC will
-automatically set some config settings, unless told otherwise:
+This can all be rather confusing - hence, GCBASIC will automatically set
+some config settings, unless told otherwise:
 
 <div class="itemizedlist">
 
@@ -56,7 +56,7 @@ automatically set some config settings, unless told otherwise:
 -   <span class="strong">**Watchdog Timer (WDT) is turned off.**</span>
     The WDT resets the chip if it runs the same piece of code over and
     over - this can cause trouble with some of the longer delay routines
-    in Great Cow BASIC.
+    in GCBASIC.
 
 -   <span class="strong">**Master Clear (MCLR) is disabled where
     possible.**</span> On many newer chips this allows the MCLR pin
@@ -100,7 +100,7 @@ desired options separated by commas, such as in this line:
     #config OSC = RC, BODEN = OFF
 ```
 
-Great Cow BASIC also supports this format on 10/12/16 series chips:
+GCBASIC also supports this format on 10/12/16 series chips:
 
 ``` screen
     #config INTOSC_OSC_NOCLKOUT, BODEN_OFF

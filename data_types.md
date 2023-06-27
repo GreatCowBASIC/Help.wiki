@@ -15,23 +15,23 @@
 </div>
 
 This section discusses the different types and sizes of data variables
-used by Great Cow BASIC, and how they are interpreted or handled by
-Great Cow BASIC methods.
+used by GCBASIC, and how they are interpreted or handled by GCBASIC
+methods.
 
 The section also provides an insight of which type of variable to use
 and when.
 
-<span class="strong">**What variable sizes are suported by Great Cow
-BASIC?**</span>
+<span class="strong">**What variable sizes are suported by
+GCBASIC?**</span>
 
-Great Cow BASIC implements support for Bit, Byte, Word, Integer and Long
+GCBASIC implements support for Bit, Byte, Word, Integer and Long
 Variable Types, all of which are described below.
 
 Supported variables are <span class="strong">**Bit**</span> (1 Bit),
 <span class="strong">**Byte**</span> (8 Bit), <span
 class="strong">**Word**</span> (16 Bit), <span
-class="strong">**Long**</span> (32 Bit). Great Cow BASIC does not
-support decimal numbers.
+class="strong">**Long**</span> (32 Bit). GCBASIC does not support
+decimal numbers.
 
 <span class="strong">**Bit**</span> is used as a Flag or a Port Pin and
 has two states which may be:
@@ -66,9 +66,8 @@ memory address or a data pointer.
 -   <span class="strong">**Note:**</span> The Word size of a device (as
     opposed to the Word Type above) is a representation of the number of
     Bits that it can manipulate simultaneously by the chip.    The
-    number of Bits for PIC and AVR Microcontrolers supported by Great
-    Cow BASIC are 8 Bits and so they are considered to have an 8 Bit
-    Word.\*
+    number of Bits for PIC and AVR Microcontrolers supported by GCBASIC
+    are 8 Bits and so they are considered to have an 8 Bit Word.\*
 
 </div>
 
@@ -88,12 +87,12 @@ An <span class="strong">**integer**</span> is a whole number (not a
 fractional number) that can be Positive, Negative, or Zero.
 
 In your application there may be a need to be able represent Negative
-Numbers in our variables and that is where the Great Cow BASIC <span
+Numbers in our variables and that is where the GCBASIC <span
 class="strong">**Integer Variable Type**</span> is useful. An <span
 class="strong">**Integer Variable**</span> is similar to the <span
 class="strong">**Word Variable**</span> as they are both 16 bits.    The
-difference how the Great Cow BASIC compiler interprets the data bits
-that it contains.
+difference how the GCBASIC compiler interprets the data bits that it
+contains.
 
 The compiler will treat a <span class="strong">**Word Variable
 Type**</span> as a Variable that can store the values 0 &lt; 65535 but
@@ -103,7 +102,7 @@ a Variable that can store values of -32768 &lt; 0 &lt;32767.
 <span class="strong">**Variable size**</span>
 
 Each type of variable is defined in various bit lengths, in this case
-Great Cow BASIC these are:
+GCBASIC these are:
 
 ``` screen
     Byte                 8 Bit
@@ -204,12 +203,12 @@ to know what sort of data to expect as a value of 0xFF could be
 considered to be both 255 and -1 depending on the interpretation of the
 variable.    That is why it is important to have Signed and Unsigned
 Data Types so that the compiler can decide how to handle or interpret
-the contents.   As show above in Great Cow BASIC those types are
-referred to as Integer and Word respectively.
+the contents.   As show above in GCBASIC those types are referred to as
+Integer and Word respectively.
 
 <span class="strong">**Summary**</span>
 
-Great Cow BASIC implements support for Bit, Byte, Word, Integer and Long
+GCBASIC implements support for Bit, Byte, Word, Integer and Long
 Variable Types, all of which are described above.
 
 And, that negative numbers are represented as two’s complement.  

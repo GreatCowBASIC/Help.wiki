@@ -22,7 +22,7 @@
 
 <span class="strong">**Explanation:**</span>
 
-`#insert` tells Great Cow BASIC to open up another file, read all of the
+`#insert` tells GCBASIC to open up another file, read all of the
 subroutines and constants from it, and then copy them into the current
 program at the specific line where the \#insert directive is located.
 

@@ -16,13 +16,13 @@
 
 <span class="strong">**About Scripts**</span>
 
-A script is a small section of code that Great Cow BASIC runs when it
-starts to compile a program. Uses include performing calculations that
-are required to adjust the program for different chip frequencies.
+A script is a small section of code that GCBASIC runs when it starts to
+compile a program. Uses include performing calculations that are
+required to adjust the program for different chip frequencies.
 
-Scripts are not compiled or downloaded to the microcontroller - Great
-Cow BASIC reads them, executes them, then removes them from the program
-and then the results calculated can be used as <span
+Scripts are not compiled or downloaded to the microcontroller - GCBASIC
+reads them, executes them, then removes them from the program and then
+the results calculated can be used as <span
 class="emphasis">*constants*</span> in the user program.
 
 Inside a script, <span class="emphasis">*constants*</span> are treated
@@ -42,11 +42,11 @@ consist of the following commands:
     Int()
 ```
 
-`If` is similar to the If command in normal Great Cow BASIC code, except
-that it does not have an `Else` clause. It is used to compare the values
-of the script constants.
+`If` is similar to the If command in normal GCBASIC code, except that it
+does not have an `Else` clause. It is used to compare the values of the
+script constants.
 
-The `=` sign is identical to that in Great Cow BASIC programs. The <span
+The `=` sign is identical to that in GCBASIC programs. The <span
 class="emphasis">*constant*</span> that is to be set goes on the left
 side of the `=` and the new value goes to the right of the `=`.
 

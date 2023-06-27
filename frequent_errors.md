@@ -24,13 +24,13 @@ creation of a program and onwards.</span>
     from the oscillator actually attached to the micrcontroller.
 -   No oscillator: Keep in mind that, besides the frequency, you must
     also set the type of oscillator, internal or external.
--   No Great Cow BASIC frequency stated: If not declared in your source
-    program - Great Cow BASIC uses a preset frequency suitable for
-    operating the microcontroller as the fastest practical.
+-   No GCBASIC frequency stated: If not declared in your source
+    program - GCBASIC uses a preset frequency suitable for operating the
+    microcontroller as the fastest practical.
 -   External oscillators: It must be explicitly stated, if not stated
-    Great Cow BASIC will attempt to setup the internal oscillator.
--   Ports: Great Cow BASIC will set the ports automatically but you may
-    need to set the ports outputs or inputs when needed.
+    GCBASIC will attempt to setup the internal oscillator.
+-   Ports: GCBASIC will set the ports automatically but you may need to
+    set the ports outputs or inputs when needed.
 -   Analog levels: When applied on the ports defined as digital inputs.
     can cause current consumption in the input buffer, which is outside
     the device specifications. Beware.

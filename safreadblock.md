@@ -45,7 +45,7 @@ SAFM this will be 32 bytes.   
 `num_bytes` is an optional parameter, and can be used to specify number
 of bytes to read from SAFM, starting at the first location in the
 selected SAFM block.    This parameter is not normally required as the
-default is set to the Great Cow BASIC constant `SAF_ROWSIZE_BYTES`.  
+default is set to the GCBASIC constant `SAF_ROWSIZE_BYTES`.  
   
 <span class="strong">**Example 1:**</span>
 

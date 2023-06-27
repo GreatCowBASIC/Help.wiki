@@ -113,8 +113,8 @@ high-to-low clock transition.
                                             'Defaults to MASTER when microcontroller frequency more than 32 mhz.
 ```
 
-The Great Cow BASIC used the microcontrollers hardware module for SPI.
-The example below shows an implementation of Hardware and Software SPI.
+The GCBASIC used the microcontrollers hardware module for SPI. The
+example below shows an implementation of Hardware and Software SPI.
 Software SPI allows for a greater choice of ports to be used to control
 the SPI operations.
 
@@ -139,16 +139,16 @@ moveable.
 Software SPI mode the Data Out, Data In and Clock (DO/DI and SCK), Data
 Command, Chip Select and Reset are all moveable.
 
-Use the constant `HWSPIMode` to set the SPI frequency when using Great
-Cow BASIC libraries.
+Use the constant `HWSPIMode` to set the SPI frequency when using GCBASIC
+libraries.
 
 ``` screen
     #define HWSPIMode MASTERULTRAFAST
 ```
 
-Great Cow BASIC libraries will default to to MASTERFAST when
-microcontroller frequency less or equal to 32 mhz and default to MASTER
-when microcontroller frequency more than 32 mhz.
+GCBASIC libraries will default to to MASTERFAST when microcontroller
+frequency less or equal to 32 mhz and default to MASTER when
+microcontroller frequency more than 32 mhz.
 
 The options for `HWSPIMode` are:
 
@@ -181,7 +181,7 @@ Obviously, when all SPI devices use the same SPI lines, you must select
 one device at a time by setting SPI Chip Select line to `OFF` for the
 specific target SPI device, and you must set `ON` the SPI Chip Select
 line for any other SPI device  -  this is a normal convention of SPI
-usage.    This is not specific to Great Cow BASIC..
+usage.    This is not specific to GCBASIC..
 
 <span class="strong">**Code overview**</span>
 

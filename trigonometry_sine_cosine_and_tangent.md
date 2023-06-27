@@ -26,12 +26,12 @@
 
 <span class="strong">**Explanation**</span>:
 
-Great Cow BASIC supports Three Primary Trigonometric Functions
+GCBASIC supports Three Primary Trigonometric Functions
 
-Great Cow BASIC supports the following functions, sin(x), cos(x),
-tan(x), where x is a signed integer representing an angle measured in a
-whole number of degrees.   The output values are also integers,
-represented as fixed point decimal fractions.
+GCBASIC supports the following functions, sin(x), cos(x), tan(x), where
+x is a signed integer representing an angle measured in a whole number
+of degrees.   The output values are also integers, represented as fixed
+point decimal fractions.
 
 <span class="strong">**Details:**</span>
 

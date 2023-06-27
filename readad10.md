@@ -130,9 +130,9 @@ following.
 
 <span class="strong">**Example 2 - Reading Reference Voltages:**</span>
 
-When selecting the reference source for ADC on ATmega328 Great Cow BASIC
-will overwrite anything that you put into te ADMUX register - but this
-option allow you change the ADC reference source on Atmel AVR
+When selecting the reference source for ADC on ATmega328 GCBASIC will
+overwrite anything that you put into te ADMUX register - but this option
+allow you change the ADC reference source on Atmel AVR
 microcontrollers.   You can set the AD\_REF\_SOURCE constant to whatever
 you want to use.   It defaults to the VCC pin, as example you can set
 the Atmel AVR to use the 1.1V reference with this: <span

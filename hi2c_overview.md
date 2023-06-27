@@ -16,7 +16,7 @@
 
 <span class="strong">**Introduction:**</span>
 
-These methods allow Great Cow BASIC programs to send and receive Inter-
+These methods allow GCBASIC programs to send and receive Inter-
 Integrated Circuit (I2C™) messages via:
 
 <div class="itemizedlist">
@@ -297,9 +297,9 @@ required.
 For other clock sources refer to the appropriate datasheet.  
   
 Error Codes: This module has extensive error reporting. For the standard
-error report refer to the appropriate datasheet. Great Cow BASIC also
-exposes the following error messages to enable the user code to handle
-the errors appropriately. These are exposed via the variable
+error report refer to the appropriate datasheet. GCBASIC also exposes
+the following error messages to enable the user code to handle the
+errors appropriately. These are exposed via the variable
 `HI2C1lastError` - the bits of the `HI2C1lastError` are set as in the
 table shown below.
 
@@ -320,7 +320,7 @@ table shown below.
 </div>
 
   
-Shown below are two examples of using Hardware I2C with Great Cow BASIC.
+Shown below are two examples of using Hardware I2C with GCBASIC.
 
   
 <span class="strong">**Example 1:**</span>  

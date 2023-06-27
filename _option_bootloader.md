@@ -23,8 +23,8 @@
 <span class="strong">**Explanation:**</span>
 
 `#option bootloader` prevents the overwriting of any pre-loaded
-bootloader code, vectors, etc. below the specified address. The Great
-Cow BASIC code will start at specified `address`.
+bootloader code, vectors, etc. below the specified address. The GCBASIC
+code will start at specified `address`.
 
 A bootloader is a program that stays in the microcontroller and
 communicates with the PC, typically through the serial interface. The

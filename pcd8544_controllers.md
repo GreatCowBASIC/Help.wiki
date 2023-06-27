@@ -24,9 +24,9 @@ of LCD supply and bias voltages, resulting in a minimum of external
 components and low power consumption. The PCD8544 interfaces to
 microcontrollers through a serial bus interface.
 
-The Great Cow BASIC constants shown below control the configuration of
-the PCD844 controller.    Great Cow BASIC supports SPI software
-connectivity only - this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+PCD844 controller.    GCBASIC supports SPI software connectivity only -
+this is shown in the tables below.
 
 The PCD8544 is a monochrome device.
 
@@ -50,8 +50,8 @@ This will initialise the driver.
     #define GLCD_RESET  portc.0              'example port setting
 ```
 
-The Great Cow BASIC constants for the interface to the controller are
-shown in the table below.
+The GCBASIC constants for the interface to the controller are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -66,8 +66,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -110,7 +110,7 @@ This cannot be changed</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><p><code class="literal">GLCDFontWidth</code></p></td>
-<td style="text-align: left;"><p>Specifies the font width of the Great Cow BASIC font set.</p></td>
+<td style="text-align: left;"><p>Specifies the font width of the GCBASIC font set.</p></td>
 <td style="text-align: center;"><p>6</p></td>
 </tr>
 </tbody>
@@ -118,9 +118,9 @@ This cannot be changed</p></td>
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
@@ -143,7 +143,7 @@ set of supported commands.
 <a href="https://www.google.co.uk/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=0CCMQFjAA&amp;url=https%3A%2F%2Fwww.sparkfun.com%2Fdatasheets%2FLCD%2FMonochrome%2FNokia5110.pdf&amp;ei=bmjDVKePM83datDIgYgH&amp;usg=AFQjCNFa7N9WMhSg849oXejlfP3FRvQqpA&amp;sig2=ZFpG-ubTxvrBRAV4dRvhVw" class="link">here</a>  
 
 This example shows how to drive a PCD8544 based Graphic LCD module with
-the built in commands of Great Cow BASIC.
+the built in commands of GCBASIC.
 
 Example:
 

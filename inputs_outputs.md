@@ -29,14 +29,14 @@ purpose input/output pin to either Vcc (the positive supply), or Vss
 (ground, or the negative supply). The program can then set the state of
 the general purpose input/output pin to either high or low.
 
-Great Cow BASIC will attempt to determine the direction of each general
-purpose input/output pin, and set it appropriately, when possible. Great
-Cow BASIC will try to set the direction of the general purpose
-input/output pin. However, if the general purpose input/output pin is
-read from and written to in your program, then the general purpose
-input/output pin must be configured to input or output mode by the
-program, using the appropriate
-<a href="dir" class="link" title="Dir">Dir</a> commands.
+GCBASIC will attempt to determine the direction of each general purpose
+input/output pin, and set it appropriately, when possible. GCBASIC will
+try to set the direction of the general purpose input/output pin.
+However, if the general purpose input/output pin is read from and
+written to in your program, then the general purpose input/output pin
+must be configured to input or output mode by the program, using the
+appropriate <a href="dir" class="link" title="Dir">Dir</a>
+commands.
 
 Example of `dir` commands.
 
@@ -85,7 +85,7 @@ for a specific microcontroller please refer to the datasheet.
 <tr class="even">
 <td style="text-align: left;"><p>PORTx maps to microcontrollers digital pins 0 to 7. Where x can be a,b,c,d,e,f or g</p></td>
 <td style="text-align: left;"><p>Write:</p>
-<p>PORTx the port data register for a write operation, and, where LATx is not required as Great Cow BASIC will implement LATx when needed.</p>
+<p>PORTx the port data register for a write operation, and, where LATx is not required as GCBASIC will implement LATx when needed.</p>
 <p>See <a href="_option_nolatch" class="link" title="#Option NoLatch">Option NoLatch</a> for more information on LAT registers and how to disable this automatic function.</p></td>
 <td style="text-align: left;"><p>PORTA=255</p>
 <p>PORTA.1=1</p></td>

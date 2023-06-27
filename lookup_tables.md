@@ -208,10 +208,10 @@ from it. The `ReadTable` command requires the name of the table it is to
 read, the location of the item to retrieve, and a variable to store the
 retrieved number in.
 
-Lookup tables can store byte, word, longs and integer values.   Great
-Cow BASIC will try automatically detect the type of the table depending
-on the values in it.   Great Cow BASIC can be explicitly instructed to
-cast the table to a variable type, as follows:
+Lookup tables can store byte, word, longs and integer values.   GCBASIC
+will try automatically detect the type of the table depending on the
+values in it.   GCBASIC can be explicitly instructed to cast the table
+to a variable type, as follows:
 
 ``` screen
     Table TestDataSource as [Byte | Word | Integer | Long ]

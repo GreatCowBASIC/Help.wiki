@@ -16,8 +16,8 @@
 
 <span class="strong">**Explanation**</span>
 
-Within Great Cow BASIC you can use regular variable assignments. But,
-you can also use C like maths assignments.
+Within GCBASIC you can use regular variable assignments. But, you can
+also use C like maths assignments.
 
 The following methods are also supported.
 
@@ -28,8 +28,8 @@ The following methods are also supported.
     CharCode---
 ```
 
-Within Great Cow BASIC you can define binary, hexidecimal and decimal
-constants, see
+Within GCBASIC you can define binary, hexidecimal and decimal constants,
+see
 <a href="constants" class="link" title="Constants">Constants</a>.
 Please note what is and what is not support with respect to assigning
 numbers to constants. An example program examines what is supported.
@@ -64,8 +64,8 @@ variable.
 
 <span class="strong">**Constants:**</span>
 
-A few critical constants are defined within Great Cow BASIC , you can
-re-use these constants. They include:
+A few critical constants are defined within GCBASIC , you can re-use
+these constants. They include:
 
 ``` screen
     #define ON 1       ' These are defined in System.h

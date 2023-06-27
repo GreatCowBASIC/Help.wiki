@@ -37,10 +37,12 @@ enable setting of the PPS if the PPS have been previously locked, and,
 you can, optionally, use `LockPPS` to prevent unintentional change to
 PPS settings.
 
-Great Cow BASIC includes these two macros to ensure this process is
-handled correctly.
+GCBASIC includes these two macros to ensure this process is handled
+correctly.
 
-Also, see <http://microchip.wikidot.com/8bit:pps> for more information.
+Also, see
+<a href="http://microchip.wikidot.com/8bit:pps" class="link">microchip.wikidot.com/8bit:pps</a>
+for more information.
 
 <span class="strong">**Example:**</span>
 

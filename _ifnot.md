@@ -29,9 +29,9 @@
 The `#ifnot` directive is used to prevent a section of code from
 compiling unless `Condition` is false.
 
-`Condition` has the same syntax as the condition in a normal Great Cow
-BASIC if command. The only difference is that it uses constants instead
-of variables and does not use "then".
+`Condition` has the same syntax as the condition in a normal GCBASIC if
+command. The only difference is that it uses constants instead of
+variables and does not use "then".
 
 <span class="strong">**Example:**</span>
 

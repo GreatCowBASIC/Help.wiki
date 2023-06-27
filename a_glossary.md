@@ -38,13 +38,13 @@ there are only two possible values for each digit: 0 and 1.
 
 <span class="red">Bit:</span> the smallest element of computer memory.
 It is a single digit in a binary number (0 or 1). Bit is also a type of
-variable in Great Cow BASIC.
+variable in GCBASIC.
 
 <span class="red">Bitwise:</span> dealing with bits and binary states
 instead of numbers or logic.
 
 <span class="red">Byte:</span> 8-bit variable, value from 0 to 255 (2^
-8-1). Is also a type of variable in Great Cow BASIC.
+8-1). Is also a type of variable in GCBASIC.
 
 <span class="red">Boolean:</span> related to a combinatorial system
 designed by George Boole, which combines propositions with the logical
@@ -62,7 +62,7 @@ contains the program code.
 
 <span class="red">Compiler:</span> PC software application, which
 converts a high level language like BASIC into assembly language. In
-this guide "Compiler" refers to Great Cow BASIC.
+this guide "Compiler" refers to GCBASIC.
 
 <span class="red">Compile-Time:</span> acts during compilation, and is
 not executed as a command when the program is running on the
@@ -77,8 +77,8 @@ cannot be changed during program execution.
 
 <span class="red">Data Space:</span> is a memory space in a PIC or AVR
 that is intended for the storage of values ​​(EEPROM memory on chip).
-Data is accessible in Great Cow BASIC using the EpRead and EpWrite
-commands for reading and writing.
+Data is accessible in GCBASIC using the EpRead and EpWrite commands for
+reading and writing.
 
 <span class="red">Dw:</span> referring to a button or actions for the
 variation of any value, is intended as "decrease".
@@ -129,7 +129,7 @@ condition required by the function to be performed.
 <span class="red">I / O:</span> input / output.
 
 <span class="red">Integer:</span> 32-bit variable, whose value varies
-from -32768 to 32767. Is also a type of variable in Great Cow BASIC.
+from -32768 to 32767. Is also a type of variable in GCBASIC.
 
 <span class="red">Interrupt:</span> the use of a predefined signal or
 condition that interrupts normal execution, in favor of a special
@@ -137,7 +137,7 @@ procedure with high priority.
 
 <span class="red">Kbit / s:</span> one thousand bits per second.
 
-<span class="red">Keywords:</span> keywords for Great Cow BASIC.
+<span class="red">Keywords:</span> keywords for GCBASIC.
 
 <span class="red">Label:</span> word that marks a position in a program.
 
@@ -163,7 +163,7 @@ the particular one is talking about.
 
 <span class="red">Long:</span> numeric entity composed of 32 binary
 bits, value from 0 to 4294967295 (2^32-1).Is also a type of variable in
-Great Cow BASIC.
+GCBASIC.
 
 <span class="red">FLASH MEMORY:</span> non-volatile memory, electrically
 rewritable numerous times, also called flash / rom.
@@ -187,7 +187,7 @@ number is written in binary.
 <span class="red">Nibble:</span> a 4-bit binary quantity, can often be
 used to refer to the 4 most significant or least significant bits of
 8-bit bytes. A single hexadecimal digit represents a binary nibble. It
-is not a variable type in Great Cow BASIC.
+is not a variable type in GCBASIC.
 
 <span class="red">ns:</span> nanoseconds.
 
@@ -242,7 +242,7 @@ context of the interrupt, important variables in the SFR registers.
 represent or process negative and positive numbers.
 
 <span class="red">String:</span> able to deal with number, letters and
-symbols. Is also a type of variable in Great Cow BASIC.
+symbols. Is also a type of variable in GCBASIC.
 
 <span class="red">TMR or tmr:</span> timer.
 

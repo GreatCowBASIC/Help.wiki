@@ -34,7 +34,7 @@
 | <span class="strong">**Switch**</span> | <span class="strong">**Description**</span>                                                                                                                                                                                                                                                                                                          | <span class="strong">**Default**</span>                           |
 |:---------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------|
 | `/O:filename`                          | Sets the name of the assembly file generated to `filename`.                                                                                                                                                                                                                                                                                          | Same name as the input file, but with a `.asm` extension.         |
-| `/A:assembler`                         | Batch file used to call assembler<sup>(1)</sup>. If `/A:GCASM` is given, Great Cow BASIC will use its internal assembler.                                                                                                                                                                                                                            | The program will not be assembled                                 |
+| `/A:assembler`                         | Batch file used to call assembler<sup>(1)</sup>. If `/A:GCASM` is given, GCBASIC will use its internal assembler.                                                                                                                                                                                                                                    | The program will not be assembled                                 |
 | `/CP`                                  | Exports the config bits automatically selected by the compiler to an output file called `source_filename.config`. The output file is the source filename with the extension of config.                                                                                                                                                               | None                                                              |
 | `/H:[Y/1 | N/0]`                       | Set the production, or not, of the hex output file. /H:1 is the default. To prevent production of the hex output file - use /H:0                                                                                                                                                                                                                     | The default is to produce the hex output file                     |
 | `/M:[Y/1 | N/0]`                       | Mute the banner messages, or not. /M:1 is the default. To prevent banner messages - use /M:0                                                                                                                                                                                                                                                         | The default is to output banner messages                          |
@@ -59,15 +59,15 @@ replaced by the name of the `.asm` file but without an extension, and
 `%CHIPMODEL%` will be replaced with the name of the chip. The name of
 the chip will be the same as that on the chip data file.</span>
 
-A batch file to load the `ASM` from Great Cow BASIC into `MPASM`.
-Command line should be like this:
+A batch file to load the `ASM` from GCBASIC into `MPASM`. Command line
+should be like this:
 
 ``` screen
     C:\progra~1\microc~1\mpasms~1\MPASMWIN /c- /o- /q+ /l- /x- /w1 %code%.asm
 ```
 
-A batch file to compile in Great Cow BASIC then load the `ASM` from
-Great Cow BASIC into `GPASM`. Command line should be like this:
+A batch file to compile in GCBASIC then load the `ASM` from GCBASIC into
+`GPASM`. Command line should be like this:
 
 ``` screen
     gcbasic.exe %1 /NP /K:A /A:"..\gputils\bin\gpasm.exe %~d1%~p1%~n1.asm"
@@ -89,8 +89,8 @@ To summarise, you can use any of the following:
     gcbasic.exe filetocompile.gcb /A:GCASM /P:"icprog -L%FILENAME%" /V /O:compiled.asm
 ```
 
-Great Cow BASIC will compile the file, then assemble the program, and
-run this command:
+GCBASIC will compile the file, then assemble the program, and run this
+command:
 
 ``` screen
     `icprog -Lcompiled.hex`
@@ -123,7 +123,7 @@ calls it:
 ```
 
 `%ChipModel%` will get replaced with the chip you are using, so this the
-chip Great Cow BASIC will pass to WinPIC.
+chip GCBASIC will pass to WinPIC.
 
 <span class="strong">**Errors.txt**</span>
 

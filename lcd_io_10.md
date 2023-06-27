@@ -18,17 +18,17 @@
 
 The LCD is controlled via I2C of a type 10 LCD 12C adapter. Use LCD\_IO
 10 for the YwRobot LCD1602 IIC V1 or the Sainsmart LCD\_PIC I2C adapter.
-To use mode 10 you must define the I2C ports as normal in your Great Cow
-BASIC code. Then, define the LCD type, set the I2C\_address of the LCD
-adapter and the LCD speed, if required. Finally, set the backlight
-control, if required.
+To use mode 10 you must define the I2C ports as normal in your GCBASIC
+code. Then, define the LCD type, set the I2C\_address of the LCD adapter
+and the LCD speed, if required. Finally, set the backlight control, if
+required.
 
 <span class="strong">**Relevant Constants:**</span>
 
 These constants are used to control settings for the Liquid Crystal
-Display routines included with Great Cow BASIC. To set them, place a
-line in the main program file that uses \#define to assign a value to
-the particular constant.
+Display routines included with GCBASIC. To set them, place a line in the
+main program file that uses \#define to assign a value to the particular
+constant.
 
 <div class="informaltable">
 

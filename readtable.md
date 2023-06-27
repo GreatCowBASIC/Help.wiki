@@ -40,8 +40,8 @@ instructed to read beyond the end of the table as Zero will be returned.
 
 The type of `Output` should match the type of data stored in the table.
 For example, if the table contains Word values then `Output` should be a
-Word variable. If the type does not match, Great Cow BASIC will attempt
-to convert the value.
+Word variable. If the type does not match, GCBASIC will attempt to
+convert the value.
 
 <span class="strong">**Example:**</span>
 

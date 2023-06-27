@@ -27,7 +27,7 @@ Available on all microcontrollers.
 <span class="strong">**Explanation:**</span>
 
 `ReadTemp` is a function that returns the raw value of the sensor. The
-following two lines must be included in the Great Cow BASIC source file.
+following two lines must be included in the GCBASIC source file.
 
 ``` screen
     #include <DS18B20.h>

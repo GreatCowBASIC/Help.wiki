@@ -32,7 +32,7 @@ can be accessed later for use in a user program.
 `location` represents the location or relative address to write. The
 location will range from location 0 to HEF\_BYTES - 1, or for all
 practical purposes 0-127 since all PIC Microcontrollers with HEF support
-128 bytes of HEF Memory. HEF\_BYTES is a Great Cow BASIC constant that
+128 bytes of HEF Memory. HEF\_BYTES is a GCBASIC constant that
 represents the number of bytes of HEF Memory.  
   
 `data` is the data that is to be written to the HEFM location.    This

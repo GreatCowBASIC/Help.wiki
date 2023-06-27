@@ -6,7 +6,7 @@
 
 <div>
 
-### <span id="overview_freebsd_great_cow_basic"></span>Overview - FreeBSD Great Cow BASIC
+### <span id="overview_freebsd_gcbasic"></span>Overview - FreeBSD GCBASIC
 
 </div>
 
@@ -16,36 +16,35 @@
 
 <span class="strong">**Introduction**</span>
 
-The Great Cow BASIC compiler can be used with the FreeBSD operating
-system.
+The GCBASIC compiler can be used with the FreeBSD operating system.
 
-<span class="strong">**Instructions for using the Great Cow BASIC
-install.sh script**</span>
+<span class="strong">**Instructions for using the GCBASIC install.sh
+script**</span>
 
-Complete the following steps to compile and install the Great Cow BASIC
-compiler for FreeBSD:
+Complete the following steps to compile and install the GCBASIC compiler
+for FreeBSD:
 
 <div class="orderedlist">
 
 1.  Download one of the nightly builds of FreeBASIC 1.06 for the FreeBSD
     32 bit or 64 bit binary compilation from:
-    <http://users.freebasic-portal.de/stw/builds/freebsd32/> (32 bit) or
-    <http://users.freebasic-portal.de/stw/builds/freebsd64/> (64 bit)
-    The filenames are in the format
+    <a href="http://users.freebasic-portal.de/stw/builds/freebsd32/" class="link">users.freebasic-portal.de/stw/builds/freebsd32/</a>
+    (32 bit) or
+    <a href="http://users.freebasic-portal.de/stw/builds/freebsd64/" class="link">users.freebasic-portal.de/stw/builds/freebsd64/</a>
+    (64 bit) The filenames are in the format
     fbc\_freebsd\[32\|64\]\_\[BuildNumber\]\_\[Date\].zip.
-2.  Download the Great Cow BASIC UNIX Source Distribution from
-    SourceForge at
-    <https://gcbasic.sourceforge.net/Typesetter/index.php/Download>
+2.  Download the GCBASIC UNIX Source Distribution from SourceForge at
+    <a href="https://gcbasic.sourceforge.net/Typesetter/index.php/Download" class="link">gcbasic.sourceforge.net/Typesetter/index.php/Download</a>
 3.  Move the FreeBASIC ZIP file from your download directory to your
     home directory.
 4.  Unzip the FreeBASIC ZIP file which will produce a new directory
     called `fbc_freebsd[32|64]`. The FreeBASIC compiler `fbc` is in the
     `bin` subdirectory. You should add the path to `fbc` to your path so
     that the installation script can find it.
-5.  Move the Great Cow BASIC compressed tar file from your download
-    directory to your home directory.
-6.  Unpack the Great Cow BASIC compressed tar file by typing the command
-    below. <span class="strong">**Note**</span>: the version number
+5.  Move the GCBASIC compressed tar file from your download directory to
+    your home directory.
+6.  Unpack the GCBASIC compressed tar file by typing the command below.
+    <span class="strong">**Note**</span>: the version number
     (v0\_98\_05) in the filename may change before these instructions
     are updated - adjust depending on the version number of the file you
     downloaded.
@@ -78,12 +77,12 @@ The build script arguments are:
 <div class="itemizedlist">
 
 -   <span class="emphasis">*all*</span> - will compile <span
-    class="strong">**and**</span> install the Great Cow BASIC compiler
-    and its support files.
+    class="strong">**and**</span> install the GCBASIC compiler and its
+    support files.
 -   <span class="emphasis">*build*</span> - will just compile the binary
-    for the Great Cow BASIC compiler.
--   <span class="emphasis">*install*</span> - will install the Great Cow
-    BASIC compiler and its support files.
+    for the GCBASIC compiler.
+-   <span class="emphasis">*install*</span> - will install the GCBASIC
+    compiler and its support files.
 
 </div>
 
@@ -93,31 +92,30 @@ installation directory. The default is `/usr/local/gcb-[version]` for
 which you will need to run the installation script as root.
 Alternatively, you can choose to install in your home directory (eg
 `` `~/bin/gcb ``). The installation script will automatically append the
-Great Cow BASIC version so that directory would become
-`~/bin/gcb-[version]`
+GCBASIC version so that directory would become `~/bin/gcb-[version]`
 
 <div class="orderedlist">
 
 1.  Add the directory where you installed `gcbasic` to your path, or use
     the full path to the `gcbasic` installation directory and confirm
-    the proper execution, and the version, of Great Cow BASIC by
-    executing `gcbasic`.
+    the proper execution, and the version, of GCBASIC by executing
+    `gcbasic`.
 
 </div>
 
 Now you should be able create GCB source files with your favourite
-editor and compile those files with the Great Cow BASIC compiler.
+editor and compile those files with the GCBASIC compiler.
 
 <span class="strong">**Programming microcontrollers**</span>
 
-To program your microcontroller with your Great Cow BASIC-created hex
-file, you will need additional hardware and software.
+To program your microcontroller with your GCBASIC-created hex file, you
+will need additional hardware and software.
 
 <div class="orderedlist">
 
 1.  For Microchip PIC microcontroller programming, you might find what
     you need at:
-    <https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>
+    <a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>
     and the FreeBSD version of the `pk2cmd` v1.2 command line
     programming software.
 2.  For Atmel AVR microcontroller programming, you will need the
@@ -136,11 +134,11 @@ be able to use Windows GUI programming software.
 
 -   For Microchip, the PICKit 2 and PICkit 3 standalone GUI software or
     even better the PICkitPlus software
-    (<https://sourceforge.net/projects/pickit3plus/>) for both the
-    PICkit 2
-    (<https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>)
+    (<a href="https://sourceforge.net/projects/pickit3plus/" class="link">sourceforge.net/projects/pickit3plus/</a>)
+    for both the PICkit 2
+    (<a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>)
     and PICkit 3
-    (<https://www.microchip.com/Developmenttools/ProductDetails/PG164130>)
+    (<a href="https://www.microchip.com/Developmenttools/ProductDetails/PG164130" class="link">www.microchip.com/Developmenttools/ProductDetails/PG164130</a>)
     which has fixed various bugs in those programs and been updated to
     program the latest Microchip 8 bit microcontrollers.
 
@@ -148,11 +146,11 @@ be able to use Windows GUI programming software.
 
 <span class="strong">**Help**</span>
 
-Great Cow BASIC Help documentation is installed in the Documentation
+GCBASIC Help documentation is installed in the Documentation
 subdirectory in your GreatCowBasic directory.
 
 If at any time you encounter an issue and need help, you will find it
-over at the friendly Great Cow BASIC discussion forums at
-<https://sourceforge.net/p/gcbasic/discussion/>
+over at the friendly GCBASIC discussion forums at
+<a href="https://sourceforge.net/p/gcbasic/discussion/" class="link">sourceforge.net/p/gcbasic/discussion/</a>
 
 </div>

@@ -21,9 +21,9 @@ display system. SH1106 consists of 132 segments, 64 commons that can
 support a maximum display resolution of 132 X 64. It is designed for
 Common Cathode type OLED panel.
 
-The Great Cow BASIC constants shown below control the configuration of
-the SH1106 controller.    Great Cow BASIC supports i2C hardware and
-software connectivity - this is shown in the tables below.
+The GCBASIC constants shown below control the configuration of the
+SH1106 controller.    GCBASIC supports i2C hardware and software
+connectivity - this is shown in the tables below.
 
 The SH1106 is a monochrome device.
 
@@ -49,8 +49,8 @@ support the selected mode of GLCD operation.
     HI2CMode Master
 ```
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -89,8 +89,8 @@ shown in the table below.
 
 </div>
 
-The Great Cow BASIC constants for control display characteristics are
-shown in the table below.
+The GCBASIC constants for control display characteristics are shown in
+the table below.
 
 <div class="informaltable">
 
@@ -115,7 +115,7 @@ shown in the table below.
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p><code class="literal">GLCDFontWidth</code></p></td>
-<td style="text-align: left;"><p>Specifies the font width of the Great Cow BASIC font set.</p></td>
+<td style="text-align: left;"><p>Specifies the font width of the GCBASIC font set.</p></td>
 <td style="text-align: center;"><p><code class="literal">6</code></p></td>
 </tr>
 <tr class="even">
@@ -135,9 +135,9 @@ When selected ONLY text related commands are suppored. For grapical commands you
 
 </div>
 
-The Great Cow BASIC commands supported for this GLCD are shown in the
-table below.   Always review the appropiate library for the latest full
-set of supported commands.
+The GCBASIC commands supported for this GLCD are shown in the table
+below.   Always review the appropiate library for the latest full set of
+supported commands.
 
 <div class="informaltable">
 
@@ -158,8 +158,8 @@ set of supported commands.
 
 </div>
 
-The additional Great Cow BASIC commands for this GLCD are shown in the
-table below.
+The additional GCBASIC commands for this GLCD are shown in the table
+below.
 
 <div class="informaltable">
 
@@ -193,7 +193,7 @@ For a SH1106 datasheet, please refer
 <a href="http://gcbasic.sourceforge.net/library/DISPLAY/SH1106.pdf" class="link">here</a>.
 
 This example shows how to drive a SH1106 based Graphic LCD module with
-the built in commands of Great Cow BASIC.
+the built in commands of GCBASIC.
 
 ``` screen
 ; ----- Configuration
@@ -211,7 +211,7 @@ the built in commands of Great Cow BASIC.
     #define GLCD_I2C_Address 0x78
 
     GLCDCLS
-    GLCDPrint 0, 0, "Great Cow BASIC"
+    GLCDPrint 0, 0, "GCBASIC"
     GLCDPrint (0, 16, "Anobium 2021")
 
     wait 3 s
@@ -258,8 +258,7 @@ the built in commands of Great Cow BASIC.
 ```
 
 This example shows how to drive a SH1106 based Graphic I2C LCD module
-with the built in commands of Great Cow BASIC using Low Memory Mode
-GLCD.
+with the built in commands of GCBASIC using Low Memory Mode GLCD.
 
 Note the use of `GLCD_Open_PageTransaction` and
 `GLCD_Close_PageTransaction` to support the Low Memory Mode of operation
@@ -288,7 +287,7 @@ The use Low Memory Mode GLCD the two defines
 
     GLCDCLS
     GLCD_Open_PageTransaction 0,7
-       GLCDPrint 0, 0, "Great Cow BASIC"
+       GLCDPrint 0, 0, "GCBASIC"
        GLCDPrint (0, 16, "Anobium 2021")
     GLCD_Close_PageTransaction
     wait 3 s

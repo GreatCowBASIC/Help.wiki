@@ -17,13 +17,12 @@
 <span class="strong">**About Analog to Digital Conversion**</span>
 
 The analog to digital converter (ADC or A/D) module support is
-implemented by Great Cow BASIC to provide 8-bit, 10-bit and 12-bit
-Single channel measurement mode and Differential Channel Measurement
-mode.
+implemented by GCBASIC to provide 8-bit, 10-bit and 12-bit Single
+channel measurement mode and Differential Channel Measurement mode.
 
-Great Cow BASIC configures the analog to digital converter clock source,
-the programmed acquisition time and justification of the response byte,
-word or integer (as defined in the Great Cow BASIC method).
+GCBASIC configures the analog to digital converter clock source, the
+programmed acquisition time and justification of the response byte, word
+or integer (as defined in the GCBASIC method).
 
 <span class="strong">**Normal or Single channel measurement
 mode**</span>
@@ -83,8 +82,8 @@ the comparison the result is returned as an integer.
 
 The positive channel Input is selected using the CHSx bits and the
 negative channel input is selected using the CHSNx bits. These bits are
-managed by Great Cow BASIC. The programmer only needs to supply the
-correct analog pin designators in the ReadADx commands.
+managed by GCBASIC. The programmer only needs to supply the correct
+analog pin designators in the ReadADx commands.
 
 <div class="informalfigure">
 
@@ -97,7 +96,7 @@ correct analog pin designators in the ReadADx commands.
 </div>
 
 The 12-bit returned result is available on the ADRESH and ADRESL
-registers which is returned by the Great Cow BASIC methods as an integer
+registers which is returned by the GCBASIC methods as an integer
 variable.
 
 Some Microchip PIC microcontrollers have differential A/D modules and
@@ -144,11 +143,11 @@ microcontroller but the options are as follows:
 
 </div>
 
-<span class="strong">**Optimising Great Cow BASIC Code**</span>
+<span class="strong">**Optimising GCBASIC Code**</span>
 
-Great Cow BASIC supports a wide range of A/D modules and the supporting
-library addresses up to 34 channels. To reduce the size of the code
-produced you can define which channels are specifically supported. See
+GCBASIC supports a wide range of A/D modules and the supporting library
+addresses up to 34 channels. To reduce the size of the code produced you
+can define which channels are specifically supported. See
 <a href="analog_digital_conversion_code_optimisation" class="link" title="Analog/Digital Conversion Code Optimisation">Optimising ADC code</a>
 for more details.
 

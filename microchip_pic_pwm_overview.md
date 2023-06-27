@@ -24,7 +24,7 @@ or lamp.
 The methods can also be used to generate the appropriate frequency
 signal to drive an infrared LED for remote control applications.  
 
-Great Cow BASIC support the four different method shown below:  
+GCBASIC support the four different method shown below:  
     - Two methods use the microcontroller CCP module  
     - One method uses the microcontroller PWM module, and  
     - One method is a software emulation of PWM.  

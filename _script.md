@@ -27,8 +27,8 @@
 
 <span class="strong">**Explanation:**</span>
 
-The `#script` block is used to create small sections of code which Great
-Cow BASIC runs during compilation. A detail explanation and example are
+The `#script` block is used to create small sections of code which
+GCBASIC runs during compilation. A detail explanation and example are
 included in the Scripts article.
 
 <span class="strong">**See Also**</span>

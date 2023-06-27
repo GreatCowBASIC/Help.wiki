@@ -14,8 +14,8 @@
 
 </div>
 
-Documenting Great Cow BASIC is key for ease of use. This section is
-intended for developers only.
+Documenting GCBASIC is key for ease of use. This section is intended for
+developers only.
 
 Documenting is the ability to read some extra information from comments
 in libraries.
@@ -26,14 +26,14 @@ helps inexperienced users to use extra libraries.
 
 <div class="orderedlist">
 
-1.  Great Cow BASIC uses ; (a semicolon) to show comments that it has
-    placed automatically, and ' to indicate ones that the user has
+1.  GCBASIC uses ; (a semicolon) to show comments that it has placed
+    automatically, and // or ' to indicate ones that the user has
     placed. When loading a program, it will not load any that start with
     a ; (semi-colon). The use of comments do not impact the users but it
     worthy of note.
-2.  As for code documentation comments, Great Cow BASIC will load
-    information about subroutines/functions and any hardware settings
-    that need to be set.
+2.  As for code documentation comments, GCBASIC will load information
+    about subroutines/functions and any hardware settings that need to
+    be set.
 3.  For subroutines, a line before the Sub or Function line that starts
     with ''' will be used as a tooltip when the user hovers over the
     icon. A line that starts with '''@ will be interpreted differently,
@@ -59,7 +59,7 @@ helps inexperienced users to use extra libraries.
 <div class="orderedlist">
 
 1.  If a subroutine or command is used internally in the library, but
-    Great Cow BASIC users should not see it, it can be hidden by placing
+    GCBASIC users should not see it, it can be hidden by placing
     '''@hide before the Sub or Function line. Another example from
     srf04.h:
 
@@ -78,13 +78,13 @@ file, using this syntax:
     '''@hardware condition, display name, constant, value type
 ```
 
-These comments informs Great Cow BASIC when to show the setting.
-Normally, this is All, but sometimes it can include a constant, a space
-and then a comma separated list of values. display name is a friendly
-name for the setting to display. constant is the constant that must be
-set, and valuetype is the type that will be accepted for that constant’s
-value. To allow for multiple value types, enter a list of types with a
-\| between them.
+These comments informs GCBASIC when to show the setting. Normally, this
+is All, but sometimes it can include a constant, a space and then a
+comma separated list of values. display name is a friendly name for the
+setting to display. constant is the constant that must be set, and
+valuetype is the type that will be accepted for that constant’s value.
+To allow for multiple value types, enter a list of types with a \|
+between them.
 
 <div class="orderedlist">
 
@@ -121,14 +121,14 @@ value. To allow for multiple value types, enter a list of types with a
 
 <div class="orderedlist">
 
-1.  When the library is added the program, Great Cow BASIC will show a
-    new device with the name of the library file on the Hardware
-    Settings window. The user can then set the relevant constants
-    without necessarily needing to see any code. Adding a Great Cow
-    BASIC library to Great Cow BASIC will not result in any changes to
-    the library. Great Cow BASIC uses the information it reads to help
-    edit the user’s program, but then the user’s program is passed to
-    the compiler along with the unchanged library.
+1.  When the library is added the program, GCBASIC will show a new
+    device with the name of the library file on the Hardware Settings
+    window. The user can then set the relevant constants without
+    necessarily needing to see any code. Adding a GCBASIC library to
+    GCBASIC will not result in any changes to the library. GCBASIC uses
+    the information it reads to help edit the user’s program, but then
+    the user’s program is passed to the compiler along with the
+    unchanged library.
 2.  Hardware Settings are a bit more involved to add, but hopefully the
     bit of extra documentation for subroutines will be straight forward.
 
