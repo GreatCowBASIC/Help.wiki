@@ -133,6 +133,6 @@ the program compiled successfully - if the file was not produced then
 the IDE would be unalbe to present the error message to the user.
 
 The file error.txt is always produced in the same folder as the
-compiler. Typically: C:\\GCB@Syn\\GreatCowBasic\\Errors.txt
+compiler. Typically: C:\\GCStudio\\GCBASIC\\Errors.txt
 
 </div>

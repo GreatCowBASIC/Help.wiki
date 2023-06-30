@@ -17,9 +17,7 @@
 
 <span class="strong">**Developers and Contributors:**</span>
 
-Hugh Considine - Father and original creator of GCBASIC
-
-Evan Venn - Main developer of GCBASIC
+Hugh Considine - Main developer of GCBASIC
 
 Stefano Bonomi - Two-wire LCD subroutines
 
@@ -28,6 +26,9 @@ Geordie Millar - Swap and Swap4 subroutines
 Jacques Nilo - HEFM and help file conversion to asciidoc
 
 Finn Stokes - 8-bit multiply routine, program memory access code
+
+Evan Venn - Utilities, revised I2C routines, this help file and
+generally everything else!
 
 <span class="strong">**Translation Contributors:**</span>
 
@@ -42,12 +43,12 @@ Murat Inceer - Turkish
 Russ Hensel - GCBASIC Notes.
 
 Chuck Hellebuyck - His documentation for the GLCD and other pieces, see
-<a href="http://www.elproducts.com" class="link">www.elproducts.com</a>.
+<http://www.elproducts.com>.
 
 Frank Steinberg - GCB@SYN IDE for GCBASIC.
 
 Alexy T. - SynWrite IDE used for GCB IDE, see
-<a href="http://www.uvviewsoft.com/synwrite" class="link">www.uvviewsoft.com/synwrite</a>
+<http://www.uvviewsoft.com/synwrite>
 
 Thomas Henry for the Select Case and the Sine Table examples.
 

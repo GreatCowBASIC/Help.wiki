@@ -144,7 +144,7 @@ simpler.
 <span class="strong">**I cannot open the Window Help File?**</span>
 
 See
-<a href="http://digital.ni.com/public.nsf/allkb/B59D2B24D624B823862575FC0056F3D0" class="link">digital.ni.com/public.nsf/allkb/B59D2B24D624B823862575FC0056F3D0</a>  
+<http://digital.ni.com/public.nsf/allkb/B59D2B24D624B823862575FC0056F3D0>  
   
 <span class="strong">**How do I revert the FOR-NEXT loop to the Legacy
 FOR-NEXT method ?**</span>

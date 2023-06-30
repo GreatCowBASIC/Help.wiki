@@ -44,7 +44,7 @@ Quadrant 4 = 270 to 359
 
 This ATan function is a fast XY vector to integer degree algorithm
 developed in Jan 2011, see www.RomanBlack.com and see
-<a href="http://www.romanblack.com/integer_degree.htm" class="link">www.romanblack.com/integer_degree.htm</a>
+<http://www.romanblack.com/integer_degree.htm>
 
 The function converts any XY vectors including 0 to a degree value that
 should be within +/- 1 degree of the accurate value without needing

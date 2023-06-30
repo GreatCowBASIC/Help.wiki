@@ -26,7 +26,7 @@ library.
 <span class="strong">**Description:**</span>
 
 The drivers for windows x86 and x64 correspond to the USB LIBKWIN
-capability of Great-Cow Basic for supported PIC microcontrollers.
+capability of GCBasic for supported PIC microcontrollers.
 
 For security reasons, in Microsoft windows for a driver to be installed,
 it is necessary that it be digitally signed by Microsoft.

@@ -116,8 +116,7 @@ a parameter of ADS7843\_SetPrecision changes the precision controls.
 
 <span class="strong">**Example:**</span>
 
-For more information see
-<a href="http://www.ti.com/product/ads7843" class="link">www.ti.com/product/ads7843</a>.
+For more information see <http://www.ti.com/product/ads7843>.
 
 This example shows how to drive a SDD1289 based Graphic LCD module with
 ADS7843 touch controller.

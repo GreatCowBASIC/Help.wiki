@@ -38,6 +38,8 @@ correctly.
 <span class="strong">**Example:**</span>
 
 ``` screen
+    ;Thomas Henry -- 5/2/2014
+
     ;----- Configuration
 
     #chip 16F88, 8              ;PIC16F88 running at 8 MHz

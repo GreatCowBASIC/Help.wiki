@@ -98,7 +98,7 @@ The advanced variable types that GCBASIC supports are:
 The format for single and double floats is defined by the IEEE 754
 standard.   Sign, exponent and mantissa are all in the positions
 described here:
-<a href="https://www.geeksforgeeks.org/ieee-standard-754-floating-point-numbers/" class="link">www.geeksforgeeks.org/ieee-standard-754-floating-point-numbers/</a>
+<https://www.geeksforgeeks.org/ieee-standard-754-floating-point-numbers/>
 
 <span class="strong">**Organisation of advanced variables**</span>
 

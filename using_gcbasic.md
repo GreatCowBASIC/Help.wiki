@@ -71,10 +71,28 @@ download and connect the hardware to the microcontroller.</span>
   
 
 <span class="strong">**Programmer Preferences**</span>  
+  
 The “Programmer Preferences” is a software tool to control and set-up
-the different programmers. Review the GIF for instructions.  
+the different programmers. See below:  
+  
+<span class="strong">**When using GC Code at the IDE**</span>  
+  
+Select Terminal/Run Task or press function &lt;F4&gt; to see the menu  
+  
+<span
+class="inlinemediaobject"><img src="./images/Prefs1.gif" width="640" height="480" alt="graphic" /></span>  
+  
+<span class="strong">**Or, when using GC Code at the IDE**</span>  
+  
+Select the drop down menu to see the menu  
+  
+<span
+class="inlinemediaobject"><img src="./images/Prefs2.gif" width="640" height="480" alt="graphic" /></span>  
+  
+<span class="strong">**When using SynWrite at the IDE**</span>  
   
 <span
 class="inlinemediaobject"><img src="./images/PPtool.gif" width="640" height="480" alt="graphic" /></span>  
+  
 
 </div>

@@ -28,7 +28,7 @@ program.
 
 There are two forms of include; absolute and relative.
 
-Absolute is used to refer to files in the `..\GreatCowBASIC\include`
+Absolute is used to refer to files in the `..\GCBASIC\include`
 directory. The name of the file is specified in between &lt; and &gt;
 symbols. For instance, to include the file `srf04.h`, the directive is:
 

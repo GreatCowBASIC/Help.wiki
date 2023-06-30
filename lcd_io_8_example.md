@@ -20,6 +20,8 @@ microcontrollers.
 
 A 2 by 16 LCD is assumed.
 
+Based on the works by Thomas Henry and then revised Evan R. Venn
+
 ``` screen
     #chip 16F877A,20
 

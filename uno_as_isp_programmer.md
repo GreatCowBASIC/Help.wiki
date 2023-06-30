@@ -64,7 +64,7 @@ which used in conjunction with AvrDude.
     convert the UNO to an ISP programmer. I found a better(?) working
     version at adafruit. Simply copy all the text from this link into a
     new sketch
-    <a href="https://raw.githubusercontent.com/adafruit/ArduinoISP/master/ArduinoISP.ino" class="link">raw.githubusercontent.com/adafruit/ArduinoISP/master/ArduinoISP.ino</a>
+    <https://raw.githubusercontent.com/adafruit/ArduinoISP/master/ArduinoISP.ino>
     (or download the ino file attached and open it in Arduino IDE) and
     goto step 5
 5.  Click upload and confirm the sketch uploaded correctly by checking

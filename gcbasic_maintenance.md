@@ -46,9 +46,9 @@ The process is automated with automatic versioning and configuration.
 
 The macOS GCBASIC installer uses the <span
 class="emphasis">*Packages*</span> installer
-(<a href="http://s.sudre.free.fr/Software/Packages/about" class="link">s.sudre.free.fr/Software/Packages/about</a>)
-with packaging completed using the Bourne shell script `pkg2dmg.sh` to
-create a compressed disk image file containing the installer.
+(<http://s.sudre.free.fr/Software/Packages/about>) with packaging
+completed using the Bourne shell script `pkg2dmg.sh` to create a
+compressed disk image file containing the installer.
 
   
   
@@ -164,7 +164,7 @@ bits, or 14336 bytes.  It is an odd measurement because dividing 14336
 by 14/8 to see how many instructions you can use is extra maths work
 within the compiler.  
 
-GCBASIC PROGram memory measurements in the compiler are in words.  
+The GCBASIC PROGram memory analysis are in words.  
 
   
 

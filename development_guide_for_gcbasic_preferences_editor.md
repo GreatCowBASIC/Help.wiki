@@ -137,8 +137,8 @@ The section shows an example \[programmer\] section.  
 <span class="strong">**ABOUT THE PREFS EDITOR**</span>
 
 This is a utility for editing GCBASIC ini files.   It is derived from
-the Great Cow Graphical BASIC utilities, and requires some files from
-Great Cow Graphical BASIC to compile.  
+the Graphical GCBASIC utilities, and requires some files from Graphical
+GCBASIC to compile.  
 
 The software is developed using Sharp Develop v.3.2.1 ( not Visual
 Studio ).  
@@ -148,8 +148,8 @@ Studio ).  
 <span class="strong">**COMPILING**</span>
 
 Ensure that the "Programmer Editor" folder is in the same folder as a
-"Great Cow Graphical BASIC" folder.   The "Great Cow Graphical BASIC"
-folder must contain the following files from GCGB: - Preferences.vb -
+"Graphical GCBASIC" folder.   The "Graphical GCBASIC" folder must
+contain the following files from GCGB: - Preferences.vb -
 PreferencesWindow.vb - ProgrammerEditor.vb - Translator.vb -
 ProgrammerEditor.resources
 

@@ -18,8 +18,7 @@ This section covers GLCD devices that use the serially attached Nextion
 graphics displays.
 
 Nextion includes hardware part (a series of TFT boards) and software
-part (the Nextion editor
-(<a href="http://nextion.itead.cc/)" class="link">nextion.itead.cc/)</a>).
+part (the Nextion editor (<http://nextion.itead.cc/)>).
 
 The Nextion TFT board uses only one serial port to communicate.   It
 lets you avoid the hassle of wiring.  Nextion editor has mass components

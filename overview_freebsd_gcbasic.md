@@ -28,13 +28,12 @@ for FreeBSD:
 
 1.  Download one of the nightly builds of FreeBASIC 1.06 for the FreeBSD
     32 bit or 64 bit binary compilation from:
-    <a href="http://users.freebasic-portal.de/stw/builds/freebsd32/" class="link">users.freebasic-portal.de/stw/builds/freebsd32/</a>
-    (32 bit) or
-    <a href="http://users.freebasic-portal.de/stw/builds/freebsd64/" class="link">users.freebasic-portal.de/stw/builds/freebsd64/</a>
-    (64 bit) The filenames are in the format
+    <http://users.freebasic-portal.de/stw/builds/freebsd32/> (32 bit) or
+    <http://users.freebasic-portal.de/stw/builds/freebsd64/> (64 bit)
+    The filenames are in the format
     fbc\_freebsd\[32\|64\]\_\[BuildNumber\]\_\[Date\].zip.
 2.  Download the GCBASIC UNIX Source Distribution from SourceForge at
-    <a href="https://gcbasic.sourceforge.net/Typesetter/index.php/Download" class="link">gcbasic.sourceforge.net/Typesetter/index.php/Download</a>
+    <https://gcbasic.sourceforge.net/Typesetter/index.php/Download>
 3.  Move the FreeBASIC ZIP file from your download directory to your
     home directory.
 4.  Unzip the FreeBASIC ZIP file which will produce a new directory
@@ -52,17 +51,17 @@ for FreeBSD:
 </div>
 
 ``` screen
-   unrar x GreatCowBASIC-UNIX-v0_98_05.rar
+   unrar x GCBASIC-UNIX-v0_98_05.rar
 ```
 
-This will produce a new directory called GreatCowBasic. <span
+This will produce a new directory called GCBASIC. <span
 class="strong">**Note:**</span> If you do not already have the unrar
 program installed you can either compile it from the ports collection or
 use the pkg command to install the binary and any required dependancies.
 
 <div class="orderedlist">
 
-1.  Change to the `GreatCowBasic/Sources` directory.
+1.  Change to the `GCBASIC/Sources` directory.
 2.  Execute the FreeBSDBuild/install.sh shell script from the Sources
     directory.
 
@@ -115,7 +114,7 @@ will need additional hardware and software.
 
 1.  For Microchip PIC microcontroller programming, you might find what
     you need at:
-    <a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>
+    <https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>
     and the FreeBSD version of the `pk2cmd` v1.2 command line
     programming software.
 2.  For Atmel AVR microcontroller programming, you will need the
@@ -134,11 +133,11 @@ be able to use Windows GUI programming software.
 
 -   For Microchip, the PICKit 2 and PICkit 3 standalone GUI software or
     even better the PICkitPlus software
-    (<a href="https://sourceforge.net/projects/pickit3plus/" class="link">sourceforge.net/projects/pickit3plus/</a>)
-    for both the PICkit 2
-    (<a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>)
+    (<https://sourceforge.net/projects/pickit3plus/>) for both the
+    PICkit 2
+    (<https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>)
     and PICkit 3
-    (<a href="https://www.microchip.com/Developmenttools/ProductDetails/PG164130" class="link">www.microchip.com/Developmenttools/ProductDetails/PG164130</a>)
+    (<https://www.microchip.com/Developmenttools/ProductDetails/PG164130>)
     which has fixed various bugs in those programs and been updated to
     program the latest Microchip 8 bit microcontrollers.
 
@@ -147,10 +146,10 @@ be able to use Windows GUI programming software.
 <span class="strong">**Help**</span>
 
 GCBASIC Help documentation is installed in the Documentation
-subdirectory in your GreatCowBasic directory.
+subdirectory in your GCBASIC directory.
 
 If at any time you encounter an issue and need help, you will find it
 over at the friendly GCBASIC discussion forums at
-<a href="https://sourceforge.net/p/gcbasic/discussion/" class="link">sourceforge.net/p/gcbasic/discussion/</a>
+<https://sourceforge.net/p/gcbasic/discussion/>
 
 </div>

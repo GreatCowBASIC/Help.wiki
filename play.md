@@ -60,7 +60,7 @@ Unsupported QBASIC commands are
 </div>
 
 For more information on the QBASIC PLAY command set, see
-<a href="https://en.wikibooks.org/wiki/QBasic/Appendix" class="link">en.wikibooks.org/wiki/QBasic/Appendix</a>
+<https://en.wikibooks.org/wiki/QBasic/Appendix>
 
 <span class="strong">**Example:**</span>
 

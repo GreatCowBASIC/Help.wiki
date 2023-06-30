@@ -39,8 +39,7 @@ hardware I2C port.
 
 <span class="strong">**Example:**</span>
 
-Please see
-<a href="hi2csend" class="link" title="HI2CSend">HI2CSend</a> and
+Please see <a href="" class="link">HI2CSend</a> and
 <a href="hi2creceive" class="link" title="HI2CReceive">HI2CReceive</a>
 for an example.
 

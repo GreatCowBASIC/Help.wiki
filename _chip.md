@@ -87,7 +87,7 @@ accept decimal points. For example, if you wanted to run a 16F1827 at
 <span class="strong">**GCBASIC support for microcontrollers:**</span>
 
 Each microcontroller has a microcontroller data file. This file is
-located in /GreatCowBasic/chipdata/ folder when installed.
+located in \\GCBasic\\chipdata\\ folder when installed.
 
 An example is 12F1840.dat
 
@@ -136,10 +136,10 @@ A ChipMHz of 32 does two things.
 1.  When using the internal oscillator, it tells the compiler to set the
     chip clock frequency (FOSC) to 32MHz
 2.  It tells the compiler to calculate all delays (wait times) based
-    upon FOSC of 32 MHz. Unlike Picaxe Basic (and other compilers) Great
-    Cow delays ("wait") are correct regardless of the setting of FOSC.
-    If you set the internal oscillator to 4 MHz a "wait 1 ms" will still
-    be 1 ms.
+    upon FOSC of 32 MHz. Unlike Picaxe Basic (and other compilers)
+    GCBASIC delays ("wait") are correct regardless of the setting of
+    FOSC. If you set the internal oscillator to 4 MHz a "wait 1 ms" will
+    still be 1 ms.
 
 </div>
 

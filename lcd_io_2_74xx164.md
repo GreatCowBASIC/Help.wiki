@@ -49,7 +49,7 @@ LCD.h supports in connection mode 2\_74XX164 via the control of pin 11
 of the 74HC164 / 74LS164 the background led/backlight.
 
 How to connect and control the LCD background led: see
-<a href="http://gcbasic.sourceforge.net/help/_lcdbacklight" class="link">gcbasic.sourceforge.net/help/_lcdbacklight</a>
+<http://gcbasic.sourceforge.net/help/_lcdbacklight>
 
 For a code example download
 <a href="http://gcbasic.sourceforge.net/library/DEMO%20CODE/Demo%20code%20for%20lcd/Demo%20mode%202.gcb" class="link">Two Wire LCD Example</a>.

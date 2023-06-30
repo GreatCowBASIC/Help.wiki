@@ -42,7 +42,7 @@ Installer**</span>
 <div class="orderedlist">
 
 1.  Download the GCBASIC - macOS Installer disk image (.dmg) file from
-    <a href="https://sourceforge.net/projects/gcbasic/files/GCBasic-macOS-Installer.dmg/download" class="link">sourceforge.net/projects/gcbasic/files/GCBasic-macOS-Installer.dmg/download</a>
+    <https://sourceforge.net/projects/gcbasic/files/GCBasic-macOS-Installer.dmg/download>
 2.  Double click the .dmg file to mount it on your Desktop and a window
     will open which contains the Installer.
 3.  Double click the REAME\_FIRST.txt file and read it for any important
@@ -60,11 +60,11 @@ compiler:
 <div class="orderedlist">
 
 1.  Download the FreeBASIC 1.06 macOS binary compilation from:
-    <a href="http://tmc.castleparadox.com/temp/fbc-1.06-darwin-wip20160505.tar.bz2" class="link">tmc.castleparadox.com/temp/fbc-1.06-darwin-wip20160505.tar.bz2</a>
+    <http://tmc.castleparadox.com/temp/fbc-1.06-darwin-wip20160505.tar.bz2>
 2.  Download the GCBASIC UNIX Source Distribution from SourceForge at
-    <a href="http://gcbasic.sourceforge.net/Typesetter/index.php/Download" class="link">gcbasic.sourceforge.net/Typesetter/index.php/Download</a>
+    <http://gcbasic.sourceforge.net/Typesetter/index.php/Download>
 3.  Note: the following instructions assume the distribution file is
-    named GreatCowBASIC-UNIX-v0\_98\_05.rar however the version number
+    named GCBASIC-UNIX-v0\_98\_05.rar however the version number
     (v0\_98\_05) may change before these instructions are updated, so
     you may have to adjust the filename to match the version you have
     downloaded.
@@ -72,10 +72,10 @@ compiler:
     compiler and FreeBASIC needs the real gcc due to a certain use of
     goto…​ so, you can compile your own version of gcc following the
     instructions at
-    <a href="https://solarianprogrammer.com/2017/05/21/compiling-gcc-macos/" class="link">solarianprogrammer.com/2017/05/21/compiling-gcc-macos/</a>
-    or you can take the low road and just download the pre-compiled
-    binary version from
-    <a href="https://github.com/sol-prog/macos-gcc-binary/releases/download/v8.3/gcc-8.3.macos.tar.bz2" class="link">github.com/sol-prog/macos-gcc-binary/releases/download/v8.3/gcc-8.3.macos.tar.bz2</a>
+    <https://solarianprogrammer.com/2017/05/21/compiling-gcc-macos/> or
+    you can take the low road and just download the pre-compiled binary
+    version from
+    <https://github.com/sol-prog/macos-gcc-binary/releases/download/v8.3/gcc-8.3.macos.tar.bz2>
 5.  Open a Terminal window (Terminal can be found in Applications &gt;
     Utilities).
 6.  Move gcc-8.3.tar.bz2 from your Downloads directory to your Home
@@ -178,7 +178,7 @@ This will produce a new directory called fbc-1.06.
 </div>
 
 ``` screen
-   mv ~/Downloads/GreatCowBASIC-UNIX-v0_98_05.rar ~/
+   mv ~/Downloads/GCBASIC-UNIX-v0_98_05.rar ~/
 ```
 
 <div class="orderedlist">
@@ -189,23 +189,23 @@ This will produce a new directory called fbc-1.06.
 </div>
 
 ``` screen
-   unrar x GreatCowBASIC-UNIX-v0_98_05.rar
+   unrar x GCBASIC-UNIX-v0_98_05.rar
 ```
 
-This will produce a new directory called GreatCowBasic. <span
+This will produce a new directory called GCBASIC. <span
 class="strong">**Note:**</span> If you do not currently have the unrar
 program which can extract rar file archives you can download and install
 it for free from the App Store.
 
 <div class="orderedlist">
 
-1.  Change to the GreatCowBasic/Sources directory by typing this command
-    in your Terminal window:
+1.  Change to the GCBASIC/Sources directory by typing this command in
+    your Terminal window:
 
 </div>
 
 ``` screen
-   cd ~/GreatCowBasic/Sources
+   cd ~/GCBASIC/Sources
 ```
 
 <div class="orderedlist">
@@ -252,13 +252,12 @@ will need additional hardware and software.
 
 1.  For Microchip PIC microcontroller programming, you might find what
     you need at:
-    <a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>
+    <https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>
     and the macOS version of the `pk2cmd` v1.2 command line programming
     software.
 2.  For Atmel AVR microcontroller programming, you will need the
     `avrdude` programming software. Check here:
-    <a href="http://www.nongnu.org/avrdude/" class="link">www.nongnu.org/avrdude/</a>
-    for it.
+    <http://www.nongnu.org/avrdude/> for it.
 
 </div>
 
@@ -271,11 +270,11 @@ programming software.
 
 -   For Microchip, the PICKit 2 and PICkit 3 standalone GUI software or
     even better the PICkitPlus software
-    (<a href="https://sourceforge.net/projects/pickit3plus/" class="link">sourceforge.net/projects/pickit3plus/</a>)
-    for both the PICkit 2
-    (<a href="https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>)
+    (<https://sourceforge.net/projects/pickit3plus/>) for both the
+    PICkit 2
+    (<https://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>)
     and PICkit 3
-    (<a href="https://www.microchip.com/Developmenttools/ProductDetails/PG164130" class="link">www.microchip.com/Developmenttools/ProductDetails/PG164130</a>)
+    (<https://www.microchip.com/Developmenttools/ProductDetails/PG164130>)
     which has fixed various bugs in those programs and been updated to
     program the latest Microchip 8 bit microcontrollers.
 
@@ -284,10 +283,10 @@ programming software.
 <span class="strong">**Help**</span>
 
 GCBASIC Help documentation is installed in the Documentation
-subdirectory in your GreatCowBasic directory.
+subdirectory in your GCBASIC directory.
 
 If at any time you encounter an issue and need help, you will find it
 over at the friendly GCBASIC discussion forums at
-<a href="https://sourceforge.net/p/gcbasic/discussion/" class="link">sourceforge.net/p/gcbasic/discussion/</a>
+<https://sourceforge.net/p/gcbasic/discussion/>
 
 </div>

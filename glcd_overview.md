@@ -614,8 +614,8 @@ For mono GLCDs the default is non-white or 0x0000. For color GLCDs the default i
 
 For color TFT displays any color can be defined using a valid
 hexidecimal word value between 0x0000 to 0xFFFF., see
-<a href="http://www.barth-dev.de/online/rgb565-color-picker/" class="link">www.barth-dev.de/online/rgb565-color-picker/</a>
-for a wider range of color parameters.
+<http://www.barth-dev.de/online/rgb565-color-picker/> for a wider range
+of color parameters.
 
 The following color constants are prevent-defined.
 

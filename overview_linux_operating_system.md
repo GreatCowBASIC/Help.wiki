@@ -26,9 +26,9 @@ steps to compile and install GCBASIC for Linux:
 <div class="orderedlist">
 
 1.  Install FreeBasic from your distributions repository or
-    <a href="http://www.freebasic.net/wiki/CompilerInstalling" class="link">www.freebasic.net/wiki/CompilerInstalling</a>
+    <http://www.freebasic.net/wiki/CompilerInstalling>
 2.  Download the "GCBASIC - Linux Distribution" from SourceForge at
-    <a href="https://sourceforge.net/projects/gcbasic/files/" class="link">sourceforge.net/projects/gcbasic/files/</a>
+    <https://sourceforge.net/projects/gcbasic/files/>
 3.  Unrar/unpack <GCB@Syn.rar> to a location of your choice within your
     home directory (eg. within Downloads) with either a file manager or
     from a console.
@@ -38,7 +38,7 @@ steps to compile and install GCBASIC for Linux:
 </div>
 
 ``` screen
-   eg. cd ~/Downloads/GCB@Syn/GreatCowBasic/Sources/GCBASIC
+   eg. cd ~/Downloads/GCB@Syn/GCBASIC/Sources/GCBASIC
 ```
 
 <div class="orderedlist">
@@ -73,11 +73,10 @@ will need additional programming and programmer software.
 
 For Microchip PIC microcontroller programming, you might find what you
 need at:
-<a href="http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120" class="link">www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120</a>
+<http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120>
 
 For Atmel AVR microcontroller programming, you will need `avrdude`. It
 should be available in your distributions repository. If not, check
-here:
-<a href="http://www.nongnu.org/avrdude/" class="link">www.nongnu.org/avrdude/</a>
+here: <http://www.nongnu.org/avrdude/>
 
 </div>

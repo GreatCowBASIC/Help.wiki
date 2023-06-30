@@ -31,6 +31,8 @@ kHz carrier frequency.
     ;This demo prints the device number and key number sent by
     ;a Sony compatible IR remote control unit to an LCD
 
+    ;Thomas Henry --- 4/23/2014
+
     #chip 16F88, 8                    ;PIC16F88 running at 8 MHz
     #config mclr=off                  ;reset handled internally
     #include <SonyRemote.h>           ;include the header file

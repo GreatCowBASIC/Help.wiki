@@ -69,7 +69,7 @@ Pi.
 <div class="orderedlist">
 
 1.  Download the latest version FreeBASIC for ARMv7 from
-    <a href="https://users.freebasic-portal.de/stw/builds/linux-armv7a-hf-debian/" class="link">users.freebasic-portal.de/stw/builds/linux-armv7a-hf-debian/</a>
+    <https://users.freebasic-portal.de/stw/builds/linux-armv7a-hf-debian/>
     :
 
 </div>
@@ -105,7 +105,7 @@ Pi.
     $ sudo apt install unar
     # the password when requested in the next step is "GCB"
     $ unar GCB@Syn.rar
-    $ cd GCB@Syn/GreatCowBASIC/sources/linuxbuild/
+    $ cd GCB@Syn/GCBASIC/sources/linuxbuild/
 ```
 
 <div class="orderedlist">
@@ -163,8 +163,8 @@ A description of how to use it is
 
 For AVR microcontrollers, you will need `avrdude`. It should be
 available in your distribution’s repository. If not, check here:
-<a href="http://www.nongnu.org/avrdude/" class="link">www.nongnu.org/avrdude/</a>
-. Instructions on how to use it can be found
+<http://www.nongnu.org/avrdude/> . Instructions on how to use it can be
+found
 <a href="https://learn.adafruit.com/program-an-avr-or-arduino-using-raspberry-pi-gpio-pins/overview" class="link">here</a>.
 
 </div>

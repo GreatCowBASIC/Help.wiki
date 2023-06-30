@@ -40,9 +40,7 @@ PPS settings.
 GCBASIC includes these two macros to ensure this process is handled
 correctly.
 
-Also, see
-<a href="http://microchip.wikidot.com/8bit:pps" class="link">microchip.wikidot.com/8bit:pps</a>
-for more information.
+Also, see <http://microchip.wikidot.com/8bit:pps> for more information.
 
 <span class="strong">**Example:**</span>
 

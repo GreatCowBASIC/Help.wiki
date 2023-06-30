@@ -74,12 +74,11 @@ possible to type `LightOn`, and have the compiler do the hard work.
 
 <span class="strong">**GCBASIC special constant**</span>
 
-`Forever` is a special constant. For Great Cow Graphical BASIC users
-think of this as 'false'. For those not using Great Cow Graphical BASIC
-think of this as a non numeric value that has no value. You can use
-`Forever` in a DO-LOOP but not in a REPEAT-END REPEAT loop, as the in
-the later case the REPEAT will have no value and you will create an
-error condition.
+`Forever` is a special constant. For Graphical GCBASIC users think of
+this as 'false'. For those not using Graphical GCBASIC think of this as
+a non numeric value that has no value. You can use `Forever` in a
+DO-LOOP but not in a REPEAT-END REPEAT loop, as the in the later case
+the REPEAT will have no value and you will create an error condition.
 
 <span class="strong">**Precedence of Constants within
 GCBASIC.**</span>  

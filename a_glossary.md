@@ -34,7 +34,7 @@ English characters as numbers.
 converts assembly language into machine language.
 
 <span class="red">Binary:</span> numeric system with base 2, in which
-there are only two possible values for each digit: 0 and 1.
+there are only two possible values for each digit\#0 and 1.
 
 <span class="red">Bit:</span> the smallest element of computer memory.
 It is a single digit in a binary number (0 or 1). Bit is also a type of

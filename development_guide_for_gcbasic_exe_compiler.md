@@ -54,20 +54,19 @@ Hugh believes that GCBASIC should be free to all - forever.  
 
 The original software was called GCBASIC, but, he had some resistance in
 getting high schools in Australia to use and agree to the use of text
-based programming.   Great Cow Graphical BASIC was created to address
-the need for a graphical user interface.  Great Cow Graphical BASIC acts
-like a set of training wheels.    The concept of Great Cow Graphical
-BASIC is that the icons make it less scary, and since they all share
-names with the BASIC commands it is then easy to remember what command
-corresponds to each icon..   Using Great Cow Graphical BASIC users can
-then switch to text mode whenever they want to, go backwards and
-forwards a few times if they want, and finally end up using just the
-text programming.   It is a journey from a graphical user interface to
-text based programming.    
+based programming.   Graphical GCBASIC was created to address the need
+for a graphical user interface.  Graphical GCBASIC acts like a set of
+training wheels.    The concept of Graphical GCBASIC is that the icons
+make it less scary, and since they all share names with the BASIC
+commands it is then easy to remember what command corresponds to each
+icon..   Using Graphical GCBASIC users can then switch to text mode
+whenever they want to, go backwards and forwards a few times if they
+want, and finally end up using just the text programming.   It is a
+journey from a graphical user interface to text based programming.    
   
 Those who already have programming experience can go straight to
 GCBASIC, while those who would prefer a lighter learning curve can take
-the Great Cow Graphical BASIC option.    The two approaches targets two
+the Graphical GCBASIC option.    The two approaches targets two
 different sets of users who ultimately want to do the same thing.  
   
 As for the <span class="strong">**name**</span>, it was about the fourth
@@ -303,7 +302,7 @@ and search for the specific operating system.  
 
 To simplify the establishment of development enviroment download a
 complete installation from
-<a href="https://sourceforge.net/projects/gcbasic/files/Support%20Files/GreatCowBASICWindowsToolchain/FreeBASIC.zip/download" class="link">here</a>.  
+<a href="https://sourceforge.net/projects/gcbasic/files/Support%20Files/GCBASICWindowsToolchain/FreeBASIC.zip/download" class="link">here</a>.  
 This includes the correct version of FreeBASIC and the libraries - all
 ready for use.   Simply unzip the ZIP to a folder and the toolchain is
 ready for use.   For an IDE please see the information above.  
