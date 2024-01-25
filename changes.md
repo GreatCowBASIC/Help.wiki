@@ -32,13 +32,13 @@ v1.xx.xx**</span>
 <tbody>
 <tr class="odd">
 <td style="text-align: center;"><p>ASCIIDOCs rendered</p></td>
-<td style="text-align: center;"><p>2023-11-26<br />
-06:37:43 GMT Standard Time</p></td>
+<td style="text-align: center;"><p>2024-01-25<br />
+09:11:02 GMT Standard Time</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><p>Master ToC information</p></td>
-<td style="text-align: center;"><p>2023-11-08<br />
-11:53:15 GMT Standard Time</p></td>
+<td style="text-align: center;"><p>2023-12-28<br />
+11:44:57 GMT Standard Time</p></td>
 </tr>
 </tbody>
 </table>
