@@ -16,7 +16,7 @@
 
 <span class="strong">**Syntax:**</span>
 
-<span class="strong">**Legacy SPI Operations**</span>
+<span class="strong">**Legacy SPI Module**</span>
 
 ``` screen
     SPIMode ( _Mode_ [, _SPIClockMode_])
@@ -28,8 +28,7 @@
     #DEFINE HWSPIClockMode  SPI_CPOL_0 + SPI_CPHA_0
 ```
 
-<span class="strong">**AVRDX, 18FxxQxx, 18FxxK42 and 18xxFK83
-microcontrollers**</span>
+<span class="strong">**Modern SPI Module**</span>
 
 For HWSPI channel 0
 
@@ -55,6 +54,34 @@ For HWSPI channel 0
 Available on Microchip PIC and AVR microcontrollers with Hardware SPI
 modules.
 
+<span class="strong">**Legacy SPI Module vs Modern SPI Module:**</span>
+
+GCBASIC automatically detects which SPI peripheral your chip has and
+generates the matching code - you do not select it yourself. However,
+the two modules differ in the options available and in how
+`SPIClockMode` is used, so it helps to know which one applies to your
+microcontroller:
+
+<div class="itemizedlist">
+
+-   <span class="strong">**Legacy SPI Module**</span> - the older-style
+    SPI peripheral. This applies to classic PIC microcontrollers and to
+    all AVR microcontrollers <span class="strong">**except**</span> the
+    AVR Dx series. `SPIClockMode` is optional, and the fastest available
+    speed is `MasterFast`.
+-   <span class="strong">**Modern SPI Module**</span> - the newer, more
+    capable SPI peripheral. This applies to recent PIC18 Q-series, K42,
+    and K83 microcontrollers, and to AVR Dx-series microcontrollers.
+    `SPIClockMode` is mandatory (it also sets the Slave Select
+    behavior), and an additional `MasterUltraFast` speed is available.
+    Modern SPI Module pins are usually also assigned through PPS.
+
+</div>
+
+If you want to confirm which module the compiler selected for your chip,
+define `SHOWSPISCRIPTINFO` - see "Displaying SPI Configuration
+Information" later in this section.
+
 <span class="strong">**Explanation:**</span>
 
 <span class="emphasis">*Mode*</span> sets the mode of the SPI module
@@ -70,7 +97,7 @@ within the microcontroller. These are the possible SPI Modes:
 
 <span class="strong">**Description**</span>
 
-<span class="strong">**Legacy SPI Operations**</span>
+<span class="strong">**Legacy SPI Module**</span>
 
 `MasterSlow`
 
@@ -84,29 +111,34 @@ Master mode, SPI clock is 1/16 of the frequency of the microcontroller.
 
 Master mode, SPI clock is 1/4 of the frequency of the microcontroller.
 
-<span class="strong">**AVRDX, 18FxxQxx, 18FxxK42 and 18xxFK83
-microcontrollers**</span>
+<span class="strong">**Modern SPI Module**</span>
 
 `MasterSlow`
 
-SPI clock baud rate is calculated INT( ChipMHz / INT( SPI\_BAUD\_RATE )
-/ 16 \* 1000) + 1. Where SPI\_BAUD\_RATE defaults to 4000.
+SPIBAUDRATE\_SCRIPT constant ( used to set the register
+`SPI_BAUD_RATE_REGISTER` ) is calculated as INT( ChipMHz \* 8 /
+SPI\_BAUD\_RATE \* 1000) - 1. Where SPI\_BAUD\_RATE defaults to ChipMHz
+/ 4 \* 1000.
 
 Also, see `SPI_BAUD_RATE` and `SPI_BAUD_RATE_REGISTER` for changing SPI
 Baud Rate and settting the SPI Baud Rate register with an explicit value
 
 `Master`
 
-SPI clock baud rate is calculated as INT( ChipMHz / INT( SPI\_BAUD\_RATE
-) / 4 \* 1000) + 1. Where SPI\_BAUD\_RATE defaults to 4000.
+SPIBAUDRATE\_SCRIPT constant ( used to set the register
+`SPI_BAUD_RATE_REGISTER` ) is calculated as INT( ChipMHz \* 2 /
+SPI\_BAUD\_RATE \* 1000) - 1. Where SPI\_BAUD\_RATE defaults to ChipMHz
+/ 4 \* 1000.
 
 Also, see `SPI_BAUD_RATE` and `SPI_BAUD_RATE_REGISTER` for changing SPI
 Baud Rate and settting the SPI Baud Rate register with an explicit value
 
 `MasterFast`
 
-SPI clock baud rate is calculated as INT( ChipMHz / INT( SPI\_BAUD\_RATE
-) / 2 \* 1000) + 1. Where SPI\_BAUD\_RATE defaults to 4000.
+SPIBAUDRATE\_SCRIPT constant ( used to set the register
+`SPI_BAUD_RATE_REGISTER` ) is calculated as INT( ChipMHz /
+SPI\_BAUD\_RATE \* 1000) - 1. Where SPI\_BAUD\_RATE defaults to ChipMHz
+/ 4 \* 1000.
 
 Also, see `SPI_BAUD_RATE` and `SPI_BAUD_RATE_REGISTER` for changing SPI
 Baud Rate and settting the SPI Baud Rate register with an explicit value
@@ -125,18 +157,18 @@ Slave mode
 
 Slave mode, with the Slave Select pin enabled.
 
-For <span class="strong">**Legacy microcontrollers SPI
-operations**</span> <span class="emphasis">*SPIClockMode*</span> is an
-optional parameter to set the mode of the SPI clock mode. This optional
-parameter sets both the clock polarity and clock edge.
+For the <span class="strong">**Legacy SPI Module**</span> <span
+class="emphasis">*SPIClockMode*</span> is an optional parameter to set
+the mode of the SPI clock mode. This optional parameter sets both the
+clock polarity and clock edge.
 
-For <span class="strong">**Specific PICs microcontrollers SPI
-operations**</span> <span class="emphasis">*SPIClockMode*</span> is a
-mandated parameter to set the mode of the SPI clock mode and the clock
-polarity bit. This parameter sets both the clock polarity and clock
-edge.   There is no verification by the compiler if you do use the <span
-class="emphasis">*\_SPIClockMode*</span> for the 18FxxQxx, 18FxxK42 and
-18xxFK83 microcontrollers - the compiler uses the default value of
+For the <span class="strong">**Modern SPI Module**</span> <span
+class="emphasis">*SPIClockMode*</span> is a mandated parameter to set
+the mode of the SPI clock mode and the clock polarity bit. This
+parameter sets both the clock polarity and clock edge.   There is no
+verification by the compiler if you do use the <span
+class="emphasis">*\_SPIClockMode*</span> for the Modern SPI Module - the
+compiler uses the default value of
 `SPI_SS = 0 & SPI_CPOL = 0 & SPI_CPHA = 0`  The use of SPI\_SS\_n
 requires the PPS to be set.  If PPS is not set then the SPI\_SS will use
 the default value specified in the specfic GCBASIC library.
@@ -151,7 +183,7 @@ For the \_SPIClockMode\_range, see the tables below:
 
 <span class="strong">**Description**</span>
 
-<span class="emphasis">*Legacy SPI operations*</span>
+<span class="emphasis">*Legacy SPI Module*</span>
 
 0
 
@@ -169,7 +201,7 @@ SPI\_CPOL = 1 & SPI\_CPHA = 0
 
 SPI\_CPOL = 1 & SPI\_CPHA = 1
 
-18FxxQxx, 18FxxK42 and 18xxFK83 microcontrollers
+<span class="emphasis">*Modern SPI Module*</span>
 
 0
 
@@ -191,10 +223,10 @@ You can use a constant value or alternatively you can use constants to
 set the SPIClockMode as follows:
 
 ``` screen
-    _Legacy SPI microcontrollers_
+    _Legacy SPI Module_
     SPIMode ( MasterFast, SPI_CPOL_n + SPI_CPHA_n )
 
-    _18FxxQxx, 18FxxK42 and 18xxFK83 microcontrollers_
+    _Modern SPI Module_
     SPIMode ( MasterFast, SPI_SS_n + SPI_CPOL_n + SPI_CPHA_n )
 ```
 
@@ -209,7 +241,7 @@ SPIClockMode.
 
 <span class="strong">**Description**</span>
 
-<span class="emphasis">*Legacy SPI operations and AVRs*</span>
+<span class="emphasis">*Legacy SPI Module*</span>
 
 SPI\_CPOL\_0
 
@@ -227,7 +259,7 @@ SPI\_CPHA\_1
 
 CPHA = 1
 
-18FxxQxx, 18FxxK42 and 18xxFK83 microcontrollers
+<span class="emphasis">*Modern SPI Module*</span>
 
 SPI\_SS\_0
 
@@ -237,8 +269,8 @@ SPI\_SS\_1
 
 SS = 1 Set polarity bit
 
-<span class="strong">**Explicitly changing the SPI baud rate on
-18FxxQxx, 18FxxK42 and 18xxFK83 microcontrollers**</span>
+<span class="strong">**Explicitly changing the SPI baud rate on the
+Modern SPI Module**</span>
 
 You can explicitly change the SPI baud rate by defining the
 `SPI_BAUD_RATE` constant as follows.   This will change the default SPI
@@ -257,7 +289,7 @@ compiler calculated value.
     #DEFINE SPI_BAUD_RATE_REGISTER  55
 ```
 
-<span class="strong">**Legacy SPI Summary:**</span>
+<span class="strong">**Legacy SPI Module Summary:**</span>
 
 When using SPI setting the clock frequency is completed using SPIMode,
 and the master must also configure the clock polarity and phase with
@@ -374,8 +406,7 @@ You must set the data line as inputs and outputs.
        loop
 ```
 
-<span class="strong">**18FxxQxx, 18FxxK42 and 18xxFK83 microcontrollers
-SPI Summary:**</span>
+<span class="strong">**Modern SPI Module Summary:**</span>
 
 When using SPI setting the clock frequency is completed using SPIMode,
 and the master must also configure the clock polarity and phase with
@@ -441,6 +472,18 @@ transmission.
         // Send 0x75 via SPI over and over again...
         FastHWSPITransfer 0x75
     LOOP
+```
+
+<span class="strong">**Displaying SPI Configuration
+Information:**</span>
+
+You can define `SHOWSPISCRIPTINFO` to have the compiler report
+diagnostic information while it evaluates the SPI configuration. This
+includes the chip name, whether the Legacy SPI Module or Modern SPI
+Module constants were defined, and the calculated SPI baud rate values.
+
+``` screen
+    #DEFINE SHOWSPISCRIPTINFO
 ```
 
 <span class="strong">**See also**</span>
