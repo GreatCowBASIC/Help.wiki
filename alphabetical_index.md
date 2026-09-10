@@ -186,455 +186,455 @@
 <td style="text-align: left;"><p>deviceconfigurationRead (<span class="emphasis"><em>location, store</em></span>)</p></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><p><a href="difference" class="link" title="Difference">Difference</a></p></td>
-<td style="text-align: left;"><p>Maths</p></td>
-<td style="text-align: left;"><p>Difference ( word_variable1 , word_variable2 ) or</p></td>
-</tr>
-<tr class="even">
 <td style="text-align: left;"><p><a href="dim" class="link" title="Dim">Dim</a></p></td>
 <td style="text-align: left;"><p>Variables Operations</p></td>
 <td style="text-align: left;"><p>Dim <span class="emphasis"><em>variable</em></span> // will define a Byte variable</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="dir" class="link" title="Dir">Dir</a></p></td>
 <td style="text-align: left;"><p>Port control</p></td>
 <td style="text-align: left;"><p>Dir <span class="emphasis"><em>port.bit</em></span> {In | Out} <span class="emphasis"><em>(Individual Form)</em></span></p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="displaychar" class="link" title="DisplayChar">DisplayChar</a></p></td>
 <td style="text-align: left;"><p>7-Segment Displays</p></td>
 <td style="text-align: left;"><p>DisplayChar (<span class="emphasis"><em>display, character, dot</em></span>)</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="displaysegment" class="link" title="DisplaySegment">DisplaySegment</a></p></td>
 <td style="text-align: left;"><p>7-Segment Displays</p></td>
 <td style="text-align: left;"><p>DisplayValue (<span class="emphasis"><em>display, data</em></span>)</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="displayvalue" class="link" title="DisplayValue">DisplayValue</a></p></td>
 <td style="text-align: left;"><p>7-Segment Displays</p></td>
 <td style="text-align: left;"><p>DisplayValue (<span class="emphasis"><em>display, data, dot</em></span>)</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="do" class="link" title="Do">Do</a></p></td>
 <td style="text-align: left;"><p>Flow control</p></td>
 <td style="text-align: left;"><p>Do [{While | Until} <span class="emphasis"><em>condition</em></span>]</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="ds18b20" class="link" title="DS18B20">DS18B20</a></p></td>
 <td style="text-align: left;"><p>One Wire Devices</p></td>
 <td style="text-align: left;"><p>The DS18B20 is a 1-Wire digital temperature sensor from Maxim IC.</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="ds18b20setresolution" class="link" title="DS18B20SetResolution">DS18B20SetResolution</a></p></td>
 <td style="text-align: left;"><p>One Wire Devices</p></td>
 <td style="text-align: left;"><p>For Single Channel/Device only. The method assumes a single DS18B20 device on the OneWire bus.</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="ellipse" class="link" title="Ellipse">Ellipse</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>Ellipse(XPixelPosition, YPixelPosition, XRadius, YRadius [,Optional LineColour] )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="end" class="link" title="End">End</a></p></td>
 <td style="text-align: left;"><p>Flow control</p></td>
 <td style="text-align: left;"><p>End</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="e_paper_controllers" class="link" title="e-Paper Controllers">e-Paper Controllers</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>This section covers GLCD devices known as e-Papers.</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="epread" class="link" title="EPRead">EPRead</a></p></td>
 <td style="text-align: left;"><p>MCU EEPROM ( DFM )</p></td>
 <td style="text-align: left;"><p>EPRead <span class="emphasis"><em>location, store</em></span></p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="epwrite" class="link" title="EPWrite">EPWrite</a></p></td>
 <td style="text-align: left;"><p>MCU EEPROM ( DFM )</p></td>
 <td style="text-align: left;"><p>EPWrite <span class="emphasis"><em>location</em></span>, <span class="emphasis"><em>data</em></span></p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="exit" class="link" title="Exit">Exit</a></p></td>
 <td style="text-align: left;"><p>Flow control</p></td>
 <td style="text-align: left;"><p>Exit Sub | Exit Function | Exit Do | Exit For | Exit Repeat</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="fasthwspi2transfer" class="link" title="FastHWSPI2Transfer">FastHWSPI2Transfer</a></p></td>
 <td style="text-align: left;"><p>SPI</p></td>
 <td style="text-align: left;"><p>FastHWSPI2Transfer <span class="emphasis"><em>tx</em></span></p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="fasthwspitransfer" class="link" title="FastHWSPITransfer">FastHWSPITransfer</a></p></td>
 <td style="text-align: left;"><p>SPI</p></td>
 <td style="text-align: left;"><p>FastHWSPITransfer <span class="emphasis"><em>tx</em></span></p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="fill" class="link" title="Fill">Fill</a></p></td>
 <td style="text-align: left;"><p>String Manipulation</p></td>
 <td style="text-align: left;"><p><span class="emphasis"><em>stringvar</em></span> = Fill ( byte_value_of_the_new_length , pad_character )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="filledbox" class="link" title="FilledBox">FilledBox</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>FilledBox(LineX1,LineY1, LineX2, LineY2, Optional LineColour = 1)</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="filledcircle" class="link" title="FilledCircle">FilledCircle</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>FilledCircle(XPixelPosition, YPixelPosition, Radius [,Optional LineColour] )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="filledellipse" class="link" title="FilledEllipse">FilledEllipse</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>FilledEllipse(XPixelPosition, YPixelPosition, XRadius, YRadius [,Optional LineColour] )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="filledtriangle" class="link" title="FilledTriangle">FilledTriangle</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>FilledTriangle( XPixelPosition1, YPixelPosition1, XPixelPosition2, YPixelPosition2, XPixelPosition3, YPixelPosition3 [,Optional LineColou…​</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="fnlsl" class="link" title="FnLSL">FnLSL</a></p></td>
 <td style="text-align: left;"><p>Bitwise</p></td>
 <td style="text-align: left;"><p>BitsOut = FnLSL(BitsIn, NumBits)</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="fnlsr" class="link" title="FnLSR">FnLSR</a></p></td>
 <td style="text-align: left;"><p>Bitwise</p></td>
 <td style="text-align: left;"><p>BitsOut = FnLSR(BitsIn, NumBits)</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="fonts_and_characters" class="link" title="Fonts and Characters">Fonts and Characters</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>This section covers GLCD fonts and characters.</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="for" class="link" title="For">For</a></p></td>
 <td style="text-align: left;"><p>Flow control</p></td>
 <td style="text-align: left;"><p>For <span class="emphasis"><em>counter</em></span> = <span class="emphasis"><em>start</em></span> To <span class="emphasis"><em>end</em></span> [Step <span class="emphasis"><em>increment</em></span>]</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="fvrinitialize" class="link" title="FVRInitialize">FVRInitialize</a></p></td>
 <td style="text-align: left;"><p>Fixed Voltage Reference</p></td>
 <td style="text-align: left;"><p>FVRInitialize ( FVR_OFF | FVR_1x | FVR_2x | FVR_4x )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="fvrisoutputready" class="link" title="FVRIsOutputReady">FVRIsOutputReady</a></p></td>
 <td style="text-align: left;"><p>Fixed Voltage Reference</p></td>
 <td style="text-align: left;"><p>user_var = FVRIsOutputReady()</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="get" class="link" title="Get">Get</a></p></td>
 <td style="text-align: left;"><p>Liquid Crystal Display</p></td>
 <td style="text-align: left;"><p>var = Get(Line, Column)</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="getuserid" class="link" title="GetUserID">GetUserID</a></p></td>
 <td style="text-align: left;"><p>Miscellaneous Commands</p></td>
 <td style="text-align: left;"><p>Available on all Microchip microcontrollers that support UserIDs.</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcd_overview" class="link" title="GLCD Overview">GLCD Overview</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>The GLCD commands are used to control a Graphical Liquid Crystal Display (GLCD)</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcdcls" class="link" title="GLCDCLS">GLCDCLS</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDCLS [GLCDBackground]</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcddisplay" class="link" title="GLCDDisplay">GLCDDisplay</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDDisplay Off | On</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcddrawchar" class="link" title="GLCDDrawChar">GLCDDrawChar</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDDrawChar(CharLocX, CharLocY, CharCode [, Optional Colour] )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcddrawstring" class="link" title="GLCDDrawString">GLCDDrawString</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDDrawString(CharLocX, CharLocY, String [, Optional Colour] )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcdlocatestring" class="link" title="GLCDLocateString">GLCDLocateString</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDLocateString(PrintLocX, PrintLocY )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcdprint" class="link" title="GLCDPrint">GLCDPrint</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDPrint(PrintLocX, PrintLocY, PrintData_Byte [, Optional Colour] ) ',or</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcdprintlargefont" class="link" title="GLCDPrintLargeFont">GLCDPrintLargeFont</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDPrintLargeFont( PrintLocX, PrintLocY, PrintData_String [, Optional Colour] )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcdprintstring" class="link" title="GLCDPrintString">GLCDPrintString</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDPrintString( String )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcdprintstringln" class="link" title="GLCDPrintStringLn">GLCDPrintStringLn</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDPrintStringLn( String )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcdprintwithsize" class="link" title="GLCDPrintWithSize">GLCDPrintWithSize</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDPrintWithSize(PrintLocX, PrintLocY, PrintData_Byte , FontSize [, Color ] ) ',or</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcdreadbyte" class="link" title="GLCDReadByte">GLCDReadByte</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>byte_variable = GLCDReadByte</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcdrotate" class="link" title="GLCDRotate">GLCDRotate</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDROTATE LANDSCOPE | PORTRAIT_REV | LANDSCAPE_REV | PORTRAIT</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcdtimedelay" class="link" title="GLCDTimeDelay">GLCDTimeDelay</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDTime</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="glcdtransaction" class="link" title="GLCDTransaction">GLCDTransaction</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCD_Open_PageTransaction</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="glcdwritebyte" class="link" title="GLCDWriteByte">GLCDWriteByte</a></p></td>
 <td style="text-align: left;"><p>Graphical LCD</p></td>
 <td style="text-align: left;"><p>GLCDWriteByte (LCDByte)</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="gosub" class="link" title="Gosub">Gosub</a></p></td>
 <td style="text-align: left;"><p>Flow control</p></td>
 <td style="text-align: left;"><p>Gosub <span class="emphasis"><em>label</em></span></p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="goto" class="link" title="Goto">Goto</a></p></td>
 <td style="text-align: left;"><p>Flow control</p></td>
 <td style="text-align: left;"><p>Goto <span class="emphasis"><em>label</em></span></p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hardware_pwm_code_optimisation" class="link" title="Hardware PWM Code Optimisation">Hardware PWM Code Optimisation</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>For compatibility all channels are supported by default. This is maintains backward compatibility.<br />
 </p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="heferaseblock" class="link" title="HEFEraseBlock">HEFEraseBlock</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>HEFEraseBlock ( block_number )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hefm_overview" class="link" title="HEFM Overview">HEFM Overview</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>Some enhanced mid-range Microchip PIC devices support High-Endurance Flash (HEF) memory. These devices lack the data EEPROM found on othe…​</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hefread" class="link" title="HEFRead">HEFRead</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>'as a subroutine</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hefreadblock" class="link" title="HEFReadBlock">HEFReadBlock</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>HEFReadBlock ( block_number, buffer(), [, num_bytes] )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hefreadword" class="link" title="HEFReadWord">HEFReadWord</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>'as a subroutine</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hefwrite" class="link" title="HEFWrite">HEFWrite</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>HEFWrite ( location, data )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hefwriteblock" class="link" title="HEFWriteBlock">HEFWriteBlock</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>HEFWriteBlock ( block_number, buffer(), [, num_bytes] )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hefwriteword" class="link" title="HEFWriteWord">HEFWriteWord</a></p></td>
 <td style="text-align: left;"><p>HEFM ( PFM )</p></td>
 <td style="text-align: left;"><p>HEFWriteWord ( location, data_word_value )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hex" class="link" title="Hex">Hex</a></p></td>
 <td style="text-align: left;"><p>Deprecated string functions.</p></td>
 <td style="text-align: left;"><p><span class="emphasis"><em>stringvar</em></span> = Hex(<span class="emphasis"><em>number</em></span>)</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hi2c_overview" class="link" title="HI2C Overview">HI2C Overview</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>These methods allow GCBASIC programs to send and receive Inter- Integrated Circuit (I2C™) messages via:</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hi2cackpollstate" class="link" title="HI2CAckPollState">HI2CAckPollState</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>&lt;test condition[s]&gt; HI2CAckPollState</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hi2cmode" class="link" title="HI2CMode">HI2CMode</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CMode Master | Slave</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hi2creceive" class="link" title="HI2CReceive">HI2CReceive</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CReceive <span class="emphasis"><em>data</em></span></p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hi2crestart" class="link" title="HI2CRestart">HI2CRestart</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CRestart</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hi2csetaddress" class="link" title="HI2CSetAddress">HI2CSetAddress</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CSetAddress address_number</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hi2cstart" class="link" title="HI2CStart">HI2CStart</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CStart</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hi2cstartoccurred" class="link" title="HI2CStartOccurred">HI2CStartOccurred</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CStartOccurred</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hi2cstop" class="link" title="HI2CStop">HI2CStop</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CStop</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hi2cstopped" class="link" title="HI2CStopped">HI2CStopped</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CStopped</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hi2cwaitmssp" class="link" title="HI2CWaitMSSP">HI2CWaitMSSP</a></p></td>
 <td style="text-align: left;"><p>I2C/TWI Hardware Module</p></td>
 <td style="text-align: left;"><p>HI2CWaitMSSP</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hpwm_10_bit" class="link" title="HPWM 10 Bit">HPWM 10 Bit</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWM <span class="emphasis"><em>channel, frequency, duty cycle, timer [, resolution]</em></span></p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hpwm_16_bit" class="link" title="HPWM 16 Bit">HPWM 16 Bit</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWM16 <span class="emphasis"><em>channel, frequency, duty cycle</em></span> 'Enable a 16-bit PWM channel'</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hpwm_avr_ocrnx" class="link" title="HPWM AVR OCRnx">HPWM AVR OCRnx</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWM <span class="emphasis"><em>channel</em></span>, <span class="emphasis"><em>frequency</em></span>, <span class="emphasis"><em>duty cycle</em></span></p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hpwm_ccp" class="link" title="HPWM CCP">HPWM CCP</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWM <span class="emphasis"><em>channel, frequency, duty cycle</em></span></p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hpwm_fixed_mode" class="link" title="HPWM Fixed Mode">HPWM Fixed Mode</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>PWMOn 'only applies to CCP/PWM channel 1</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hpwm_fixed_mode_for_avr" class="link" title="HPWM Fixed Mode for AVR">HPWM Fixed Mode for AVR</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>PWMOn</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hpwm_ccptimern" class="link" title="HPWM_CCPTimerN">HPWM_CCPTimerN</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWM_CCPTimerN <span class="emphasis"><em>channel</em></span>, <span class="emphasis"><em>frequency</em></span>, <span class="emphasis"><em>duty cycle</em></span> [, <span class="emphasis"><em>timer</em></span> 2, 4 or 6 ]</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hpwmoff" class="link" title="HPWMOff">HPWMOff</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWMOff ( channel ) 'selectively turn off the CCP channel</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hpwmoff_2" class="link" title="HPWMOff">HPWMOff</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWMOff ( channel ) 'selectively turn off the CCP channel</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hpwmoff_3" class="link" title="HPWMOff">HPWMOff</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWMOff ( channel, PWMHardware )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hpwmupdate_for_ccp_pwm_modules_s" class="link" title="HPWMUpdate for CCP/PWM Modules(s)">HPWMUpdate for CCP/PWM Modules(s)</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWMUpdate ( channel, duty_cycle )</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hpwmupdate_for_pwm_module_s" class="link" title="HPWMUpdate for PWM Module(s)">HPWMUpdate for PWM Module(s)</a></p></td>
 <td style="text-align: left;"><p>Pulse width modulation</p></td>
 <td style="text-align: left;"><p>HPWMUpdate ( channel, duty_cycle )</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hsergetnum" class="link" title="HSerGetNum">HSerGetNum</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HSerGetNum <span class="emphasis"><em>myNum</em></span> ‘Gets a multi digit number from USART 1</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hsergetstring" class="link" title="HSerGetString">HSerGetString</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HSerGetString <span class="emphasis"><em>myString</em></span> ‘Get a multi char string from USART 1</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hserprint" class="link" title="HSerPrint">HSerPrint</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HSerPrint <span class="emphasis"><em>user_value</em></span> [,1|2|3|4] 'Choose comport with optional parameter</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hserprintbytecrlf" class="link" title="HserPrintByteCRLF">HserPrintByteCRLF</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HserPrintByteCRLF <span class="emphasis"><em>user_data</em></span> [, 1 | 2 | 3 | 4 ]</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hserprintcrlf" class="link" title="HserPrintCRLF">HserPrintCRLF</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HserPrintCRLF [optional BYTE] [, 1 | 2 | 3 | 4 ]</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hserprintstringcrlf" class="link" title="HSerPrintStringCRLF">HSerPrintStringCRLF</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HSerPrintStringCRLF <span class="emphasis"><em>user_string</em></span> [,1|2|3|4] 'Choose comport with optional parameter</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hserreceive" class="link" title="HSerReceive">HSerReceive</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HSerReceive (<span class="emphasis"><em>user_byte_variable</em></span>)</p></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><p><a href="hserreceivefrom" class="link" title="HSerReceiveFrom">HSerReceiveFrom</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p><span class="emphasis"><em>user_byte</em></span> = HSerReceiveFrom [,1 | 2 | 3 | 4]</p></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><p><a href="hsersend" class="link" title="HSerSend">HSerSend</a></p></td>
 <td style="text-align: left;"><p>Serial Communications</p></td>
 <td style="text-align: left;"><p>HSerSend <span class="emphasis"><em>user_byte</em></span> [,1|2|3|4] 'Choose comport with optional parameter</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><p><a href="hsersendbytes" class="link" title="HSerSendBytes">HSerSendBytes</a></p></td>
+<td style="text-align: left;"><p>Serial Communications</p></td>
+<td style="text-align: left;"><p>HSerSendBytes(<span class="emphasis"><em>byte1</em></span>, <span class="emphasis"><em>byte2</em></span> [, <span class="emphasis"><em>byte3</em></span> …​ up to <span class="emphasis"><em>byte16</em></span>])</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><p><a href="hx8347g_controllers" class="link" title="HX8347G Controllers">HX8347G Controllers</a></p></td>
